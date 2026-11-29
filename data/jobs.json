@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-28T22:48:21.859Z",
+ "generatedAt": "2026-11-29T14:16:31.367Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 230
+   "jobs": 233
   },
   {
    "name": "Remotive",
@@ -14,10 +14,165 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 2
+   "jobs": 0
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/unity/jobs/senior-product-marketing-manager-contract-gestionnaire-principal-e-du-marketi",
+   "title": "Senior Product Marketing Manager (Contract)/Gestionnaire principal(e) du marketi",
+   "company": "Unity",
+   "logo": "https://cdn-images.himalayas.app/qkmcbfqwf70xrujgz8utr0br038w",
+   "url": "https://himalayas.app/companies/unity/jobs/senior-product-marketing-manager-contract-gestionnaire-principal-e-du-marketi?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United States",
+   "type": "Contractor",
+   "salary": "$59.28–101.44/hr",
+   "level": 4,
+   "skills": {
+    "unity": 1,
+    "narrative": 0.88
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.14,
+    "curiosity": 0.29,
+    "ownership": 0.14,
+    "composure": 0.14
+   },
+   "postedAt": "2026-11-29T13:34:53.000Z",
+   "snippet": "L’occasion Unity propulse la majorité des jeux mobiles les plus populaires et soutient des expériences 3D en temps réel dans presque tous les pays du monde. Lorsque les studios et les développeur(euse)s choisissent les outils qui leur permettront de créer, de lancer et de monétiser leurs produits, leur choix se porte…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/unity/jobs/developpeuse-ou-developpeur-sdk-senior-monetisation-senior-sdk-developer-mon",
+   "title": "Développeuse ou développeur SDK sénior, Monétisation / Senior SDK Developer, Mon",
+   "company": "Unity",
+   "logo": "https://cdn-images.himalayas.app/qkmcbfqwf70xrujgz8utr0br038w",
+   "url": "https://himalayas.app/companies/unity/jobs/developpeuse-ou-developpeur-sdk-senior-monetisation-senior-sdk-developer-mon?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "CAD 125k–203k/yr",
+   "level": 4,
+   "skills": {
+    "unity": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.13,
+    "curiosity": 0.25,
+    "ownership": 0.25
+   },
+   "postedAt": "2026-11-29T10:47:36.000Z",
+   "snippet": "L’opportunité Nous recherchons la nouvelle personne qui se joindra à notre équipe de Monétisation de Montréal à titre de développeuse ou développeur SDK sénior! Dans ce rôle, vous travaillerez sur le kit SDK de médiation au sein de la division Grow Services de Unity , qui vise à aider les développeurs à monétiser et à…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/unity/jobs/developpeur-se-logiciel-senior-ecosysteme-android-senior-software-developer",
+   "title": "Développeur(se) logiciel sénior, écosystème Android | Senior Software Developer,",
+   "company": "Unity",
+   "logo": "https://cdn-images.himalayas.app/qkmcbfqwf70xrujgz8utr0br038w",
+   "url": "https://himalayas.app/companies/unity/jobs/developpeur-se-logiciel-senior-ecosysteme-android-senior-software-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "CAD 103k–161k/yr",
+   "level": 4,
+   "skills": {
+    "unity": 0.75,
+    "graphics": 0.75,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.13,
+    "structure": 0.38,
+    "curiosity": 0.38,
+    "ownership": 0.13
+   },
+   "postedAt": "2026-11-29T10:27:13.000Z",
+   "snippet": "L'opportunité Nous recherchons un(e) développeur(se) logiciel sénior, établi(e) à Montréal, au Canada, ou travaillant à distance dans le fuseau horaire de la côte Est des États-Unis, pour se joindre à une nouvelle équipe de développement chargée d’assurer la prise en charge de la plateforme Unity pour un écosystème…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/terac/jobs/game-developers-30-minute-interview-on-platform-selection",
+   "title": "Game Developers: 30-Minute Interview on Platform Selection",
+   "company": "Terac",
+   "logo": "https://cdn-images.himalayas.app/y0q4p6irnizjhlrejw4lu9rdgeur",
+   "url": "https://himalayas.app/companies/terac/jobs/game-developers-30-minute-interview-on-platform-selection?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$105/hr",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "structure": 1
+   },
+   "postedAt": "2026-11-29T02:23:58.000Z",
+   "snippet": "What We're Researching We're running a paid study on the technical and strategic decisions behind porting games to TV and streaming platforms. Understanding how development teams evaluate and select these target environments helps us identify common friction points in the expansion process. Your insights will directly…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/terac/jobs/game-developers-paid-interview-on-cross-platform-porting-workflows",
+   "title": "Game Developers: Paid Interview on Cross-Platform Porting Workflows",
+   "company": "Terac",
+   "logo": "https://cdn-images.himalayas.app/y0q4p6irnizjhlrejw4lu9rdgeur",
+   "url": "https://himalayas.app/companies/terac/jobs/game-developers-paid-interview-on-cross-platform-porting-workflows?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "autonomy": 1
+   },
+   "postedAt": "2026-11-29T00:18:33.000Z",
+   "snippet": "What We're Researching We're running a paid study on modern game development and the technical challenges of cross-platform porting. Understanding how studios adapt their titles for different hardware constraints helps us identify bottlenecks in the development lifecycle. Your insights will shed light on the tools and…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/companion-group-ltd/jobs/senior-tools-engineer",
    "title": "Senior Tools Engineer",
@@ -114,70 +269,6 @@
    },
    "postedAt": "2026-11-28T15:11:12.000Z",
    "snippet": "Companion Group is a AAA co-development gaming studio with a globally distributed and fully remote setup, renowned for its adeptness in overcoming the most intricate challenges in multiplayer game development. Our reputation precedes us as an excellent choice for clients aspiring to elevate their latest multiplayer…"
-  },
-  {
-   "id": "jobicy:164652",
-   "title": "Full Stack Engineer",
-   "company": "Scopely",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/41af7f876b9d-221.webp",
-   "url": "https://jobicy.com/jobs/164652-full-stack-engineer-12",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full-Time",
-   "salary": "$137k–151k/yr",
-   "level": 3,
-   "skills": {
-    "unity": 0.5,
-    "design": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.17,
-    "curiosity": 0.33,
-    "ownership": 0.17
-   },
-   "postedAt": "2026-11-28T12:46:36.000Z",
-   "snippet": "Employer Website Full Stack Engineer ( Scopely , Inc.; Culver City, CA): Work closely with a small cross functional team to deliver world class content to our game players. Implement new game mechanics and unit tests using Unity and C#. Ensure technical performance is outstanding throughout development. Collaborate…"
-  },
-  {
-   "id": "jobicy:164638",
-   "title": "Director of Product, Growth - Unannounced Game",
-   "company": "Scopely",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/41af7f876b9d-221.webp",
-   "url": "https://jobicy.com/jobs/164638-director-of-product-growth-unannounced-game",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full-Time",
-   "salary": "$186k–291k/yr",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.5,
-    "design": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "curiosity": 1,
-    "ownership": 0.13,
-    "composure": 0.13
-   },
-   "postedAt": "2026-11-28T12:45:49.000Z",
-   "snippet": "We are looking for a Director of Product to join our team developing an unannounced and groundbreaking new title with a popular IP. Our game is F2P (mobile + PC) and approaching pre-production. This role is remote in the US or hybrid in our Culver City Office. At Scopely , we care deeply about what we do and want to…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/companion-group-ltd/jobs/qa-tester",
@@ -756,34 +847,6 @@
    "snippet": "Job Title: Solar2D Game Developer Job Type: Contractor Location: Remote We are looking for experienced Solar2D developers to support an AI training project. In this role, you will use Solar2D to complete real-world 2D game development tasks and explain your workflows step by step. Your expertise will help improve how…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract",
-   "title": "🌎 Godot Game Engine Expert, Remote- Contract",
-   "company": "Xperteez Technology",
-   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$70–130/hr",
-   "level": 4,
-   "skills": {
-    "gameplay": 1
-   },
-   "engines": [
-    "Godot"
-   ],
-   "traits": {},
-   "postedAt": "2026-11-28T00:23:42.000Z",
-   "snippet": "Job Title: Godot Game Engine Expert Job Type: Contract Location: Remote Required Skills: Godot Game Development In this role, you will use Godot to complete real-world 2D and 3D game development tasks and explain your workflows step by step. Your expertise will help improve how AI systems understand game development.…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/godot-game-developer-remote-contract",
    "title": "🌍 Godot Game Developer, Remote- Contract",
    "company": "Xperteez Technology",
@@ -817,6 +880,34 @@
    },
    "postedAt": "2026-11-28T00:23:42.000Z",
    "snippet": "Role Title: Godot Game Developer Role Type: Contract Location: Remote Required Skills: Godot engine Gdscript C# Gameplay systems design Scene management Asset integration Visual scripting Game debugging Code review Performance optimization Playtesting Documentation Written communication Problem-solving Mentorship In…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract",
+   "title": "🌎 Godot Game Engine Expert, Remote- Contract",
+   "company": "Xperteez Technology",
+   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$70–130/hr",
+   "level": 4,
+   "skills": {
+    "gameplay": 1
+   },
+   "engines": [
+    "Godot"
+   ],
+   "traits": {},
+   "postedAt": "2026-11-28T00:23:42.000Z",
+   "snippet": "Job Title: Godot Game Engine Expert Job Type: Contract Location: Remote Required Skills: Godot Game Development In this role, you will use Godot to complete real-world 2D and 3D game development tasks and explain your workflows step by step. Your expertise will help improve how AI systems understand game development.…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/game-developer-remote-contract",
@@ -2997,6 +3088,37 @@
    "snippet": "As a Senior Combat Designer, you’ll focus on creating mechanics, scenarios and characters that contribute to deep yet accessible combat experiences for the player. You’ll be collaborating with Level Designers, Engineers, Animators and more to prototype, implement and polish all combat-related systems and content for…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/mihayo/jobs/senior-gameplay-programmer-ai-usa",
+   "title": "Senior Gameplay Programmer AI [USA]",
+   "company": "HoYoverse",
+   "logo": "",
+   "url": "https://himalayas.app/companies/mihayo/jobs/senior-gameplay-programmer-ai-usa?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.5,
+    "composure": 0.5
+   },
+   "postedAt": "2026-11-19T18:19:52.000Z",
+   "snippet": "We are searching for a candidate who is passionate about enhancing developer productivity through workflow focused solutions. As a member of the vehicle team, you will be responsible for working together with designers to architect gameplay systems, APIs, and features within Unreal Engine on schedule. Design,…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/focus-entertainment/jobs/blackmill-games-multiplayer-game-designer-f-h-nb",
    "title": "BLACKMILL GAMES - Multiplayer Game Designer (F/H/NB)",
    "company": "Focus Entertainment",
@@ -3262,37 +3384,6 @@
    },
    "postedAt": "2026-11-19T17:58:04.000Z",
    "snippet": "This is a remote position. MLC Studio is on the lookout for a Producer who thrives in interpersonal skills, independent problem solving and quick execution. This role is a 7-month contract position starting as early as April. This role is only available to applicants residing in the UK. Webelieve in strong ownership…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer",
-   "title": "Senior Game AI Programmer",
-   "company": "META4",
-   "logo": "",
-   "url": "https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unreal": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.33,
-    "curiosity": 1,
-    "ownership": 0.33,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-19T17:56:00.000Z",
-   "snippet": "You are a Games AI Programmer driven to provide innovative and flawless game experiences. You love working in a team of multi-faceted people. You will be working on one of the world's most renowned AAA games. Passion for games in all its forms A deep knowledge of modern game engines and Unreal Engine in particular…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/playstation-global/jobs/staff-gameplay-engineer-systems-and-performance",
@@ -4096,38 +4187,6 @@
    },
    "postedAt": "2026-11-19T17:17:47.000Z",
    "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/senior-game-capture-artist",
-   "title": "Senior Game Capture Artist",
-   "company": "Keywords Studios Plc",
-   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
-   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/senior-game-capture-artist?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Philippines"
-   ],
-   "regions": [],
-   "locationText": "Philippines",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.5,
-    "unity": 1,
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.5,
-    "composure": 0.5
-   },
-   "postedAt": "2026-11-19T17:16:59.000Z",
-   "snippet": "Since 1998, we've been on a mission to reshape how players interact with their favorite games, growing into a global team of over 12,000 professionals spread across 70+ studios in 26 countries. We are always there to lend a hand to video games developers and publishers by offering a wide range of solutions: from art…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/livefront/jobs/senior-data-engineer-databricks-6715514726",
@@ -7514,34 +7573,6 @@
    },
    "postedAt": "2026-11-19T16:58:18.000Z",
    "snippet": "We are seeking a highly skilled 3D Animator to join our client's group and create visually stunning animations for a variety of projects. The ideal candidate will have a keen eye for detail and a passion for creating captivating animations that bring ideas to life. The company's head-office is based in UAE and the…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/2d-game-developer-defold-remote-contract",
-   "title": "2D Game Developer (Defold) | Remote - Contract",
-   "company": "Xperteez Technology",
-   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/2d-game-developer-defold-remote-contract?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 1
-   },
-   "engines": [
-    "Defold"
-   ],
-   "traits": {},
-   "postedAt": "2026-11-19T16:56:02.000Z",
-   "snippet": "Role Title: 2D Game Developer (Defold) Role Type: Contractor Location: Remote We are looking for experienced Defold developers to support an AI training project. In this role, you will use Defold to complete real-world game development tasks and explain your workflows step by step. Your expertise will help improve how…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/animateur-technique-senior-senior-technical-animator",
