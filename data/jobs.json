@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T14:03:30.911Z",
+ "generatedAt": "2026-12-04T23:56:03.072Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 223
+   "jobs": 224
   },
   {
    "name": "Remotive",
@@ -14,10 +14,103 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 0
+   "jobs": 2
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/handshake/jobs/3d-modeler",
+   "title": "3D Modeler",
+   "company": "Handshake",
+   "logo": "https://cdn-images.himalayas.app/y7ugzapt2gqkmrk8n4guxkhood6k",
+   "url": "https://himalayas.app/companies/handshake/jobs/3d-modeler?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Part Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "graphics": 0.5,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "autonomy": 1,
+    "structure": 1
+   },
+   "postedAt": "2026-12-04T17:06:10.000Z",
+   "snippet": "Opportunity Overview Handshake is recruiting 3D artists with experience in 3D modeling and creation tools such as Blender to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how AI understands real-world professional tasks within your domain, such as 3D modeling,…"
+  },
+  {
+   "id": "jobicy:167471",
+   "title": "Engineering Manager",
+   "company": "Thrill Labs",
+   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/558bc445cdb0-221.webp",
+   "url": "https://jobicy.com/jobs/167471-engineering-manager-20",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "remote": true,
+   "worldwide": false,
+   "countries": [],
+   "regions": [
+    "EU"
+   ],
+   "locationText": "Europe",
+   "type": "Full-Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.75,
+    "structure": 0.25,
+    "curiosity": 0.75,
+    "ownership": 1,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-04T15:41:29.000Z",
+   "snippet": "About the company At Thrill Labs , we're not just building a gaming company; we're creating a global sensation. We are the innovative force behind Thrill.com , a groundbreaking crypto gaming venture set to launch soon! Our mission? To build the world’s most epic gaming brand and craft magical experiences for millions…"
+  },
+  {
+   "id": "jobicy:167467",
+   "title": "Senior Back End Engineer",
+   "company": "Thrill Labs",
+   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/558bc445cdb0-221.webp",
+   "url": "https://jobicy.com/jobs/167467-senior-back-end-engineer-3",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "remote": true,
+   "worldwide": false,
+   "countries": [],
+   "regions": [
+    "EU"
+   ],
+   "locationText": "Europe",
+   "type": "Full-Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.33,
+    "curiosity": 0.67
+   },
+   "postedAt": "2026-12-04T15:41:20.000Z",
+   "snippet": "About the company At Thrill Labs , we're not just building a gaming company; we're creating a global sensation. We are the innovative force behind Thrill.com , a groundbreaking crypto gaming venture set to launch soon! Our mission? To build the world’s most epic gaming brand and craft magical experiences for millions…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/handshake/jobs/game-developer",
    "title": "Game Developer",
