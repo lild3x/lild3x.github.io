@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-05T23:16:10.497Z",
+ "generatedAt": "2026-12-06T14:26:30.256Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 218
+   "jobs": 221
   },
   {
    "name": "Remotive",
@@ -14,10 +14,211 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 0
+   "jobs": 1
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/fixed-term-localization-project-manager",
+   "title": "Fixed-term Localization Project Manager",
+   "company": "Keywords Studios Plc",
+   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
+   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/fixed-term-localization-project-manager?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "India"
+   ],
+   "regions": [],
+   "locationText": "India",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "audio": 0.5,
+    "qa": 0.5,
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.33,
+    "structure": 0.33,
+    "curiosity": 0.17,
+    "ownership": 0.17,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-06T12:28:30.000Z",
+   "snippet": "As a leading game localization company, we offer integrated text, audio localization and localization QA for all regions, languages and platforms, ensuring a fully authentic offering for players worldwide. Our global footprint across Asia, Oceania, Europe, and the Americas enables us to run 24-hour follow-the-sun…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/longdue/jobs/narrative-designer",
+   "title": "Narrative Designer",
+   "company": "Longdue",
+   "logo": "https://cdn-images.himalayas.app/ovom2j6uy8nwcq31ebueoabyv6db",
+   "url": "https://himalayas.app/companies/longdue/jobs/narrative-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "South Africa"
+   ],
+   "regions": [],
+   "locationText": "South Africa",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "design": 1,
+    "narrative": 1,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.2,
+    "curiosity": 0.6,
+    "ownership": 0.2,
+    "composure": 0.4
+   },
+   "postedAt": "2026-12-06T11:27:43.000Z",
+   "snippet": "About the game Hopetown is a new narrative-first RPG inspired by Disco Elysium, being built by some of the team that worked on Disco Elysium, including Martin Luiga (founder of the ZA/UM Cultural Movement, writer of several characters on Disco Elysium, writer of the first short story in the Disco Elysium world),…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/vira-games/jobs/ai-game-designer",
+   "title": "AI Game Designer",
+   "company": "Vira Games",
+   "logo": "https://cdn-images.himalayas.app/dbbej3zd2dg9t9b0bylnc92d7obn",
+   "url": "https://himalayas.app/companies/vira-games/jobs/ai-game-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "regions": [],
+   "locationText": "Ukraine",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 0.5,
+    "design": 1
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1
+   },
+   "postedAt": "2026-12-06T07:29:55.000Z",
+   "snippet": "Vira Games — незалежна ігрова компанія, що спеціалізується на розробці та видавництві мобільних ігор. Наша команда — це творчий альянс, що об’єднує досвід, креативність, драйвовість і професіоналізм. Ми в пошуках AI Game Designer із сильною експертизою в Game Design на рівні Senior, який самостійно перетворюватиме…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/concepteur-trice-de-niveau-technique-technical-level-designer",
+   "title": "Concepteur(-trice) de niveau technique/ Technical Level Designer",
+   "company": "People Can Fly",
+   "logo": "https://cdn-images.himalayas.app/5889pjnihoh7ijl60bq5k7iqd0hz",
+   "url": "https://himalayas.app/companies/people-can-fly/jobs/concepteur-trice-de-niveau-technique-technical-level-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 1,
+    "design": 0.75,
+    "level": 1,
+    "art3d": 0.75,
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.25,
+    "structure": 0.5,
+    "curiosity": 1,
+    "ownership": 0.5
+   },
+   "postedAt": "2026-12-06T05:36:43.000Z",
+   "snippet": "Objectif principal du rôle: Créer, mettre en place et maintenir les éléments de conception du système, les outils et les flux de travail pour l'équipe dédiée à la conception des niveaux. Responsabilités: Mettre en place des scénarios de jouabilité à l'aide des outils existants afin de créer des éléments de jouabilité…"
+  },
+  {
+   "id": "jobicy:167682",
+   "title": "IT Operations Specialist",
+   "company": "Nex",
+   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/d849355a2e3e-221.webp",
+   "url": "https://jobicy.com/jobs/167682-it-operations-specialist",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full-Time",
+   "salary": "$130k–160k/yr",
+   "level": 4,
+   "skills": {
+    "networking": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.25,
+    "structure": 0.5,
+    "curiosity": 0.25,
+    "ownership": 0.75,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-06T05:34:17.000Z",
+   "snippet": "Nex is on a mission to help families rediscover the joy of movement. Created by parents for parents, Nex combines technology and play to deliver fun, social, and interactive experiences powered by natural body motion, encouraging kids and adults to move more, play more, and have fun together. Nex Playground, the…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/final-strike-games/jobs/ui-artist",
+   "title": "UI Artist",
+   "company": "Final Strike Games",
+   "logo": "https://cdn-images.himalayas.app/0bqi5optw90rfazh95wfdqrnqx9r",
+   "url": "https://himalayas.app/companies/final-strike-games/jobs/ui-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "unreal": 0.75,
+    "uiux": 1,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.75,
+    "structure": 0.25,
+    "curiosity": 0.5,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-06T02:39:39.000Z",
+   "snippet": "Position: UI Artist Employment Status: Full Time Work Location: United States (Remote), British Columbia, Canada (Remote) or Quebec, Canada (Remote) Overview Final Strike Games is an independent game-development studio with a passion for creating world-class multiplayer, shooter, and live-service games in Unreal…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/kinetic-games/jobs/experienced-gameplay-animator-6-month-ftc",
    "title": "Experienced Gameplay Animator (6-Month FTC)",
@@ -33,7 +234,7 @@
    ],
    "regions": [],
    "locationText": "United Kingdom",
-   "type": "Contractor",
+   "type": "Temporary",
    "salary": "",
    "level": 4,
    "skills": {
@@ -48,7 +249,7 @@
     "curiosity": 1,
     "composure": 0.17
    },
-   "postedAt": "2026-12-05T22:43:19.000Z",
+   "postedAt": "2026-12-06T01:41:02.000Z",
    "snippet": "About Kinetic Games We’re an independent games studio best known for creating Phasmophobia, enjoyed by millions of players worldwide. Our team is passionate, creative, and collaborative and we’re looking for someone equally enthusiastic about games to join our growing team. We’re a small but fast growing, friendly…"
   },
   {
@@ -315,38 +516,6 @@
    },
    "postedAt": "2026-12-04T19:30:19.000Z",
    "snippet": "Role description BeamNG is an independent game & software development studio, established in 2013 in Bremen, Germany. We are an international, remote-first team of almost 90 people. Our development focuses on state-of-the-art soft-body physics vehicle simulation, currently available as an early access videogame -…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/double-eleven/jobs/principal-low-level-graphics-programmer",
-   "title": "Principal Low-Level Graphics Programmer",
-   "company": "Double Eleven",
-   "logo": "https://cdn-images.himalayas.app/3czhm1lx3n2mjq1b77gthyig6btm",
-   "url": "https://himalayas.app/companies/double-eleven/jobs/principal-low-level-graphics-programmer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "United Kingdom",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "graphics": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.4,
-    "curiosity": 0.4,
-    "ownership": 1,
-    "composure": 0.2
-   },
-   "postedAt": "2026-12-04T17:11:07.000Z",
-   "snippet": "We’re looking for a Principal Low-Level Graphics Programmer to join our award winning team in Middlesbrough (UK), home to the beautiful North Yorkshire coastline and countryside. As a Principal Low-Level Rendering Programmer, you will help architect, implement, and steer the technical vision for our next-generation…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/handshake/jobs/3d-modeler",
@@ -704,109 +873,6 @@
    },
    "postedAt": "2026-12-02T17:37:50.000Z",
    "snippet": "About the role Tobspr is the studio behind shapez and shapez 2, specializing in factory and automation games. We’re now developing our next factory game in Unreal Engine 5. We’re looking for an experienced Lead Game Designer with a strong background in open-world exploration to shape how players discover, interact…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-russian-freelance-remote",
-   "title": "LQA Game Tester (Russian) - Freelance Remote",
-   "company": "Pole To Win International",
-   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
-   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-russian-freelance-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (40 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 2,
-   "skills": {
-    "gameplay": 0.5,
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.25,
-    "curiosity": 0.25
-   },
-   "postedAt": "2026-12-02T16:52:37.000Z",
-   "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay-6145305807",
-   "title": "Remote Freelance Game LQA Tester (English to Malay)",
-   "company": "TransPerfect",
-   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
-   "url": "https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay-6145305807?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Malaysia"
-   ],
-   "regions": [],
-   "locationText": "Malaysia",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.25,
-    "structure": 1,
-    "curiosity": 0.75,
-    "ownership": 0.25,
-    "composure": 1
-   },
-   "postedAt": "2026-12-02T16:52:09.000Z",
-   "snippet": "TransPerfect Games is a leading provider of bespoke and flexible videogame services, offering a wide range of solutions including translation, functional and localization game testing, certification testing, focus group and playtesting, player support and community management, cybersecurity and penetration testing,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/freelance-game-lqa-tester-chinese-to-english",
@@ -2169,6 +2235,41 @@
    },
    "postedAt": "2026-11-28T00:26:46.000Z",
    "snippet": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we’re part of a proud legacy of innovation and…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer",
+   "title": "Senior Video Editor & AI Motion Designer",
+   "company": "Wolf Games",
+   "logo": "",
+   "url": "https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$40–55/hr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5,
+    "design": 0.75,
+    "narrative": 1,
+    "audio": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.6,
+    "autonomy": 0.2,
+    "curiosity": 1,
+    "ownership": 0.6,
+    "composure": 0.4
+   },
+   "postedAt": "2026-11-28T00:26:20.000Z",
+   "snippet": "About the Role We're looking for a senior editor with extensive knowledge of AI video production and motion design to own our video production pipeline, from early creative concepting and storyboarding through editing, motion graphics, sound design, AI-generated sequences, and final delivery. You'll create cut scenes…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/crystal-dynamics/jobs/external-art-intern-characters-spring-2027",
@@ -3539,6 +3640,35 @@
    "snippet": "We've set the standard in kids entertainment. Come help us raise it. We're Lingokids , the #1 entertainment platform for young kids. Most kids content is designed to capture attention. We create experiences little ones genuinely love. Everything we make is created in-house to be seriously fun, with the good stuff…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator",
+   "title": "Smart Nonsense Video Editor/Animator",
+   "company": "Clipt",
+   "logo": "https://cdn-images.himalayas.app/4w0rs9f9rn5nxn351tqf3ug2df9x",
+   "url": "https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Philippines"
+   ],
+   "regions": [],
+   "locationText": "Philippines",
+   "type": "Full Time",
+   "salary": "PHP 90k/mo",
+   "level": 3,
+   "skills": {
+    "art3d": 1,
+    "audio": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1
+   },
+   "postedAt": "2026-11-22T16:58:40.000Z",
+   "snippet": "Can you animate funny videos like this? 👇 Why CAPTCHAs are getting so hard.. The Smartest Woman of all time I'm building the next Duolingo What if you don't turn on airplane mode?? If so, welcome to Smart Nonsense — your creative playground 🌈 We turn ideas into binge-worthy stories that make learning fun — and…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/softgames/jobs/ui-designer-casual-games-freelance-remote",
    "title": "UI Designer - Casual Games (Freelance Remote)",
    "company": "SOFTGAMES",
@@ -4349,79 +4479,6 @@
    "snippet": "As a Senior Combat Designer, you’ll focus on creating mechanics, scenarios and characters that contribute to deep yet accessible combat experiences for the player. You’ll be collaborating with Level Designers, Engineers, Animators and more to prototype, implement and polish all combat-related systems and content for…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/focus-entertainment/jobs/blackmill-games-multiplayer-game-designer-f-h-nb",
-   "title": "BLACKMILL GAMES - Multiplayer Game Designer (F/H/NB)",
-   "company": "Focus Entertainment",
-   "logo": "",
-   "url": "https://himalayas.app/companies/focus-entertainment/jobs/blackmill-games-multiplayer-game-designer-f-h-nb?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (40 countries)",
-   "type": "Full Time",
-   "salary": "EUR 3k–4k/mo",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.63,
-    "networking": 1,
-    "design": 1,
-    "production": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.33,
-    "structure": 0.33,
-    "curiosity": 1,
-    "ownership": 0.33
-   },
-   "postedAt": "2026-11-19T18:12:14.000Z",
-   "snippet": "BlackMill Games is looking for a Multiplayer Game Designer to work on our series of WW1-themed multiplayer first-person shooters. The ideal candidate has a strong experience in designing online game experience. This is a full-time, 5 days a week, fully remote position. Responsibilities You are in charge of reviewing…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/yallaplay/jobs/senior-game-prototype-developer",
    "title": "Senior Game Prototype Developer",
    "company": "YallaPlay",
@@ -4846,6 +4903,39 @@
    "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in Japan in 1994, Side has grown to become a global force in the video games industry, with over 40 studios…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/playtech/jobs/composer-sound-designer-9727996722",
+   "title": "Composer / Sound Designer",
+   "company": "Playtech",
+   "logo": "https://cdn-images.himalayas.app/ppuj84ue5uaak5rcelc88mrjk7mp",
+   "url": "https://himalayas.app/companies/playtech/jobs/composer-sound-designer-9727996722?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Bulgaria"
+   ],
+   "regions": [],
+   "locationText": "Bulgaria",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "design": 0.75,
+    "audio": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.2,
+    "structure": 0.2,
+    "curiosity": 0.6,
+    "ownership": 0.4
+   },
+   "postedAt": "2026-11-19T17:22:19.000Z",
+   "snippet": "Your influential mission. You will... Create in-game music in a variety of genres for online slot games. Design sound effects and musical parts for animations and game events. Prepare game packages in a variety of sound formats. Edit and mix sound for promo videos. Components for success. You... Possess 1+ years of…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-ukrainian-freelance-remote",
    "title": "LQA Game Tester (Ukrainian) - Freelance Remote",
    "company": "Pole To Win International",
@@ -5070,37 +5160,6 @@
    },
    "postedAt": "2026-11-19T17:11:04.000Z",
    "snippet": "What your weeks are going to look like Determine the most appropriate technical means to achieve the project’s objectives, taking into account constraints (technical, budgetary, and time-related); Ensure smooth communication with other departments (design, art, production) to ensure optimal integration of the…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/rbl-labs/jobs/full-stack-unity-game-developer",
-   "title": "Full stack Unity Game Developer",
-   "company": "RBL Labs",
-   "logo": "https://cdn-images.himalayas.app/enj4bd0hgl6pllgiw42v47qzd7ef",
-   "url": "https://himalayas.app/companies/rbl-labs/jobs/full-stack-unity-game-developer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Netherlands"
-   ],
-   "regions": [],
-   "locationText": "Netherlands",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "unity": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "ownership": 1,
-    "composure": 1
-   },
-   "postedAt": "2026-11-19T17:11:04.000Z",
-   "snippet": "We are looking for a seasoned Unity developer to join our team! Preferably the candidate should be able to work within European core hours. The job is fully remote. An ideal candidate has a strong knowledge of developing games using Unity. With a keen eye for detail, the candidate can code games that appease the…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/rbl-labs/jobs/ux-ui-designer-for-games",
@@ -6981,79 +7040,6 @@
    "snippet": "Senior Character Concept Artist (Remote/Permanent) Beffio Studio – Job Type: Permanent / Remote Location: European Union Countries Position Overview We are looking for a Senior Character Concept Artist who excels at designing stylized characters with strong personality, emotional depth, and narrative presence for our…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/senior-character-concept-artist-stylized-games-character-design-europe",
-   "title": "Senior Character Concept Artist (Stylized Games | Character Design) Europe",
-   "company": "Beffio",
-   "logo": "",
-   "url": "https://himalayas.app/companies/beffio/jobs/senior-character-concept-artist-stylized-games-character-design-europe?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (40 countries)",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "narrative": 0.75,
-    "art3d": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.17,
-    "curiosity": 0.33,
-    "ownership": 0.17,
-    "composure": 0.17
-   },
-   "postedAt": "2026-11-19T17:00:55.000Z",
-   "snippet": "Senior Character Concept Artist (Stylized Games | Character Design) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior Character Concept Artist with exceptional artistic taste and a passion for designing stylized characters that feel…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/brightrock-games/jobs/art-lead",
    "title": "Art Lead",
    "company": "Brightrock Games",
@@ -8272,6 +8258,38 @@
    "snippet": "Company Name: Final Strike Games , Inc. Job Title: Senior UI Engineer Hours: Monday – Friday, 8:00am to 6:00pm Location: 8561 154th Ave NE ste 240, Redmond, WA, US, 98052 Salary Range: $173,597.00 to $175,656.00 per year Job Description: Responsible for helping to build the architecture and systems of our multiplayer…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/longdue/jobs/narrative-writer",
+   "title": "Narrative Writer",
+   "company": "Longdue",
+   "logo": "https://cdn-images.himalayas.app/ovom2j6uy8nwcq31ebueoabyv6db",
+   "url": "https://himalayas.app/companies/longdue/jobs/narrative-writer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "South Africa"
+   ],
+   "regions": [],
+   "locationText": "South Africa",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.63,
+    "narrative": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 1,
+    "ownership": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-11-19T16:40:02.000Z",
+   "snippet": "About us At Longdue , we’re dedicated to crafting narrative-first, psychologically deep, RPGs. We focus on creating games with real depth—whether in our characters, environments or the stories we tell. We’re here to challenge your choices, your morality—everything you think you know. We’re here to make games where…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/homa-games/jobs/level-design-puzzle-turkish-speaker",
    "title": "Level Design - Puzzle (Turkish Speaker)",
    "company": "Homa Games",
@@ -8367,36 +8385,6 @@
    "snippet": "Schedule: One week contract, 8 hrs/day Employment Type: Contract/Project-based (1 week) Location: Remote, Philippines About the Project We are looking for dedicated and detail-oriented gamers to join us as Gameplay Data Collectors for an intensive, one-week data gathering project. In this role, you will playtest…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/bungie/jobs/senior-investment-designer-rewards-and-commerce",
-   "title": "Senior Investment Designer (Rewards and Commerce)",
-   "company": "Bungie",
-   "logo": "https://cdn-images.himalayas.app/0bdn53o1l76spmqe4xs25qte8r2g",
-   "url": "https://himalayas.app/companies/bungie/jobs/senior-investment-designer-rewards-and-commerce?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full Time",
-   "salary": "$124k–149k/yr",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "design": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.5
-   },
-   "postedAt": "2026-11-19T16:38:55.000Z",
-   "snippet": "Senior Investment Designer Do you dream about creating worlds imbued with real value and consequence? Can you imagine reward chases that excite and delight players without feeling like chores? Can you devise ways for players to meaningfully express themselves? If you answered yes to these questions, Bungie wants you…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/micro1/jobs/unreal-engine-developer",
    "title": "Unreal Engine Developer",
    "company": "micro1",
@@ -8424,6 +8412,39 @@
    },
    "postedAt": "2026-11-19T14:30:23.000Z",
    "snippet": "Role Title: Unreal Engine Developer Role Type: Contractor Location: Remote micro1 is engaging experienced Unreal Engine Developers to contribute their technical expertise to a customer project focused on training next-generation AI systems. In this role, you'll apply your hands-on game development and C++ programming…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/programmer-gameplay-ue4",
+   "title": "Programmer - Gameplay [UE4]",
+   "company": "Reach Game Studios Pty. Ltd.",
+   "logo": "",
+   "url": "https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/programmer-gameplay-ue4?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "regions": [],
+   "locationText": "Australia, New Zealand",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 1,
+    "structure": 1,
+    "ownership": 1
+   },
+   "postedAt": "2026-11-18T17:22:42.000Z",
+   "snippet": "Programmer - Gameplay Reach Game Studios is looking for a talented gameplay programmer (Unreal Engine) to join and lead the gameplay team for the studio's upcoming online FPS RPG, GLORY . Responsibilities: As a Gameplay Programmer you will be responsible for: Working with the Design Director to shape key gameplay…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/gardens-interactive/jobs/gameplay-engineer",
