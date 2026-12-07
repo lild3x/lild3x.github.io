@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:23:28.402Z",
+ "generatedAt": "2026-12-07T17:00:34.898Z",
  "sources": [
   {
    "name": "Himalayas",
@@ -14,10 +14,179 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 1
+   "jobs": 0
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/unity/jobs/developpeur-se-logiciel-senior-ecosysteme-android-senior-software-developer-9648949644",
+   "title": "Développeur(se) logiciel sénior, écosystème Android | Senior Software Developer,",
+   "company": "Unity",
+   "logo": "https://cdn-images.himalayas.app/qkmcbfqwf70xrujgz8utr0br038w",
+   "url": "https://himalayas.app/companies/unity/jobs/developpeur-se-logiciel-senior-ecosysteme-android-senior-software-developer-9648949644?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United States",
+   "type": "Full Time",
+   "salary": "CAD 125k–203k/yr",
+   "level": 4,
+   "skills": {
+    "unity": 0.75,
+    "graphics": 0.75,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.13,
+    "structure": 0.38,
+    "curiosity": 0.38,
+    "ownership": 0.13
+   },
+   "postedAt": "2026-12-07T12:57:43.000Z",
+   "snippet": "Nous recherchons un(e) développeur(se) logiciel sénior, établi(e) à Montréal, au Canada, ou travaillant à distance dans le fuseau horaire de la côte Est des États-Unis, pour se joindre à une nouvelle équipe de développement chargée d’assurer la prise en charge de la plateforme Unity pour un écosystème Android…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/nbcuniversal-com/jobs/staff-procedural-technical-artist",
+   "title": "Staff Procedural Technical Artist",
+   "company": "NBCUniversal",
+   "logo": "https://cdn-images.himalayas.app/qojcigpiup01cn80oiuzw95008la",
+   "url": "https://himalayas.app/companies/nbcuniversal-com/jobs/staff-procedural-technical-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "$140k–175k/yr",
+   "level": 4,
+   "skills": {
+    "unreal": 0.75,
+    "graphics": 1,
+    "art3d": 0.88
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.67,
+    "curiosity": 0.33,
+    "ownership": 1,
+    "composure": 0.33
+   },
+   "postedAt": "2026-12-07T11:59:43.000Z",
+   "snippet": "In this role, you will take procedurally generated 3D environments and objects built from real-world data and bring them to life inside Unreal Engine. Instead of working from scratch, you will be building the materials, shaders, and Blueprint-driven systems that make the procedurally generated assets look realistic,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/iconic21/jobs/2d-animator",
+   "title": "2D Animator",
+   "company": "ICONIC21",
+   "logo": "https://cdn-images.himalayas.app/2ce5h4sc5urj5lmsy6co58qco4bq",
+   "url": "https://himalayas.app/companies/iconic21/jobs/2d-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "regions": [],
+   "locationText": "Ukraine",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-12-07T07:26:59.000Z",
+   "snippet": "2D Animator Description We are looking for a talented 2D Animator to join our Art team and bring our slot games to life. You will work on a variety of in-game animations — from characters and backgrounds to symbols, visual effects, and UI elements - ensuring high visual quality, smooth performance, and optimized game…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/deck-13-interactive-gmbh/jobs/principal-game-programmer-f-m-x",
+   "title": "Principal Game Programmer (f/m/x)",
+   "company": "DECK 13 Interactive GmbH",
+   "logo": "https://cdn-images.himalayas.app/aywu2dq9blrjldk6zhnkvbbvstac",
+   "url": "https://himalayas.app/companies/deck-13-interactive-gmbh/jobs/principal-game-programmer-f-m-x?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 0.5,
+    "graphics": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "structure": 0.25,
+    "curiosity": 0.25,
+    "ownership": 1
+   },
+   "postedAt": "2026-12-07T06:18:09.000Z",
+   "snippet": "Your Quest: As our Principal Game Programmer (f/m/x) , you will be the most senior individual contributor on the programming team. Your mission includes setting the technical bar across Unreal Engine, our development tools, and gameplay. Additionally, you will own the hardest technical problems and drive architecture…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/gameplay-data-capture-specialist-remote-contract",
    "title": "🌏 Gameplay Data Capture Specialist | Remote - Contract",
@@ -269,39 +438,6 @@
    },
    "postedAt": "2026-12-06T05:36:43.000Z",
    "snippet": "Objectif principal du rôle: Créer, mettre en place et maintenir les éléments de conception du système, les outils et les flux de travail pour l'équipe dédiée à la conception des niveaux. Responsabilités: Mettre en place des scénarios de jouabilité à l'aide des outils existants afin de créer des éléments de jouabilité…"
-  },
-  {
-   "id": "jobicy:167682",
-   "title": "IT Operations Specialist",
-   "company": "Nex",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/d849355a2e3e-221.webp",
-   "url": "https://jobicy.com/jobs/167682-it-operations-specialist",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full-Time",
-   "salary": "$130k–160k/yr",
-   "level": 4,
-   "skills": {
-    "networking": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.25,
-    "structure": 0.5,
-    "curiosity": 0.25,
-    "ownership": 0.75,
-    "composure": 0.25
-   },
-   "postedAt": "2026-12-06T05:34:17.000Z",
-   "snippet": "Nex is on a mission to help families rediscover the joy of movement. Created by parents for parents, Nex combines technology and play to deliver fun, social, and interactive experiences powered by natural body motion, encouraging kids and adults to move more, play more, and have fun together. Nex Playground, the…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/final-strike-games/jobs/ui-artist",
@@ -1856,40 +1992,6 @@
    "snippet": "L’occasion Unity propulse la majorité des jeux mobiles les plus populaires et soutient des expériences 3D en temps réel dans presque tous les pays du monde. Lorsque les studios et les développeur(euse)s choisissent les outils qui leur permettront de créer, de lancer et de monétiser leurs produits, leur choix se porte…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/unity/jobs/developpeur-se-logiciel-senior-ecosysteme-android-senior-software-developer",
-   "title": "Développeur(se) logiciel sénior, écosystème Android | Senior Software Developer,",
-   "company": "Unity",
-   "logo": "https://cdn-images.himalayas.app/qkmcbfqwf70xrujgz8utr0br038w",
-   "url": "https://himalayas.app/companies/unity/jobs/developpeur-se-logiciel-senior-ecosysteme-android-senior-software-developer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "CAD 103k–161k/yr",
-   "level": 4,
-   "skills": {
-    "unity": 0.75,
-    "graphics": 0.75,
-    "production": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.13,
-    "structure": 0.38,
-    "curiosity": 0.38,
-    "ownership": 0.13
-   },
-   "postedAt": "2026-11-29T10:27:13.000Z",
-   "snippet": "L'opportunité Nous recherchons un(e) développeur(se) logiciel sénior, établi(e) à Montréal, au Canada, ou travaillant à distance dans le fuseau horaire de la côte Est des États-Unis, pour se joindre à une nouvelle équipe de développement chargée d’assurer la prise en charge de la plateforme Unity pour un écosystème…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/terac/jobs/game-developers-30-minute-interview-on-platform-selection",
    "title": "Game Developers: 30-Minute Interview on Platform Selection",
    "company": "Terac",
@@ -2210,38 +2312,6 @@
    "snippet": "Job Location: remote from Romania Budget: 30-40 euro/h Recruitment process: HR discussion Technical interview Role description: Our client is a new company building technology that syncs real-world live sporting event data (motion and positional data) with gaming environments in real time, so players can experience…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/hr-plus-talent-limited/jobs/project-manager-game-producer-startup-mobile-gaming-35-50k-2690805486",
-   "title": "Project Manager / Game Producer (Startup, Mobile Gaming 35-50k)",
-   "company": "HR Plus (Talent) Limited",
-   "logo": "https://cdn-images.himalayas.app/33qvg20s4bqbpf7ce8y8ov9elgx0",
-   "url": "https://himalayas.app/companies/hr-plus-talent-limited/jobs/project-manager-game-producer-startup-mobile-gaming-35-50k-2690805486?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Hong Kong"
-   ],
-   "regions": [],
-   "locationText": "Hong Kong",
-   "type": "Full Time",
-   "salary": "HKD 35–50/mo",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.5,
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.4,
-    "ownership": 0.2,
-    "composure": 0.8
-   },
-   "postedAt": "2026-11-28T00:30:39.000Z",
-   "snippet": "About the Role: Join an exciting startup company dedicated to setting up an office in Hong Kong and working closely with the chairman in end-to-end mobile game publishing and operation. As a Gaming Project Manager/Game Producer, you will have the opportunity to gain hands-on experience in establishing the Hong Kong…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/game-developer",
    "title": "Game Developer",
    "company": "Xperteez Technology",
@@ -2467,6 +2537,34 @@
    "snippet": "Job Title: Solar2D Game Developer Job Type: Contractor Location: Remote We are looking for experienced Solar2D developers to support an AI training project. In this role, you will use Solar2D to complete real-world 2D game development tasks and explain your workflows step by step. Your expertise will help improve how…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract",
+   "title": "🌎 Godot Game Engine Expert, Remote- Contract",
+   "company": "Xperteez Technology",
+   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$70–130/hr",
+   "level": 4,
+   "skills": {
+    "gameplay": 1
+   },
+   "engines": [
+    "Godot"
+   ],
+   "traits": {},
+   "postedAt": "2026-11-28T00:23:42.000Z",
+   "snippet": "Job Title: Godot Game Engine Expert Job Type: Contract Location: Remote Required Skills: Godot Game Development In this role, you will use Godot to complete real-world 2D and 3D game development tasks and explain your workflows step by step. Your expertise will help improve how AI systems understand game development.…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/godot-game-developer-remote-contract",
    "title": "🌍 Godot Game Developer, Remote- Contract",
    "company": "Xperteez Technology",
@@ -2500,34 +2598,6 @@
    },
    "postedAt": "2026-11-28T00:23:42.000Z",
    "snippet": "Role Title: Godot Game Developer Role Type: Contract Location: Remote Required Skills: Godot engine Gdscript C# Gameplay systems design Scene management Asset integration Visual scripting Game debugging Code review Performance optimization Playtesting Documentation Written communication Problem-solving Mentorship In…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract",
-   "title": "🌎 Godot Game Engine Expert, Remote- Contract",
-   "company": "Xperteez Technology",
-   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$70–130/hr",
-   "level": 4,
-   "skills": {
-    "gameplay": 1
-   },
-   "engines": [
-    "Godot"
-   ],
-   "traits": {},
-   "postedAt": "2026-11-28T00:23:42.000Z",
-   "snippet": "Job Title: Godot Game Engine Expert Job Type: Contract Location: Remote Required Skills: Godot Game Development In this role, you will use Godot to complete real-world 2D and 3D game development tasks and explain your workflows step by step. Your expertise will help improve how AI systems understand game development.…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/game-developer-remote-contract",
@@ -3706,35 +3776,6 @@
    "snippet": "We've set the standard in kids entertainment. Come help us raise it. We're Lingokids , the #1 entertainment platform for young kids. Most kids content is designed to capture attention. We create experiences little ones genuinely love. Everything we make is created in-house to be seriously fun, with the good stuff…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator",
-   "title": "Smart Nonsense Video Editor/Animator",
-   "company": "Clipt",
-   "logo": "https://cdn-images.himalayas.app/4w0rs9f9rn5nxn351tqf3ug2df9x",
-   "url": "https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Philippines"
-   ],
-   "regions": [],
-   "locationText": "Philippines",
-   "type": "Full Time",
-   "salary": "PHP 90k/mo",
-   "level": 3,
-   "skills": {
-    "art3d": 1,
-    "audio": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "curiosity": 1
-   },
-   "postedAt": "2026-11-22T16:58:40.000Z",
-   "snippet": "Can you animate funny videos like this? 👇 Why CAPTCHAs are getting so hard.. The Smartest Woman of all time I'm building the next Duolingo What if you don't turn on airplane mode?? If so, welcome to Smart Nonsense — your creative playground 🌈 We turn ideas into binge-worthy stories that make learning fun — and…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/softgames/jobs/ui-designer-casual-games-freelance-remote",
    "title": "UI Designer - Casual Games (Freelance Remote)",
    "company": "SOFTGAMES",
@@ -4210,37 +4251,6 @@
    "snippet": "Devoted Studios is a globally remote game development company specializing in Co-development, Porting, and End-to-End Art Production for the global gaming industry. We collaborate across time zones to support projects on all major platforms, engines and styles - from AAA titles to emerging technologies. Our team…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/software-mind/jobs/mes-senior-c-software-engineer-real-time-graphics-2521256543",
-   "title": "[MES] Senior C++ Software Engineer – Real-Time Graphics",
-   "company": "Software Mind",
-   "logo": "https://cdn-images.himalayas.app/hdgm3lg3adk5t1ewe0hmdxc5ao5r",
-   "url": "https://himalayas.app/companies/software-mind/jobs/mes-senior-c-software-engineer-real-time-graphics-2521256543?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Moldova"
-   ],
-   "regions": [],
-   "locationText": "Moldova",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "graphics": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 1,
-    "ownership": 1,
-    "composure": 1
-   },
-   "postedAt": "2026-11-20T06:40:16.000Z",
-   "snippet": "Project – the aim you’ll have Join a co-development engagement with a leading UK games studio that builds and ports titles across PC and console. You'll work embedded in the studio's engineering team on an existing real-time engine, delivering performance, rendering and platform work. Game experience is a plus, but…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/leland/jobs/game-development-coach",
    "title": "Game Development Coach",
    "company": "Leland",
@@ -4376,6 +4386,37 @@
    },
    "postedAt": "2026-11-19T23:32:30.000Z",
    "snippet": "Are you on a mission to create games that bond players together into deeply invested communities? Are you fascinated by IPs that blend genres in interesting ways and approach UXUI in potentially novel ways? Are you delighted by game interfaces that make it frictionless to play with friends? Do you spend time…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/software-mind/jobs/mes-senior-c-software-engineer-real-time-graphics-113208572",
+   "title": "[MES] Senior C++ Software Engineer – Real-Time Graphics",
+   "company": "Software Mind",
+   "logo": "https://cdn-images.himalayas.app/hdgm3lg3adk5t1ewe0hmdxc5ao5r",
+   "url": "https://himalayas.app/companies/software-mind/jobs/mes-senior-c-software-engineer-real-time-graphics-113208572?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Poland"
+   ],
+   "regions": [],
+   "locationText": "Poland",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "graphics": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 1,
+    "ownership": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-11-19T23:08:52.000Z",
+   "snippet": "Project – the aim you’ll have Join a co-development engagement with a leading UK games studio that builds and ports titles across PC and console. You'll work embedded in the studio's engineering team on an existing real-time engine, delivering performance, rendering and platform work. Game experience is a plus, but…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/senior-gameplay-programmer-camera",
@@ -4543,43 +4584,6 @@
    },
    "postedAt": "2026-11-19T18:19:52.000Z",
    "snippet": "As a Senior Combat Designer, you’ll focus on creating mechanics, scenarios and characters that contribute to deep yet accessible combat experiences for the player. You’ll be collaborating with Level Designers, Engineers, Animators and more to prototype, implement and polish all combat-related systems and content for…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/yallaplay/jobs/senior-game-prototype-developer",
-   "title": "Senior Game Prototype Developer",
-   "company": "YallaPlay",
-   "logo": "https://cdn-images.himalayas.app/al5klte7ojv71oe0a40e43qzkigj",
-   "url": "https://himalayas.app/companies/yallaplay/jobs/senior-game-prototype-developer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "regions": [],
-   "locationText": "United Arab Emirates",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "networking": 1,
-    "design": 0.5,
-    "uiux": 0.75,
-    "audio": 0.63,
-    "qa": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.14,
-    "autonomy": 0.14,
-    "curiosity": 1,
-    "ownership": 0.29,
-    "composure": 0.43
-   },
-   "postedAt": "2026-11-19T18:11:10.000Z",
-   "snippet": "Who We Are At YallaPlay , We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/creative-chaos/jobs/unreal-engine-game-developer",
@@ -8432,6 +8436,39 @@
    "snippet": "Role Title: Unreal Engine Developer Role Type: Contractor Location: Remote micro1 is engaging experienced Unreal Engine Developers to contribute their technical expertise to a customer project focused on training next-generation AI systems. In this role, you'll apply your hands-on game development and C++ programming…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/programmer-gameplay-ue4",
+   "title": "Programmer - Gameplay [UE4]",
+   "company": "Reach Game Studios Pty. Ltd.",
+   "logo": "",
+   "url": "https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/programmer-gameplay-ue4?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "regions": [],
+   "locationText": "Australia, New Zealand",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 1,
+    "structure": 1,
+    "ownership": 1
+   },
+   "postedAt": "2026-11-18T17:22:42.000Z",
+   "snippet": "Programmer - Gameplay Reach Game Studios is looking for a talented gameplay programmer (Unreal Engine) to join and lead the gameplay team for the studio's upcoming online FPS RPG, GLORY . Responsibilities: As a Gameplay Programmer you will be responsible for: Working with the Design Director to shape key gameplay…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/gardens-interactive/jobs/gameplay-engineer",
    "title": "Gameplay Engineer",
    "company": "Gardens Interactive",
@@ -8563,37 +8600,6 @@
    },
    "postedAt": "2026-11-02T13:22:30.000Z",
    "snippet": "Role Title: Godot Game Developer Role Type: Contractor Location: Remote micro1 is engaging Godot Game Developers to participate in a dynamic project for a valued customer, focusing on crafting engaging interactive experiences using the Godot engine. In this role, you'll apply your expertise to help train…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/proxima/jobs/senior-technical-3d-artist-character-focus",
-   "title": "Senior Technical 3D Artist (Character Focus)",
-   "company": "Proxima",
-   "logo": "",
-   "url": "https://himalayas.app/companies/proxima/jobs/senior-technical-3d-artist-character-focus?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unity": 0.75,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "curiosity": 1,
-    "ownership": 0.5,
-    "composure": 0.5
-   },
-   "postedAt": "2026-10-23T02:53:23.000Z",
-   "snippet": "Company: Proxima Studios (Creators of Suck Up!) Location: Remote / Flexible Role Type: Full-Time Contract or Permanent About Us We are the indie team behind Suck Up!, where we turned goofy social deduction and conversational AI into pure comedic chaos (with over 200m views on YouTube). Now, we are building our next…"
   }
  ]
 }
