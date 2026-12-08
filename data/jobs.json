@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-07T17:00:34.898Z",
+ "generatedAt": "2026-12-08T05:41:41.208Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 222
+   "jobs": 224
   },
   {
    "name": "Remotive",
@@ -18,6 +18,192 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/3d-character-animator-cartoon",
+   "title": "3D Character Animator (Cartoon)",
+   "company": "iLogos Game Studios",
+   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
+   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/3d-character-animator-cartoon?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Estonia"
+   ],
+   "regions": [],
+   "locationText": "Estonia",
+   "type": "Temporary",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.88,
+    "unity": 0.63,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.67,
+    "ownership": 0.33,
+    "composure": 0.33
+   },
+   "postedAt": "2026-12-08T00:37:01.000Z",
+   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator",
+   "title": "2D UI Motion Designer / Spine Animator",
+   "company": "iLogos Game Studios",
+   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
+   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": true,
+   "countries": [],
+   "regions": [],
+   "locationText": "Worldwide",
+   "type": "Temporary",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "design": 0.75,
+    "uiux": 0.88,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-12-07T20:16:44.000Z",
+   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies.…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/hr-plus-talent-limited/jobs/project-manager-game-producer-startup-mobile-gaming-35-50k-2690805486",
+   "title": "Project Manager / Game Producer (Startup, Mobile Gaming 35-50k)",
+   "company": "HR Plus (Talent) Limited",
+   "logo": "https://cdn-images.himalayas.app/33qvg20s4bqbpf7ce8y8ov9elgx0",
+   "url": "https://himalayas.app/companies/hr-plus-talent-limited/jobs/project-manager-game-producer-startup-mobile-gaming-35-50k-2690805486?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "regions": [],
+   "locationText": "Hong Kong",
+   "type": "Full Time",
+   "salary": "HKD 35–50/mo",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5,
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.4,
+    "ownership": 0.2,
+    "composure": 0.8
+   },
+   "postedAt": "2026-12-07T19:31:04.000Z",
+   "snippet": "About the Role: Join an exciting startup company dedicated to setting up an office in Hong Kong and working closely with the chairman in end-to-end mobile game publishing and operation. As a Gaming Project Manager/Game Producer, you will have the opportunity to gain hands-on experience in establishing the Hong Kong…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/yallaplay/jobs/senior-game-prototype-developer",
+   "title": "Senior Game Prototype Developer",
+   "company": "YallaPlay",
+   "logo": "https://cdn-images.himalayas.app/al5klte7ojv71oe0a40e43qzkigj",
+   "url": "https://himalayas.app/companies/yallaplay/jobs/senior-game-prototype-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "regions": [],
+   "locationText": "United Arab Emirates",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "networking": 1,
+    "design": 0.5,
+    "uiux": 0.75,
+    "audio": 0.63,
+    "qa": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.14,
+    "autonomy": 0.14,
+    "curiosity": 1,
+    "ownership": 0.29,
+    "composure": 0.43
+   },
+   "postedAt": "2026-12-07T16:52:55.000Z",
+   "snippet": "Who We Are At YallaPlay , We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/ai-programmer-malta-remote",
+   "title": "AI Programmer (Malta/Remote)",
+   "company": "Play Magic",
+   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
+   "url": "https://himalayas.app/companies/play-magic/jobs/ai-programmer-malta-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Malta"
+   ],
+   "regions": [],
+   "locationText": "Malta",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "ownership": 1
+   },
+   "postedAt": "2026-12-07T16:47:33.000Z",
+   "snippet": "- Malta or remote, fulltime RESPONSIBILITIES: Integrating AI behavior and systems for various projects and games using provided engine and software available (Unreal 4 or proprietary engines) Collaborating with Game Designers to achieve high-quality results and proactively address issues. Providing game designers with…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/7732977812",
+   "title": "ゲームエンジンプログラマー",
+   "company": "Keywords Studios Plc",
+   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
+   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/7732977812?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Japan"
+   ],
+   "regions": [],
+   "locationText": "Japan",
+   "type": "Full Time",
+   "salary": "JPY 400k–640k/mo",
+   "level": 4,
+   "skills": {
+    "unity": 0.5
+   },
+   "engines": [],
+   "traits": {},
+   "postedAt": "2026-12-07T16:44:24.000Z",
+   "snippet": "Wizcorpでは、次世代コンソール向けのエキサイティングなプロジェクトに携わるゲームエンジンプログラマーを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。 このポジションに向いている方 👨‍🦰👩‍🦳🧑‍🦲 カスタムエンジンでの実務経験が数年あり、コンソール向けゲームのリリース経験をお持ちの方。C++を得意とし、エンジンアーキテクチャ自体に深く踏み込んで改善を行うことに抵抗がない方。 当てはまる方、ぜひご応募ください! 業務内容 🎮📆🕹️…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/unity/jobs/developpeur-se-logiciel-senior-ecosysteme-android-senior-software-developer-9648949644",
    "title": "Développeur(se) logiciel sénior, écosystème Android | Senior Software Developer,",
@@ -50,7 +236,7 @@
     "curiosity": 0.38,
     "ownership": 0.13
    },
-   "postedAt": "2026-12-07T12:57:43.000Z",
+   "postedAt": "2026-12-07T16:40:18.000Z",
    "snippet": "Nous recherchons un(e) développeur(se) logiciel sénior, établi(e) à Montréal, au Canada, ou travaillant à distance dans le fuseau horaire de la côte Est des États-Unis, pour se joindre à une nouvelle équipe de développement chargée d’assurer la prise en charge de la plateforme Unity pour un écosystème Android…"
   },
   {
@@ -217,32 +403,6 @@
    },
    "postedAt": "2026-12-06T19:30:19.000Z",
    "snippet": "Job Title: AAA Gameplay Data Capture Specialist Job Type: Contract {Pay Per Task Model} Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/7732977812",
-   "title": "ゲームエンジンプログラマー",
-   "company": "Keywords Studios Plc",
-   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
-   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/7732977812?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Japan"
-   ],
-   "regions": [],
-   "locationText": "Japan",
-   "type": "Full Time",
-   "salary": "JPY 400k–640k/mo",
-   "level": 4,
-   "skills": {
-    "unity": 0.5
-   },
-   "engines": [],
-   "traits": {},
-   "postedAt": "2026-12-06T19:13:18.000Z",
-   "snippet": "Wizcorpでは、次世代コンソール向けのエキサイティングなプロジェクトに携わるゲームエンジンプログラマーを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。 このポジションに向いている方 👨‍🦰👩‍🦳🧑‍🦲 カスタムエンジンでの実務経験が数年あり、コンソール向けゲームのリリース経験をお持ちの方。C++を得意とし、エンジンアーキテクチャ自体に深く踏み込んで改善を行うことに抵抗がない方。 当てはまる方、ぜひご応募ください! 業務内容 🎮📆🕹️…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/gameplay-programmer-malta-remote",
@@ -997,39 +1157,6 @@
    },
    "postedAt": "2026-12-03T09:35:36.000Z",
    "snippet": "About the role Please apply via our recruitment agency 8bit via By applying you agree for your data to be processed by 8Bit for the purposes of this recruitment. We're looking for a Senior level Networking Engineer to build co-op multiplayer for our next factory game in Unreal Engine 5. Co-op sits on top of a large,…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/spacex/jobs/ai-tutor-design-temporary",
-   "title": "AI Tutor, Design - Temporary",
-   "company": "SpaceX",
-   "logo": "https://cdn-images.himalayas.app/um5b5dlslejs6h2ma4l26zevnld4",
-   "url": "https://himalayas.app/companies/spacex/jobs/ai-tutor-design-temporary?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Australia",
-    "Canada",
-    "United Kingdom",
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "North America (4 countries)",
-   "type": "Temporary",
-   "salary": "$35–75/hr",
-   "level": 2,
-   "skills": {
-    "design": 0.63,
-    "uiux": 0.63
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 1
-   },
-   "postedAt": "2026-12-03T03:17:24.000Z",
-   "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceX SI is building Super…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/tripledot-studios/jobs/product-artist",
@@ -3033,37 +3160,6 @@
    "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-concept-artist-stylized-cartoon-mobile-games",
-   "title": "2D Concept Artist (Stylized Cartoon / Mobile Games)",
-   "company": "iLogos Game Studios",
-   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
-   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/2d-concept-artist-stylized-cartoon-mobile-games?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Estonia"
-   ],
-   "regions": [],
-   "locationText": "Estonia",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.33,
-    "ownership": 0.33,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-26T18:01:37.000Z",
-   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We're…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/vira-games/jobs/ai-game-architect",
    "title": "AI Game Architect",
    "company": "Vira Games",
@@ -3158,38 +3254,6 @@
    },
    "postedAt": "2026-11-26T12:56:00.000Z",
    "snippet": "Join Cinnamon to make the Roblox games you want to build. Once you’re on the team, you’ll pitch your own ideas through our greenlight process. If your game is approved, we’ll fund development, hire the team with you and back the launch. You’ll lead the creative direction. The Role We’re looking for a game maker to…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-game-artist-stylized",
-   "title": "2D Game Artist (Stylized)",
-   "company": "iLogos Game Studios",
-   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
-   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/2d-game-artist-stylized?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Estonia"
-   ],
-   "regions": [],
-   "locationText": "Estonia",
-   "type": "Part Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "unity": 0.5,
-    "networking": 0.5,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.33,
-    "composure": 0.67
-   },
-   "postedAt": "2026-11-26T12:18:39.000Z",
-   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/lingaro/jobs/bi-full-stack-developer",
@@ -3320,40 +3384,6 @@
    },
    "postedAt": "2026-11-26T04:29:38.000Z",
    "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/3d-generalist-artist-stylized-mobile-games",
-   "title": "3D Generalist Artist (Stylized / Mobile Games)",
-   "company": "iLogos Game Studios",
-   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
-   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/3d-generalist-artist-stylized-mobile-games?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Estonia"
-   ],
-   "regions": [],
-   "locationText": "Estonia",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.5,
-    "unity": 0.75,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "structure": 1,
-    "curiosity": 0.5,
-    "composure": 1
-   },
-   "postedAt": "2026-11-26T03:51:36.000Z",
-   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We're…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/hypemasters/jobs/qa-manual-tester-gaming",
@@ -3774,6 +3804,35 @@
    },
    "postedAt": "2026-11-23T14:27:25.000Z",
    "snippet": "We've set the standard in kids entertainment. Come help us raise it. We're Lingokids , the #1 entertainment platform for young kids. Most kids content is designed to capture attention. We create experiences little ones genuinely love. Everything we make is created in-house to be seriously fun, with the good stuff…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator",
+   "title": "Smart Nonsense Video Editor/Animator",
+   "company": "Clipt",
+   "logo": "https://cdn-images.himalayas.app/4w0rs9f9rn5nxn351tqf3ug2df9x",
+   "url": "https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Philippines"
+   ],
+   "regions": [],
+   "locationText": "Philippines",
+   "type": "Full Time",
+   "salary": "PHP 90k/mo",
+   "level": 3,
+   "skills": {
+    "art3d": 1,
+    "audio": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1
+   },
+   "postedAt": "2026-11-22T16:58:40.000Z",
+   "snippet": "Can you animate funny videos like this? 👇 Why CAPTCHAs are getting so hard.. The Smartest Woman of all time I'm building the next Duolingo What if you don't turn on airplane mode?? If so, welcome to Smart Nonsense — your creative playground 🌈 We turn ideas into binge-worthy stories that make learning fun — and…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/softgames/jobs/ui-designer-casual-games-freelance-remote",
@@ -6520,39 +6579,6 @@
    "snippet": "Firesprite is a visionary game development studio where immersive experiences meet unforgettable storytelling. We build showcase titles for PlayStation platforms as part of the PlayStation Studios family. Our innovative games take players on thrilling journeys, with memorable characters and captivating narratives. Our…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/harold-jean-louis-inc/jobs/remote-internship-video-animator",
-   "title": "REMOTE INTERNSHIP- Video Animator",
-   "company": "Harold Jean-Louis, Inc.",
-   "logo": "https://cdn-images.himalayas.app/jeki7sxhyje2lo2rwenug2j90mk6",
-   "url": "https://himalayas.app/companies/harold-jean-louis-inc/jobs/remote-internship-video-animator?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Intern",
-   "salary": "",
-   "level": 1,
-   "skills": {
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 1,
-    "structure": 1,
-    "curiosity": 1,
-    "ownership": 1,
-    "composure": 1
-   },
-   "postedAt": "2026-11-19T17:02:46.000Z",
-   "snippet": "Seeking a skilled, creative, driven animation designer/graphics designer to create short animated how to video’s. In most cases, the script is fully written but there will be some projects where you will brainstorm with a team to write a script; create a storyboard, and ultimately create the animated videos.…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi",
    "title": "Freelance Marketing Artists: Video Ad Producers, Motion Graphics Designers,,Vi",
    "company": "Tamatem",
@@ -7110,6 +7136,79 @@
    "snippet": "Senior Character Concept Artist (Remote/Permanent) Beffio Studio – Job Type: Permanent / Remote Location: European Union Countries Position Overview We are looking for a Senior Character Concept Artist who excels at designing stylized characters with strong personality, emotional depth, and narrative presence for our…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/senior-character-concept-artist-stylized-games-character-design-europe",
+   "title": "Senior Character Concept Artist (Stylized Games | Character Design) Europe",
+   "company": "Beffio",
+   "logo": "",
+   "url": "https://himalayas.app/companies/beffio/jobs/senior-character-concept-artist-stylized-games-character-design-europe?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "narrative": 0.75,
+    "art3d": 0.88
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.17,
+    "curiosity": 0.33,
+    "ownership": 0.17,
+    "composure": 0.17
+   },
+   "postedAt": "2026-11-19T17:00:55.000Z",
+   "snippet": "Senior Character Concept Artist (Stylized Games | Character Design) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior Character Concept Artist with exceptional artistic taste and a passion for designing stylized characters that feel…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/brightrock-games/jobs/art-lead",
    "title": "Art Lead",
    "company": "Brightrock Games",
@@ -7327,6 +7426,54 @@
    },
    "postedAt": "2026-11-19T17:00:48.000Z",
    "snippet": "Senior VFX Artist (Stylized Games | Unity3D) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior VFX Artist with exceptional artistic taste and a passion for creating expressive, impactful, and visually memorable real-time effects for game…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/character-art-director-stylized-mobile-na-time-zones",
+   "title": "Character Art Director (Stylized / Mobile | NA Time Zones)",
+   "company": "Beffio",
+   "logo": "",
+   "url": "https://himalayas.app/companies/beffio/jobs/character-art-director-stylized-mobile-na-time-zones?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Bahamas",
+    "Barbados",
+    "Belize",
+    "Canada",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "El Salvador",
+    "Guatemala",
+    "Haiti",
+    "Honduras",
+    "Jamaica",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Puerto Rico",
+    "Trinidad and Tobago",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Latin America (18 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.88,
+    "narrative": 0.88
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.14,
+    "ownership": 0.57
+   },
+   "postedAt": "2026-11-19T17:00:48.000Z",
+   "snippet": "Character Art Director (Stylized Games | Mobile | NA Time Zones) Location: Remote | North American Time Zones Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Character Art Director with exceptional artistic taste and a passion for creating stylized characters full of personality,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/mythwright/jobs/senior-3d-generalist-artist",
@@ -7657,41 +7804,6 @@
    },
    "postedAt": "2026-11-19T16:53:44.000Z",
    "snippet": "At Netflix , our mission is to entertain the world. Together, we are writing the next episode - pushing the boundaries of storytelling, global fandom and making the unimaginable a reality. We are a dream team obsessed with the uncomfortable excitement of discovering what happens when you merge creativity, intuition…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/xsolla/jobs/game-designer-mid-senior",
-   "title": "Game Designer (Mid/Senior)",
-   "company": "Xsolla",
-   "logo": "https://cdn-images.himalayas.app/7vgihn46xneh0fp0rtrhg9hq8m63",
-   "url": "https://himalayas.app/companies/xsolla/jobs/game-designer-mid-senior?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Serbia"
-   ],
-   "regions": [],
-   "locationText": "Serbia",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "design": 1,
-    "qa": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.17,
-    "structure": 0.17,
-    "curiosity": 0.17,
-    "ownership": 0.33,
-    "composure": 0.17
-   },
-   "postedAt": "2026-11-19T16:53:10.000Z",
-   "snippet": "ABOUT YOU We are working on a hardcore medieval sandbox MMORPG built around player-driven gameplay, crafting, resource management, territorial warfare, and complex economic and progression systems.The project features a mature and highly interconnected gameplay ecosystem and is currently undergoing an active…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/modsquad/jobs/remote-technical-customer-support-qa-and-game-dev",
