@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:41:41.208Z",
+ "generatedAt": "2026-12-09T02:38:33.222Z",
  "sources": [
   {
    "name": "Himalayas",
@@ -18,6 +18,195 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/optiplay/jobs/2d-animator-spine",
+   "title": "2D Animator (Spine)",
+   "company": "Optiplay",
+   "logo": "https://cdn-images.himalayas.app/sd9ksei312a5mfudgkv1hy30gdem",
+   "url": "https://himalayas.app/companies/optiplay/jobs/2d-animator-spine?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Poland"
+   ],
+   "regions": [],
+   "locationText": "Poland",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "graphics": 0.63,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "curiosity": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-12-09T02:25:25.000Z",
+   "snippet": "What you’ll do Bring games to life: Create and rig high-quality animations for characters, environments, and UI using Spine; VFX & Polish: Develop visual effects and fine-tune existing animations to ensure perfect timing, squash & stretch, and readability; Technical Setup: Prepare and optimize assets for engine…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/sawhorse-productions/jobs/roblox-environmental-artist",
+   "title": "Roblox Environmental Artist",
+   "company": "Sawhorse Productions",
+   "logo": "https://cdn-images.himalayas.app/x7x4vu0tehqxmeg5pub4jrp7mp49",
+   "url": "https://himalayas.app/companies/sawhorse-productions/jobs/roblox-environmental-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$30–45/hr",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.75,
+    "narrative": 0.75,
+    "art3d": 1
+   },
+   "engines": [
+    "Roblox"
+   ],
+   "traits": {
+    "collab": 1,
+    "structure": 0.13,
+    "curiosity": 0.63
+   },
+   "postedAt": "2026-12-08T22:49:57.000Z",
+   "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mihayo/jobs/senior-gameplay-programmer-ai-ca",
+   "title": "Senior Gameplay Programmer AI [CA]",
+   "company": "HoYoverse",
+   "logo": "",
+   "url": "https://himalayas.app/companies/mihayo/jobs/senior-gameplay-programmer-ai-ca?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.5,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-08T22:36:05.000Z",
+   "snippet": "We are searching for a candidate who is passionate about enhancing developer productivity through workflow focused solutions. As a member of the vehicle team, you will be responsible for working together with designers to architect gameplay systems, APIs, and features within Unreal Engine on schedule. Design,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/senior-animation-programmer-mexico-remote",
+   "title": "Senior Animation Programmer (Mexico/Remote)",
+   "company": "Play Magic",
+   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
+   "url": "https://himalayas.app/companies/play-magic/jobs/senior-animation-programmer-mexico-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Mexico"
+   ],
+   "regions": [],
+   "locationText": "Mexico",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.5,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 1
+   },
+   "postedAt": "2026-12-08T17:05:18.000Z",
+   "snippet": "Mexico or remote, fulltime Your responsibilities: Develop and maintain advanced character animation systems in UE4/UE5; Prototype, research into and develop new animation techniques, such as: procedural or physics-based animation, motion matching, etc.; Work closely with riggers, animators, designers, and other teams…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/experienced-ue4-ue5-programmer-mexico-remote",
+   "title": "Experienced UE4/UE5 Programmer (Mexico/Remote)",
+   "company": "Play Magic",
+   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
+   "url": "https://himalayas.app/companies/play-magic/jobs/experienced-ue4-ue5-programmer-mexico-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Mexico"
+   ],
+   "regions": [],
+   "locationText": "Mexico",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.88,
+    "unreal": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "curiosity": 1,
+    "ownership": 0.5
+   },
+   "postedAt": "2026-12-08T17:05:16.000Z",
+   "snippet": "Mexico or remote, fulltime YOUR RESPONSIBILITIES Integrating gameplay systems for various projects and games using provided engine and software available (Unreal 4/ Unreal 5) Iterative collaboration with Game Designers to achieve high-quality results and proactively address issues. Providing game designers with the…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/weltenbauer-software/jobs/character-animator-w-m-d",
+   "title": "Character Animator w/m/d",
+   "company": "weltenbauer Software",
+   "logo": "https://cdn-images.himalayas.app/l3rcj1mkb3b22q2mtam2uj6qcm7r",
+   "url": "https://himalayas.app/companies/weltenbauer-software/jobs/character-animator-w-m-d?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Germany"
+   ],
+   "regions": [],
+   "locationText": "Germany",
+   "type": "Temporary",
+   "salary": "",
+   "level": 2,
+   "skills": {
+    "gameplay": 0.5,
+    "unreal": 0.5,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-12-08T08:22:50.000Z",
+   "snippet": "wir suchen... Für unser Team suchen wir einen Character Animator, der/die unsere Charaktere mit starkem Gefühl für realistische Bewegung zum Leben erweckt. Du erstellst hochwertige Animationen (Keyframe und MoCap-basiert) und arbeitest eng mit Tech Art, Design und Art zusammen, damit Bewegungen und Aktionen in unserem…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/3d-character-animator-cartoon",
    "title": "3D Character Animator (Cartoon)",
@@ -763,36 +952,6 @@
    },
    "postedAt": "2026-12-05T12:05:05.000Z",
    "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in Japan in 1994, Side has grown to become a global force in the video games industry, with over 40 studios…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/insomniac-games/jobs/senior-animator-cinematics-facial-contract",
-   "title": "Senior Animator - Cinematics Facial (CONTRACT)",
-   "company": "Insomniac Games",
-   "logo": "https://cdn-images.himalayas.app/0eozxphgf3b16uprj7jvt69i2w3z",
-   "url": "https://himalayas.app/companies/insomniac-games/jobs/senior-animator-cinematics-facial-contract?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$69.5–87/hr",
-   "level": 4,
-   "skills": {
-    "art3d": 1,
-    "production": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "composure": 0.5
-   },
-   "postedAt": "2026-12-05T09:27:09.000Z",
-   "snippet": "This position is for temporary engagement through our staffing partner, Yoh Enterprise Solutions. This is a 12-month contract. Insomniac Games is looking for a Senior Animator - Cinematics Facial. In this role, the Senior Animator - Cinematics Facial is responsible for creating high-quality in-game cinematic facial…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/gameplay-ai-programmer",
@@ -1748,40 +1907,6 @@
    "snippet": "Course Instructor Position – Online Master's Degree in Game Development (Evergreen) Located in Redmond, Washington, DigiPen Institute of Technology is a private college that offers undergraduate degree programs in Computer Science, Game Design, Digital Audio and Music, and Digital Art and Animation, as well as…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/insomniac-games/jobs/senior-mission-designer-contract",
-   "title": "Senior Mission Designer (CONTRACT)",
-   "company": "Insomniac Games",
-   "logo": "https://cdn-images.himalayas.app/0eozxphgf3b16uprj7jvt69i2w3z",
-   "url": "https://himalayas.app/companies/insomniac-games/jobs/senior-mission-designer-contract?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "design": 1,
-    "narrative": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.14,
-    "curiosity": 0.71,
-    "ownership": 0.29,
-    "composure": 0.14
-   },
-   "postedAt": "2026-12-01T08:27:42.000Z",
-   "snippet": "This position is for temporary engagement through our staffing partner, Yoh Enterprise Solutions. This is a 6-month contract. Insomniac is looking for a Contract Senior Mission Designer. This contract role is accountable for the quality and on-time delivery of one or more full mission experiences, including initial…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/yallaplay/jobs/mobile-game-developer-2961947407",
    "title": "Mobile Game Developer",
    "company": "YallaPlay",
@@ -2565,40 +2690,6 @@
    },
    "postedAt": "2026-11-28T00:26:15.000Z",
    "snippet": "Crystal Dynamics is constantly seeking the best gaming talent worldwide to add to our 30-plus year legacy of game development creating new and iconic franchises. We are committed to making great games with great people and living the dream while doing it. Benefits for our regular full-time positions include, but are…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/insomniac-games/jobs/senior-combat-designer-enemies-bosses",
-   "title": "Senior Combat Designer (Enemies / Bosses)",
-   "company": "Insomniac Games",
-   "logo": "https://cdn-images.himalayas.app/0eozxphgf3b16uprj7jvt69i2w3z",
-   "url": "https://himalayas.app/companies/insomniac-games/jobs/senior-combat-designer-enemies-bosses?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$70–90/hr",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "unreal": 0.75,
-    "design": 1,
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.83,
-    "structure": 0.17,
-    "curiosity": 1,
-    "ownership": 0.33
-   },
-   "postedAt": "2026-11-28T00:25:41.000Z",
-   "snippet": "This position is for temporary engagement through our staffing partner, Yoh Enterprise Solutions. This is a 6-month contract. Insomniac Games is looking for a Senior Combat Designer (Enemies/Bosses). In this role, the Senior Combat Designer (Enemies/Bosses) is accountable for the quality and on-time delivery of combat…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/crystal-dynamics/jobs/game-design-intern-spring-2027",
@@ -4643,38 +4734,6 @@
    },
    "postedAt": "2026-11-19T18:19:52.000Z",
    "snippet": "As a Senior Combat Designer, you’ll focus on creating mechanics, scenarios and characters that contribute to deep yet accessible combat experiences for the player. You’ll be collaborating with Level Designers, Engineers, Animators and more to prototype, implement and polish all combat-related systems and content for…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/creative-chaos/jobs/unreal-engine-game-developer",
-   "title": "Unreal Engine Game Developer",
-   "company": "Creative Chaos",
-   "logo": "https://cdn-images.himalayas.app/8ed5qmz8a7mcrs8ppsg6lp9fmuwr",
-   "url": "https://himalayas.app/companies/creative-chaos/jobs/unreal-engine-game-developer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "regions": [],
-   "locationText": "Pakistan",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "unreal": 1,
-    "networking": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.4,
-    "ownership": 0.2
-   },
-   "postedAt": "2026-11-19T18:07:03.000Z",
-   "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/epoch-games/jobs/unreal-engine-c-programmer",
@@ -7136,79 +7195,6 @@
    "snippet": "Senior Character Concept Artist (Remote/Permanent) Beffio Studio – Job Type: Permanent / Remote Location: European Union Countries Position Overview We are looking for a Senior Character Concept Artist who excels at designing stylized characters with strong personality, emotional depth, and narrative presence for our…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/senior-character-concept-artist-stylized-games-character-design-europe",
-   "title": "Senior Character Concept Artist (Stylized Games | Character Design) Europe",
-   "company": "Beffio",
-   "logo": "",
-   "url": "https://himalayas.app/companies/beffio/jobs/senior-character-concept-artist-stylized-games-character-design-europe?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (40 countries)",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "narrative": 0.75,
-    "art3d": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.17,
-    "curiosity": 0.33,
-    "ownership": 0.17,
-    "composure": 0.17
-   },
-   "postedAt": "2026-11-19T17:00:55.000Z",
-   "snippet": "Senior Character Concept Artist (Stylized Games | Character Design) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior Character Concept Artist with exceptional artistic taste and a passion for designing stylized characters that feel…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/brightrock-games/jobs/art-lead",
    "title": "Art Lead",
    "company": "Brightrock Games",
@@ -8546,39 +8532,6 @@
    },
    "postedAt": "2026-11-19T14:30:23.000Z",
    "snippet": "Role Title: Unreal Engine Developer Role Type: Contractor Location: Remote micro1 is engaging experienced Unreal Engine Developers to contribute their technical expertise to a customer project focused on training next-generation AI systems. In this role, you'll apply your hands-on game development and C++ programming…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/programmer-gameplay-ue4",
-   "title": "Programmer - Gameplay [UE4]",
-   "company": "Reach Game Studios Pty. Ltd.",
-   "logo": "",
-   "url": "https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/programmer-gameplay-ue4?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Australia",
-    "New Zealand"
-   ],
-   "regions": [],
-   "locationText": "Australia, New Zealand",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "unreal": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 1,
-    "structure": 1,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-18T17:22:42.000Z",
-   "snippet": "Programmer - Gameplay Reach Game Studios is looking for a talented gameplay programmer (Unreal Engine) to join and lead the gameplay team for the studio's upcoming online FPS RPG, GLORY . Responsibilities: As a Gameplay Programmer you will be responsible for: Working with the Design Director to shape key gameplay…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/gardens-interactive/jobs/gameplay-engineer",
