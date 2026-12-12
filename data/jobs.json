@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-11T21:58:47.333Z",
+ "generatedAt": "2026-12-12T20:44:56.448Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 222
+   "jobs": 228
   },
   {
    "name": "Remotive",
@@ -18,6 +18,357 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/devoted-studios/jobs/programmeur-unreal-engine-intermediaire-a-senior",
+   "title": "Programmeur Unreal Engine (intermédiaire à senior)",
+   "company": "Devoted Studios",
+   "logo": "https://cdn-images.himalayas.app/b322chb8wzahtftjz1l6avmscvj2",
+   "url": "https://himalayas.app/companies/devoted-studios/jobs/programmeur-unreal-engine-intermediaire-a-senior?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "unreal": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-12-12T20:41:40.000Z",
+   "snippet": "Devoted Studios est une entreprise de développement de jeux vidéo entièrement à distance, spécialisée dans le co-développement, le portage et la production artistique de A à Z pour l’industrie mondiale du jeu vidéo. Nous collaborons à travers différents fuseaux horaires afin de soutenir des projets sur toutes les…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/game-developer",
+   "title": "Game Developer",
+   "company": "Xperteez Technology",
+   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/game-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$25–70/hr",
+   "level": 3,
+   "skills": {
+    "gameplay": 1,
+    "qa": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "structure": 1,
+    "curiosity": 0.5
+   },
+   "postedAt": "2026-12-12T19:31:07.000Z",
+   "snippet": "Role Title: Game Developer Role Type: Contract Location: Remote In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/final-strike-games/jobs/senior-gameplay-engineer-3778932734",
+   "title": "Senior Gameplay Engineer",
+   "company": "Final Strike Games",
+   "logo": "https://cdn-images.himalayas.app/0bqi5optw90rfazh95wfdqrnqx9r",
+   "url": "https://himalayas.app/companies/final-strike-games/jobs/senior-gameplay-engineer-3778932734?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "CAD 160k–210k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "ownership": 0.5
+   },
+   "postedAt": "2026-12-12T15:16:35.000Z",
+   "snippet": "Summary: Final Strike Games is looking for a Senior Gameplay Engineer to join our gameplay team working on a new AAA title. As Senior Gameplay Engineer, you will own character ability and movement tech, working both independently and collaboratively within a larger gameplay team of engineers, designers, animators, and…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/principal-producer-live-operations-economy-6-month-contract-electric-square",
+   "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
+   "company": "Keywords Studios Plc",
+   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
+   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/principal-producer-live-operations-economy-6-month-contract-electric-square?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Temporary",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "qa": 0.5,
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 1,
+    "ownership": 0.75,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-12T14:27:11.000Z",
+   "snippet": "At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis, Diablo 4, Lords of the Fallen, Battlefield 2042, and several other exciting AAA…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/tobspr-games-gmbh/jobs/mid-senior-rendering-engineer",
+   "title": "Mid/Senior Rendering Engineer",
+   "company": "tobspr Games GmbH",
+   "logo": "https://cdn-images.himalayas.app/rcu8m7f42mh5q85oo1q9evlvjwmp",
+   "url": "https://himalayas.app/companies/tobspr-games-gmbh/jobs/mid-senior-rendering-engineer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Germany"
+   ],
+   "regions": [],
+   "locationText": "Germany",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.75,
+    "graphics": 1,
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.33,
+    "ownership": 0.33,
+    "composure": 0.33
+   },
+   "postedAt": "2026-12-12T13:46:28.000Z",
+   "snippet": "About the role We, tobspr Games, the independent studio behind shapez and shapez 2, are developing a brand-new 3D factory and automation game in Unreal Engine 5. We’re looking for a Mid or Senior Rendering Engineer to take ownership of rendering for our next factory game, built in Unreal Engine 5. Players will build…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-character-artist-semi-realism",
+   "title": "2D Character Artist (Semi-Realism)",
+   "company": "iLogos Game Studios",
+   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
+   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/2d-character-artist-semi-realism?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Estonia"
+   ],
+   "regions": [],
+   "locationText": "Estonia",
+   "type": "Temporary",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.25,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-12T13:37:32.000Z",
+   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. About…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pacific-defense/jobs/contract-3d-environment-artist",
+   "title": "Contract 3D Environment Artist",
+   "company": "Pacific Defense",
+   "logo": "https://cdn-images.himalayas.app/ecvtm8p5h8l0z5q3gkt0fgthb7qe",
+   "url": "https://himalayas.app/companies/pacific-defense/jobs/contract-3d-environment-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$25–40/hr",
+   "level": 3,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "curiosity": 0.5
+   },
+   "postedAt": "2026-12-12T07:37:15.000Z",
+   "snippet": "About Us Pacific Defense is a fast-growing company that develops and provides advanced multi-function RF systems for the U.S. Department of Defense. As a member of the Pacific Defense group of companies, our growth is accelerating. Pacific Defense designs and builds advanced, military standards-based, modular open…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/virtuos/jobs/senior-pve-level-designer-aaa",
+   "title": "Senior PvE Level Designer (AAA)",
+   "company": "Virtuos",
+   "logo": "https://cdn-images.himalayas.app/1j848hbq2y9gw3rs1vzie6vuo0mm",
+   "url": "https://himalayas.app/companies/virtuos/jobs/senior-pve-level-designer-aaa?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "regions": [],
+   "locationText": "Ukraine",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "design": 0.75,
+    "level": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1
+   },
+   "postedAt": "2026-12-12T02:32:10.000Z",
+   "snippet": "We are looking for an experienced Senior PvE Level Designer to join our team and contribute to an ambitious project focused on player freedom, immersive exploration, and environmental storytelling. The ideal candidate brings strong expertise in level design, experience in AAA game production, and strong…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/prism-studio/jobs/senior-multiplayer-programmer",
+   "title": "Senior Multiplayer Programmer",
+   "company": "Prism Studio",
+   "logo": "",
+   "url": "https://himalayas.app/companies/prism-studio/jobs/senior-multiplayer-programmer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Contractor",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.88,
+    "unreal": 0.63,
+    "networking": 1,
+    "qa": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "ownership": 1
+   },
+   "postedAt": "2026-12-12T02:26:04.000Z",
+   "snippet": "Senior Multiplayer Programmer Heptic Arena · Contract · Remote (Europe) About Prism Studio Prism Studio is a game studio based in Malta. Our small, cross-disciplinary team works remotely across Europe. We're making Heptic Arena, a third-person PvPvE arena shooter set in an intergalactic game show. It's built in Unreal…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/senior-manual-software-tester",
+   "title": "Senior Manual Software Tester",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/senior-manual-software-tester?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Portugal"
+   ],
+   "regions": [],
+   "locationText": "Portugal",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5,
+    "uiux": 0.75,
+    "qa": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.4,
+    "structure": 0.2,
+    "curiosity": 0.2,
+    "ownership": 0.2
+   },
+   "postedAt": "2026-12-12T00:40:11.000Z",
+   "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/software-engineer-gameplay-and-systems",
    "title": "Software Engineer - Gameplay and Systems",
@@ -2779,37 +3130,6 @@
    "snippet": "L'opportunité Parsec crée une technologie d’accès à distance aux postes de travail à très faible latence et à haut rendement. Elle permet aux professionnel(le)s de la création de travailler de n’importe où, aux entreprises d’adopter des milieux de travail flexibles et aux gens de jouer ensemble, où qu’ils se trouvent.…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer",
-   "title": "Senior Game AI Programmer",
-   "company": "META4",
-   "logo": "",
-   "url": "https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unreal": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.33,
-    "curiosity": 1,
-    "ownership": 0.33,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-29T17:06:34.000Z",
-   "snippet": "You are a Games AI Programmer driven to provide innovative and flawless game experiences. You love working in a team of multi-faceted people. You will be working on one of the world's most renowned AAA games. Passion for games in all its forms A deep knowledge of modern game engines and Unreal Engine in particular…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/unity/jobs/senior-product-marketing-manager-contract-gestionnaire-principal-e-du-marketi",
    "title": "Senior Product Marketing Manager (Contract)/Gestionnaire principal(e) du marketi",
    "company": "Unity",
@@ -3164,37 +3484,6 @@
    "snippet": "Job Location: remote from Romania Budget: 30-40 euro/h Recruitment process: HR discussion Technical interview Role description: Our client is a new company building technology that syncs real-world live sporting event data (motion and positional data) with gaming environments in real time, so players can experience…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/game-developer",
-   "title": "Game Developer",
-   "company": "Xperteez Technology",
-   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/game-developer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$25–70/hr",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "qa": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "structure": 1,
-    "curiosity": 0.5
-   },
-   "postedAt": "2026-11-28T00:29:25.000Z",
-   "snippet": "Role Title: Game Developer Role Type: Contract Location: Remote In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/playstation-global/jobs/senior-materials-level-artist",
    "title": "Senior Materials Level Artist",
    "company": "PlayStation Global",
@@ -3258,38 +3547,6 @@
    },
    "postedAt": "2026-11-28T00:26:20.000Z",
    "snippet": "About the Role We're looking for a senior editor with extensive knowledge of AI video production and motion design to own our video production pipeline, from early creative concepting and storyboarding through editing, motion graphics, sound design, AI-generated sequences, and final delivery. You'll create cut scenes…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/crystal-dynamics/jobs/external-art-intern-characters-spring-2027",
-   "title": "External Art Intern, Characters [Spring 2027]",
-   "company": "Crystal Dynamics",
-   "logo": "https://cdn-images.himalayas.app/lqfige6rm5ztjtes2sz17wcdukub",
-   "url": "https://himalayas.app/companies/crystal-dynamics/jobs/external-art-intern-characters-spring-2027?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Intern",
-   "salary": "$20–23/hr",
-   "level": 1,
-   "skills": {
-    "gameplay": 0.75,
-    "unreal": 0.5,
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "ownership": 0.25,
-    "composure": 0.25
-   },
-   "postedAt": "2026-11-28T00:26:15.000Z",
-   "snippet": "Crystal Dynamics is constantly seeking the best gaming talent worldwide to add to our 30-plus year legacy of game development creating new and iconic franchises. We are committed to making great games with great people and living the dream while doing it. Benefits for our regular full-time positions include, but are…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/crystal-dynamics/jobs/game-design-intern-spring-2027",
@@ -4661,40 +4918,6 @@
    "snippet": "Empire: Four Kingdoms launched in January 2013 and is the world’s all-time highest-grossing app produced by a German company. It is part of our Empire brand, which has passed €1 billion in revenue and 220 million registered players. Now we are moving the game from Adobe AIR to Unity. Quality is the heart of that move:…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/dovetail-games-ltd/jobs/senior-technical-artist",
-   "title": "Senior Technical Artist",
-   "company": "Dovetail Games Ltd",
-   "logo": "https://cdn-images.himalayas.app/p9tjtd79auivkxe5znx2s4jv0a79",
-   "url": "https://himalayas.app/companies/dovetail-games-ltd/jobs/senior-technical-artist?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "United Kingdom",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unreal": 0.75,
-    "graphics": 1,
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.33,
-    "curiosity": 0.33,
-    "ownership": 1,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-21T18:49:21.000Z",
-   "snippet": "We are hiring a Senior Technical Artist to bridge art and engineering on our Unreal Engine rail simulation titles, helping deliver detailed locomotives, routes and environments that run smoothly across PC and console. You will set technical standards for the art pipeline and build the tools and shaders that help a…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/astrid-entertainment/jobs/senior-gameplay-engineer-characters",
    "title": "Senior Gameplay Engineer - Characters",
    "company": "Astrid Entertainment",
@@ -5566,6 +5789,37 @@
    "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/goairship/jobs/vfx-artist",
+   "title": "VFX Artist",
+   "company": "Airship",
+   "logo": "https://cdn-images.himalayas.app/votks84l5lui1l0s6b64p41hbsds",
+   "url": "https://himalayas.app/companies/goairship/jobs/vfx-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "graphics": 1,
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1,
+    "ownership": 0.5,
+    "composure": 0.5
+   },
+   "postedAt": "2026-11-19T17:14:30.000Z",
+   "snippet": "Airship is the leading end-to-end external art and co-development studio for the global gaming industry. We've partnered with some of the biggest names in gaming— EA, 2K, Guerrilla, Sony, 343 Industries, Ubisoft, and Microsoft —to bring their flagship titles to life with stunning visuals and seamless development…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/mixmob/jobs/game-producer",
    "title": "Game Producer",
    "company": "MixMob",
@@ -6188,66 +6442,6 @@
    "snippet": "Art Director Heptic Arena — Full-Time — Remote (Europe) About Prism Studio Prism Studio is a Malta-based game development studio building unforgettable, player-first experiences with bold ideas and cutting-edge design. We're a small, cross-disciplined team, self-managing from wherever in the world we happen to be,…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/endless-access/jobs/game-engineer-remote-contract-to-hire-latin-america-1184471052",
-   "title": "Game Engineer (remote, contract-to-hire, Latin America)",
-   "company": "Endless Access",
-   "logo": "https://cdn-images.himalayas.app/ziwd5h3axi6bqh1rihcrditcqtq8",
-   "url": "https://himalayas.app/companies/endless-access/jobs/game-engineer-remote-contract-to-hire-latin-america-1184471052?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Argentina",
-    "Bahamas",
-    "Barbados",
-    "Belize",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Guyana",
-    "Haiti",
-    "Honduras",
-    "Jamaica",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Puerto Rico",
-    "Georgia",
-    "Suriname",
-    "Trinidad and Tobago",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "regions": [],
-   "locationText": "Latin America (29 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.6,
-    "structure": 0.2,
-    "curiosity": 0.4,
-    "ownership": 0.2
-   },
-   "postedAt": "2026-11-19T17:07:11.000Z",
-   "snippet": "Game Engineer (remote, contract-to-hire, Latin America) Location: Latin America preferred (remote) Reports to: Director of Technical Production Engagement type: Full-time contract (40 hours/week), 5–6 months, with the intent to convert to a long-term role Language requirement: Professional or fluent in English;…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/bitwise-alchemy/jobs/senior-software-engineer",
    "title": "Senior Software Engineer",
    "company": "Bitwise Alchemy",
@@ -6783,6 +6977,39 @@
    "snippet": "Firesprite is a visionary game development studio where immersive experiences meet unforgettable storytelling. We build showcase titles for PlayStation platforms as part of the PlayStation Studios family. Our innovative games take players on thrilling journeys, with memorable characters and captivating narratives. Our…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/harold-jean-louis-inc/jobs/remote-internship-video-animator",
+   "title": "REMOTE INTERNSHIP- Video Animator",
+   "company": "Harold Jean-Louis, Inc.",
+   "logo": "https://cdn-images.himalayas.app/jeki7sxhyje2lo2rwenug2j90mk6",
+   "url": "https://himalayas.app/companies/harold-jean-louis-inc/jobs/remote-internship-video-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Intern",
+   "salary": "",
+   "level": 1,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 1,
+    "structure": 1,
+    "curiosity": 1,
+    "ownership": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-11-19T17:02:46.000Z",
+   "snippet": "Seeking a skilled, creative, driven animation designer/graphics designer to create short animated how to video’s. In most cases, the script is fully written but there will be some projects where you will brainstorm with a team to write a script; create a storyboard, and ultimately create the animated videos.…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi",
    "title": "Freelance Marketing Artists: Video Ad Producers, Motion Graphics Designers,,Vi",
    "company": "Tamatem",
@@ -6812,6 +7039,38 @@
    },
    "postedAt": "2026-11-19T17:02:23.000Z",
    "snippet": "Freelance Marketing Artist | Video Ad Producer, Motion Graphic Designer Job Description: The Marketing Artist is responsible for ideating and producing engaging video ads that effectively promote our games to our target audience across various ad networks. Your expertise in motion design, animation, graphic design,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/yaqeen-institute/jobs/animator-2d-3d",
+   "title": "Animator (2D & 3D)",
+   "company": "Yaqeen Institute",
+   "logo": "",
+   "url": "https://himalayas.app/companies/yaqeen-institute/jobs/animator-2d-3d?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Turkey"
+   ],
+   "regions": [],
+   "locationText": "Turkey",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "graphics": 0.75,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.5,
+    "curiosity": 0.5,
+    "ownership": 0.5
+   },
+   "postedAt": "2026-11-19T17:02:14.000Z",
+   "snippet": "About Yaqeen Institute Yaqeen is a nonprofit on a mission to pioneer Islamic research in creative, cutting-edge formats tailored to meet people where they are. We work to dismantle doubts through well-researched truths, nurture conviction by strengthening belief with practical, spiritual guidance, and inspire…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/void-interactive/jobs/lead-engineer-unreal",
@@ -7162,79 +7421,6 @@
    },
    "postedAt": "2026-11-19T17:00:55.000Z",
    "snippet": "Senior Technical Artist (Houdini | Procedural Game Art) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior Technical Artist specializing in Houdini with a passion for procedural workflows, creative problem-solving, and building scalable…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/senior-storyboard-concept-artist-games-visual-storytelling-europe",
-   "title": "Senior Storyboard Concept Artist (Games | Visual Storytelling) Europe",
-   "company": "Beffio",
-   "logo": "",
-   "url": "https://himalayas.app/companies/beffio/jobs/senior-storyboard-concept-artist-games-visual-storytelling-europe?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (40 countries)",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "narrative": 1,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.2,
-    "curiosity": 0.4,
-    "ownership": 0.6,
-    "composure": 0.2
-   },
-   "postedAt": "2026-11-19T17:00:55.000Z",
-   "snippet": "Senior Storyboard Concept Artist (Games | Visual Storytelling) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior Storyboard Concept Artist with a strong cinematic eye, exceptional storytelling skills, and a passion for creating memorable…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/brightrock-games/jobs/art-lead",
@@ -7784,37 +7970,6 @@
    },
    "postedAt": "2026-11-19T16:53:44.000Z",
    "snippet": "At Netflix , our mission is to entertain the world. Together, we are writing the next episode - pushing the boundaries of storytelling, global fandom and making the unimaginable a reality. We are a dream team obsessed with the uncomfortable excitement of discovering what happens when you merge creativity, intuition…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/modsquad/jobs/remote-technical-customer-support-qa-and-game-dev",
-   "title": "Remote Technical Customer Support - QA and Game Dev",
-   "company": "ModSquad",
-   "logo": "https://cdn-images.himalayas.app/d5dppkmtdwgsp6uvk379azzxmjpm",
-   "url": "https://himalayas.app/companies/modsquad/jobs/remote-technical-customer-support-qa-and-game-dev?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Indonesia",
-    "Jamaica",
-    "Philippines"
-   ],
-   "regions": [],
-   "locationText": "Indonesia, Jamaica, Philippines",
-   "type": "Part Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "qa": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "structure": 1
-   },
-   "postedAt": "2026-11-19T16:53:10.000Z",
-   "snippet": "We Could Use Someone Like You in Our Crew. ModSquad is looking for tech support agents to provide top notch service to our customers! We are looking for a top notch T1 and Advanced Technical Support agent with a lot tech savvy to provide assistance on a developer' platform. Project Hours: Monday - Sunday, 9am-5pm PST…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/lead-lighting-artist",
