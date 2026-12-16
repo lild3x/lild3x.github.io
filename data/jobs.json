@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T15:59:11.346Z",
+ "generatedAt": "2026-12-16T23:27:02.374Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 220
+   "jobs": 227
   },
   {
    "name": "Remotive",
@@ -18,6 +18,566 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-turkish-freelance-remote",
+   "title": "LQA Game Tester (Turkish) - Freelance Remote",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-turkish-freelance-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Algeria",
+    "Armenia",
+    "Austria",
+    "Azerbaijan",
+    "Bahrain",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Botswana",
+    "Bulgaria",
+    "Cameroon",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Ivory Coast",
+    "Denmark",
+    "Egypt",
+    "Estonia",
+    "Ethiopia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Iraq",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Jordan",
+    "Kazakhstan",
+    "Kenya",
+    "Kosovo",
+    "Kuwait",
+    "Latvia",
+    "Lebanon",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Mauritius",
+    "Moldova",
+    "Montenegro",
+    "Morocco",
+    "Namibia",
+    "Netherlands",
+    "Nigeria",
+    "North Macedonia",
+    "Norway",
+    "Oman",
+    "Poland",
+    "Portugal",
+    "Qatar",
+    "Romania",
+    "Rwanda",
+    "Saudi Arabia",
+    "Senegal",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Tanzania",
+    "Tunisia",
+    "Turkey",
+    "Uganda",
+    "Ukraine",
+    "United Arab Emirates",
+    "United Kingdom",
+    "Uzbekistan",
+    "Zambia",
+    "Zimbabwe"
+   ],
+   "regions": [],
+   "locationText": "Europe (76 countries)",
+   "type": "Contractor",
+   "salary": "",
+   "level": 2,
+   "skills": {
+    "gameplay": 0.5,
+    "qa": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.25,
+    "curiosity": 0.25
+   },
+   "postedAt": "2026-12-16T21:37:52.000Z",
+   "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/numrah/jobs/motion-designer-animator-advertising-creatives",
+   "title": "Motion Designer / Animator - Advertising Creatives",
+   "company": "Numrah",
+   "logo": "https://cdn-images.himalayas.app/9mdn2f8mx4ldpzhvusxbz0rf436u",
+   "url": "https://himalayas.app/companies/numrah/jobs/motion-designer-animator-advertising-creatives?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": true,
+   "countries": [],
+   "regions": [],
+   "locationText": "Worldwide",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "design": 0.75,
+    "art3d": 1,
+    "audio": 0.63
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "structure": 0.5,
+    "curiosity": 1
+   },
+   "postedAt": "2026-12-16T21:03:36.000Z",
+   "snippet": "Motion Designer / Animator — Advertising Creatives Full time· Middle Level Numrah Group is expanding its in-house creative production team. We are looking for a Motion Designer / Animator who can turn scripts and visual concepts into modern, engaging advertising creatives. You will produce video content for several…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/netflix/jobs/lead-game-producer-party-puzzle-games",
+   "title": "Lead Game Producer, Party & Puzzle Games",
+   "company": "Netflix",
+   "logo": "https://cdn-images.himalayas.app/6gtq4bkamlky0cuwvxi3m3t60689",
+   "url": "https://himalayas.app/companies/netflix/jobs/lead-game-producer-party-puzzle-games?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "$220k–320k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "qa": 0.5,
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.14,
+    "curiosity": 0.57,
+    "ownership": 0.71,
+    "composure": 0.29
+   },
+   "postedAt": "2026-12-16T20:54:31.000Z",
+   "snippet": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time. Netflix is looking for a…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-artist-fully-remote-upto-40-hr",
+   "title": "3D Artist - Fully Remote | Upto $40/hr",
+   "company": "Mercor",
+   "logo": "https://cdn-images.himalayas.app/6jo5q9nua35jgtdfm41nq6b7ocqf",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-artist-fully-remote-upto-40-hr?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Algeria",
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bahrain",
+    "Bangladesh",
+    "Belgium",
+    "Bolivia",
+    "Bosnia and Herzegovina",
+    "Botswana",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Ivory Coast",
+    "Denmark",
+    "Dominican Republic",
+    "Ecuador",
+    "Egypt",
+    "El Salvador",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Guatemala",
+    "Guyana",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Jamaica",
+    "Japan",
+    "Jordan",
+    "Kuwait",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malaysia",
+    "Malta",
+    "Mauritius",
+    "Mexico",
+    "Mongolia",
+    "Morocco",
+    "Namibia",
+    "Nepal",
+    "Netherlands",
+    "New Zealand",
+    "Nigeria",
+    "North Macedonia",
+    "Norway",
+    "Oman",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Qatar",
+    "Romania",
+    "Rwanda",
+    "Saudi Arabia",
+    "Senegal",
+    "Serbia",
+    "Singapore",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "Sri Lanka",
+    "Sweden",
+    "Switzerland",
+    "Taiwan",
+    "Tanzania",
+    "Thailand",
+    "Trinidad and Tobago",
+    "Tunisia",
+    "Turkey",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Uruguay",
+    "Uzbekistan",
+    "Vietnam"
+   ],
+   "regions": [],
+   "locationText": "Europe (95 countries)",
+   "type": "Full Time",
+   "salary": "$30–40/hr",
+   "level": 3,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 1,
+    "curiosity": 0.5
+   },
+   "postedAt": "2026-12-16T20:52:40.000Z",
+   "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Application Users - Blender on Windows - Generalist Type:…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/kwanii/jobs/sound-engineer-work-from-home-part-time",
+   "title": "Sound Engineer (Work-from-Home, Part-time)",
+   "company": "Kwanii",
+   "logo": "https://cdn-images.himalayas.app/iazbjmdu9rptelllujr9pz99uzih",
+   "url": "https://himalayas.app/companies/kwanii/jobs/sound-engineer-work-from-home-part-time?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Philippines"
+   ],
+   "regions": [],
+   "locationText": "Philippines",
+   "type": "Part Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.5,
+    "audio": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.8,
+    "structure": 1,
+    "curiosity": 0.2,
+    "composure": 0.4
+   },
+   "postedAt": "2026-12-16T19:32:49.000Z",
+   "snippet": "We are seeking a talented and detail-oriented Sound Engineer to join our team. The ideal candidate will enhance player immersion through high-quality sound effects and ambient audio, especially for mobile and web games. You will work closely with developers and designers to ensure all audio assets not only sound great…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/axiom-recruit/jobs/ux-ui-games-designer-metaverse",
+   "title": "UX/UI Games Designer - Metaverse",
+   "company": "Axiom Recruit",
+   "logo": "https://cdn-images.himalayas.app/llzgbyrj6lwmw8emy351u62y5q0e",
+   "url": "https://himalayas.app/companies/axiom-recruit/jobs/ux-ui-games-designer-metaverse?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United Kingdom",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United Kingdom, United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "design": 1,
+    "uiux": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.33,
+    "curiosity": 0.67,
+    "ownership": 0.33
+   },
+   "postedAt": "2026-12-16T19:32:39.000Z",
+   "snippet": "Seeking an experienced Games focused UX / UI Designer for a cutting-edge, AAA-rated Metaverse project. Join an award-winning team to help drive best in class User Experience and User Interface design. Fully Remote role Canada, USA, UK (Excellent English skills essential) The Role You will ensure that all elements of…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pazu/jobs/concept-artist-remote-brazil-europe",
+   "title": "Concept Artist- Remote- Brazil / Europe",
+   "company": "Pazu",
+   "logo": "https://cdn-images.himalayas.app/lrte1iy9e4mqceuzspc0yd05mau2",
+   "url": "https://himalayas.app/companies/pazu/jobs/concept-artist-remote-brazil-europe?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Brazil",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (41 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "graphics": 0.75,
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.5
+   },
+   "postedAt": "2026-12-16T19:32:27.000Z",
+   "snippet": "Description We are looking for an experienced and talented concept artist to join our amazing team! We are seeking for experienced concept artists, with a strong lean towards environment design. Responsibilities Working in Pazu ’s art department as a concept artist you will: Engage in end-to-end concept art creation,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/playtech/jobs/composer-sound-designer-9727996722",
+   "title": "Composer / Sound Designer",
+   "company": "Playtech",
+   "logo": "https://cdn-images.himalayas.app/ppuj84ue5uaak5rcelc88mrjk7mp",
+   "url": "https://himalayas.app/companies/playtech/jobs/composer-sound-designer-9727996722?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Bulgaria"
+   ],
+   "regions": [],
+   "locationText": "Bulgaria",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "design": 0.75,
+    "audio": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.2,
+    "structure": 0.2,
+    "curiosity": 0.6,
+    "ownership": 0.4
+   },
+   "postedAt": "2026-12-16T19:31:56.000Z",
+   "snippet": "Your influential mission. You will... Create in-game music in a variety of genres for online slot games. Design sound effects and musical parts for animations and game events. Prepare game packages in a variety of sound formats. Edit and mix sound for promo videos. Components for success. You... Possess 1+ years of…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/devoteam/jobs/databricks-data-engineer",
+   "title": "DATABRICKS DATA ENGINEER",
+   "company": "Devoteam",
+   "logo": "https://cdn-images.himalayas.app/55gnfpngu1k3jrupizogissatsrg",
+   "url": "https://himalayas.app/companies/devoteam/jobs/databricks-data-engineer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Spain"
+   ],
+   "regions": [],
+   "locationText": "Spain",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "composure": 1
+   },
+   "postedAt": "2026-12-16T19:31:37.000Z",
+   "snippet": "Experiencia en DataBricks de mínimo 3 años con un buen background en Data. Inglés alto, Medallion Architecture PySpark y SparkSQL Unity Catalog y Unity Gateway Declarative Pipelines y Jobs Autoloader Declarative Automation Bundles (DABs) y CI/CD Genie Code ¿Eres un apasionado de la tecnología? Devoteam tiene lo que…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mob-entertainment/jobs/contract-senior-level-designer",
+   "title": "Contract Senior Level Designer",
+   "company": "Mob Entertainment",
+   "logo": "https://cdn-images.himalayas.app/4kuzmjgbr0dvs2mxd06dsakvm9cg",
+   "url": "https://himalayas.app/companies/mob-entertainment/jobs/contract-senior-level-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$66k–98k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "unreal": 0.75,
+    "design": 1,
+    "level": 1,
+    "narrative": 0.88,
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.29,
+    "curiosity": 0.86,
+    "ownership": 0.14
+   },
+   "postedAt": "2026-12-16T16:28:51.000Z",
+   "snippet": "Mob Entertainment is a startup multimedia studio that is best known for our hit indie horror game \" Poppy Playtime\" . This franchise is one of the hottest new properties in gaming, and our team is naturally expanding as our ambition expands. To give a taste of our brand's popularity, more than 100 billion YouTube…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/studio-wildcard/jobs/gameplay-animator",
+   "title": "Gameplay Animator",
+   "company": "Studio Wildcard",
+   "logo": "https://cdn-images.himalayas.app/rtjj3iugcb906arcbzsucdph0ayz",
+   "url": "https://himalayas.app/companies/studio-wildcard/jobs/gameplay-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "$75k–85k/yr",
+   "level": 3,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 0.75,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.33,
+    "curiosity": 0.33,
+    "ownership": 0.17
+   },
+   "postedAt": "2026-12-16T15:35:28.000Z",
+   "snippet": "Mid-Level Gameplay Animator About the Role We are looking for a talented and passionate Mid-Level Gameplay Animator to join our animation team. In this role, you will be responsible for creating high-quality, responsive, and engaging creature and character animations that bring our gameplay experience to life. You…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/vfx-artist",
    "title": "VFX Artist",
@@ -824,38 +1384,6 @@
    },
    "postedAt": "2026-12-12T19:31:07.000Z",
    "snippet": "Role Title: Game Developer Role Type: Contract Location: Remote In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/principal-producer-live-operations-economy-6-month-contract-electric-square",
-   "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
-   "company": "Keywords Studios Plc",
-   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
-   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/principal-producer-live-operations-economy-6-month-contract-electric-square?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "United Kingdom",
-   "type": "Temporary",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "qa": 0.5,
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 1,
-    "ownership": 0.75,
-    "composure": 0.25
-   },
-   "postedAt": "2026-12-12T14:27:11.000Z",
-   "snippet": "At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis, Diablo 4, Lords of the Fallen, Battlefield 2042, and several other exciting AAA…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/tobspr-games-gmbh/jobs/mid-senior-rendering-engineer",
@@ -4020,40 +4548,6 @@
    "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/sawhorse-productions/jobs/roblox-art-director",
-   "title": "Roblox Art Director",
-   "company": "Sawhorse Productions",
-   "logo": "https://cdn-images.himalayas.app/x7x4vu0tehqxmeg5pub4jrp7mp49",
-   "url": "https://himalayas.app/companies/sawhorse-productions/jobs/roblox-art-director?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$45–60/hr",
-   "level": 4,
-   "skills": {
-    "narrative": 0.75,
-    "art3d": 0.88,
-    "production": 0.5
-   },
-   "engines": [
-    "Roblox"
-   ],
-   "traits": {
-    "collab": 0.67,
-    "curiosity": 0.5,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-28T00:36:44.000Z",
-   "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/playstation-global/jobs/senior-materials-level-artist",
    "title": "Senior Materials Level Artist",
    "company": "PlayStation Global",
@@ -5124,39 +5618,6 @@
    },
    "postedAt": "2026-11-24T19:30:21.000Z",
    "snippet": "OUR MISSION Generate is a Boston-based MIT-spin off technology company with the mission to digitize one of the world’s largest and least digital industries: the 12-trillion-dollar Architecture, Engineering, and Construction (AEC) sector. We are bringing the many innovations and techniques from state-of-the-art gaming…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gameloft/jobs/disney-dreamlight-valley-pc-console-artiste-technique-technical-artist",
-   "title": "[Disney Dreamlight Valley PC/Console] Artiste technique - Technical Artist",
-   "company": "Gameloft",
-   "logo": "https://cdn-images.himalayas.app/bh4ea8gouw9tho5ul4ydvofthfbx",
-   "url": "https://himalayas.app/companies/gameloft/jobs/disney-dreamlight-valley-pc-console-artiste-technique-technical-artist?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unity": 0.75,
-    "graphics": 1,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.2,
-    "curiosity": 0.4,
-    "composure": 0.2
-   },
-   "postedAt": "2026-11-24T19:30:17.000Z",
-   "snippet": "Gameloft Montréal recherche un(e) Artiste technique pour rejoindre l'équipe qui travaille sur Disney Dreamlight Valley, un jeu hybride de simulation de vie et d'aventure multiplateforme ! Rempli de quêtes, d'exploration et d'activités captivantes avec des personnages emblématiques de Disney et Pixar, Disney Dreamlight…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/softgames/jobs/ui-designer-casual-games-freelance-remote",
@@ -6981,6 +7442,37 @@
    "snippet": "About Yaqeen Institute Yaqeen is a nonprofit on a mission to pioneer Islamic research in creative, cutting-edge formats tailored to meet people where they are. We work to dismantle doubts through well-researched truths, nurture conviction by strengthening belief with practical, spiritual guidance, and inspire…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/gameloft/jobs/lead-ui-artist-freelance",
+   "title": "Lead UI Artist [Freelance]",
+   "company": "Gameloft",
+   "logo": "https://cdn-images.himalayas.app/bh4ea8gouw9tho5ul4ydvofthfbx",
+   "url": "https://himalayas.app/companies/gameloft/jobs/lead-ui-artist-freelance?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Spain"
+   ],
+   "regions": [],
+   "locationText": "Spain",
+   "type": "Contractor",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "uiux": 1,
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "ownership": 1
+   },
+   "postedAt": "2026-11-19T17:01:51.000Z",
+   "snippet": "Are you interested by video games and have a passion for this industry? Join our award winning creation team and take part in creating user-interface assets and menu designs for our multiplatform games. Your work will leverage the art direction, dress up the user-experience flow and enhance the visual narrative of the…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/void-interactive/jobs/lead-engineer-unreal",
    "title": "Lead Engineer (Unreal)",
    "company": "VOID Interactive",
@@ -7014,37 +7506,6 @@
    },
    "postedAt": "2026-11-19T17:01:51.000Z",
    "snippet": "About the role We’re VOID Interactive , the kick-ass team behind the best-selling FPS game Ready or Not, which has sold over 15 million copies across all platforms. We’re a fully remote, 90+ person studio made up of seriously talented individuals from all over the world who love games and creating exceptional…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gameloft/jobs/lead-ui-artist-freelance",
-   "title": "Lead UI Artist [Freelance]",
-   "company": "Gameloft",
-   "logo": "https://cdn-images.himalayas.app/bh4ea8gouw9tho5ul4ydvofthfbx",
-   "url": "https://himalayas.app/companies/gameloft/jobs/lead-ui-artist-freelance?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Spain"
-   ],
-   "regions": [],
-   "locationText": "Spain",
-   "type": "Contractor",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "uiux": 1,
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-19T17:01:51.000Z",
-   "snippet": "Are you interested by video games and have a passion for this industry? Join our award winning creation team and take part in creating user-interface assets and menu designs for our multiplatform games. Your work will leverage the art direction, dress up the user-experience flow and enhance the visual narrative of the…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-creative-technologist-games-genai",
@@ -8235,36 +8696,6 @@
    },
    "postedAt": "2026-11-19T16:39:00.000Z",
    "snippet": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/expedock/jobs/gameplay-data-collector-project-based",
-   "title": "Gameplay Data Collector (Project-Based)",
-   "company": "Expedock",
-   "logo": "https://cdn-images.himalayas.app/ys1zyulsv4mork4ioh9pnwqqjw0h",
-   "url": "https://himalayas.app/companies/expedock/jobs/gameplay-data-collector-project-based?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Philippines"
-   ],
-   "regions": [],
-   "locationText": "Philippines",
-   "type": "Contractor",
-   "salary": "",
-   "level": 2,
-   "skills": {
-    "gameplay": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "structure": 1
-   },
-   "postedAt": "2026-11-19T16:38:55.000Z",
-   "snippet": "Schedule: One week contract, 8 hrs/day Employment Type: Contract/Project-based (1 week) Location: Remote, Philippines About the Project We are looking for dedicated and detail-oriented gamers to join us as Gameplay Data Collectors for an intensive, one-week data gathering project. In this role, you will playtest…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/programmer-gameplay-ue4",
