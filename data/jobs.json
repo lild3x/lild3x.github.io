@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T21:14:02.807Z",
+ "generatedAt": "2026-12-18T11:19:47.345Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 222
+   "jobs": 225
   },
   {
    "name": "Remotive",
@@ -18,6 +18,197 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/lockwood-publishing/jobs/senior-cinematic-artist",
+   "title": "Senior Cinematic Artist",
+   "company": "Lockwood Publishing",
+   "logo": "https://cdn-images.himalayas.app/jtcwefq0busb23g56adnm3yfb6ge",
+   "url": "https://himalayas.app/companies/lockwood-publishing/jobs/senior-cinematic-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Temporary",
+   "salary": "GBP 38k–70k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5,
+    "narrative": 0.5,
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.67,
+    "autonomy": 0.33,
+    "structure": 0.67,
+    "curiosity": 1
+   },
+   "postedAt": "2026-12-18T08:35:38.000Z",
+   "snippet": "Job Title: Senior Cinematic Artist Location: Remote, UK or EU OR Hybrid Lisbon Reporting to: Creative Director Salary: £38k - £70k per annum / €30k - €60k per annum Contract: Full time, 6 Month FTC (with possibility to move to permanent) Job Description This position sits inside the Creative Services Team, reporting…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/game5mobile/jobs/lead-artist",
+   "title": "Lead Artist",
+   "company": "Game5Mobile",
+   "logo": "",
+   "url": "https://himalayas.app/companies/game5mobile/jobs/lead-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Indonesia"
+   ],
+   "regions": [],
+   "locationText": "Indonesia",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1,
+    "ownership": 1
+   },
+   "postedAt": "2026-12-18T06:54:15.000Z",
+   "snippet": "Developing, directing and guiding an innovative art style for the game. Lead all the Artists in order to maintain the vision and quality. Overseeing and organizing project development cycle and the tools needed to complete successfully the art production. Maintain a close working relationship with other disciplines to…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/netease-games/jobs/character-performance-animator",
+   "title": "Character Performance Animator",
+   "company": "NetEase Games",
+   "logo": "https://cdn-images.himalayas.app/7cp4a2fzrdt6jbk711zbkf2cp78s",
+   "url": "https://himalayas.app/companies/netease-games/jobs/character-performance-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United Kingdom",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United Kingdom, United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "narrative": 1,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.25,
+    "ownership": 0.25,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-18T05:35:36.000Z",
+   "snippet": "About NetEase Games : As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/game5mobile/jobs/game-artist",
+   "title": "Game Artist",
+   "company": "Game5Mobile",
+   "logo": "",
+   "url": "https://himalayas.app/companies/game5mobile/jobs/game-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Indonesia"
+   ],
+   "regions": [],
+   "locationText": "Indonesia",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {},
+   "postedAt": "2026-12-18T04:36:01.000Z",
+   "snippet": "If you're challenged to: Create visual style, design, and overall look for any game Create character design, assets, UI/UX, and environment that can be applied on game development Work together with game designer and developers as part of the team Create assets and creatives for marketing purpose based on the project…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/game5mobile/jobs/game-programmer",
+   "title": "Game Programmer",
+   "company": "Game5Mobile",
+   "logo": "",
+   "url": "https://himalayas.app/companies/game5mobile/jobs/game-programmer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Indonesia"
+   ],
+   "regions": [],
+   "locationText": "Indonesia",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 1,
+    "unity": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.5
+   },
+   "postedAt": "2026-12-17T23:55:18.000Z",
+   "snippet": "If you're challenged to: Implement feature/elements of a game based on the game mechanic Utilize the tools needed for project completion (ex. Fabric, Hockeyapp) Delivered the task given within the allocated timeline Collaborate with game designer and game artist during the development phase Have 2 years of game…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/crazylabs/jobs/publishing-manager-product-growth",
    "title": "Publishing Manager – Product & Growth",
@@ -2400,39 +2591,6 @@
    "snippet": "wir suchen... Für unser Team suchen wir einen Character Animator, der/die unsere Charaktere mit starkem Gefühl für realistische Bewegung zum Leben erweckt. Du erstellst hochwertige Animationen (Keyframe und MoCap-basiert) und arbeitest eng mit Tech Art, Design und Art zusammen, damit Bewegungen und Aktionen in unserem…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/3d-character-animator-cartoon",
-   "title": "3D Character Animator (Cartoon)",
-   "company": "iLogos Game Studios",
-   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
-   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/3d-character-animator-cartoon?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Estonia"
-   ],
-   "regions": [],
-   "locationText": "Estonia",
-   "type": "Temporary",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.88,
-    "unity": 0.63,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.67,
-    "ownership": 0.33,
-    "composure": 0.33
-   },
-   "postedAt": "2026-12-08T00:37:01.000Z",
-   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator",
    "title": "2D UI Motion Designer / Spine Animator",
    "company": "iLogos Game Studios",
@@ -3677,35 +3835,37 @@
    "snippet": "🎮 Join TransPerfect Games! We are reaching out with an exciting opportunity matching your ZHCN>EN game localization expertise for our flagship mobile gaming account. Wondering if you are interested in this? Project Scope: Service: Game Localization/Translation Full-cycle game localization covering in-game UI,…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/nachhilfeunterricht/jobs/game-developer-to-teach-m-f-d-remote",
-   "title": "Game Developer to Teach (m/f/d) | Remote",
-   "company": "Nachhilfeunterricht",
-   "logo": "https://cdn-images.himalayas.app/g1wy7h080iqtys2ys68wiu75cgbb",
-   "url": "https://himalayas.app/companies/nachhilfeunterricht/jobs/game-developer-to-teach-m-f-d-remote?utm_source=api",
+   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay",
+   "title": "Remote Freelance Game LQA Tester English to Malay",
+   "company": "TransPerfect",
+   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
+   "url": "https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay?utm_source=api",
    "source": "Himalayas",
    "sourceUrl": "https://himalayas.app",
    "remote": true,
    "worldwide": false,
    "countries": [
-    "Germany"
+    "Malaysia"
    ],
    "regions": [],
-   "locationText": "Germany",
-   "type": "Full Time",
-   "salary": "EUR 20–40/hr",
-   "level": 3,
+   "locationText": "Malaysia",
+   "type": "Contractor",
+   "salary": "",
+   "level": 2,
    "skills": {
-    "gameplay": 1,
-    "design": 0.5
+    "qa": 1
    },
    "engines": [],
    "traits": {
-    "autonomy": 0.5,
-    "curiosity": 1,
-    "composure": 0.5
+    "collab": 1,
+    "autonomy": 0.25,
+    "structure": 1,
+    "curiosity": 0.75,
+    "ownership": 0.25,
+    "composure": 1
    },
-   "postedAt": "2026-12-01T19:30:54.000Z",
-   "snippet": "Video games combine creativity, technology and problem-solving. Many students and aspiring developers want to learn how games are created and develop their own projects with the support of someone experienced. At Nachhilfeunterricht .de , we are looking for Game Developers who would like to share their knowledge and…"
+   "postedAt": "2026-12-01T19:31:08.000Z",
+   "snippet": "TransPerfect Games is a leading provider of bespoke and flexible videogame services, offering a wide range of solutions including translation, functional and localization game testing, certification testing, focus group and playtesting, player support and community management, cybersecurity and penetration testing,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert-ai-trainer",
@@ -4109,6 +4269,37 @@
    "snippet": "L'opportunité Parsec crée une technologie d’accès à distance aux postes de travail à très faible latence et à haut rendement. Elle permet aux professionnel(le)s de la création de travailler de n’importe où, aux entreprises d’adopter des milieux de travail flexibles et aux gens de jouer ensemble, où qu’ils se trouvent.…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer",
+   "title": "Senior Game AI Programmer",
+   "company": "META4",
+   "logo": "",
+   "url": "https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "curiosity": 1,
+    "ownership": 0.33,
+    "composure": 0.33
+   },
+   "postedAt": "2026-11-29T17:06:34.000Z",
+   "snippet": "You are a Games AI Programmer driven to provide innovative and flawless game experiences. You love working in a team of multi-faceted people. You will be working on one of the world's most renowned AAA games. Passion for games in all its forms A deep knowledge of modern game engines and Unreal Engine in particular…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/unity/jobs/senior-product-marketing-manager-contract-gestionnaire-principal-e-du-marketi",
    "title": "Senior Product Marketing Manager (Contract)/Gestionnaire principal(e) du marketi",
    "company": "Unity",
@@ -4468,6 +4659,40 @@
     "curiosity": 0.67,
     "ownership": 0.33,
     "composure": 0.17
+   },
+   "postedAt": "2026-11-28T00:36:44.000Z",
+   "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/sawhorse-productions/jobs/roblox-art-director",
+   "title": "Roblox Art Director",
+   "company": "Sawhorse Productions",
+   "logo": "https://cdn-images.himalayas.app/x7x4vu0tehqxmeg5pub4jrp7mp49",
+   "url": "https://himalayas.app/companies/sawhorse-productions/jobs/roblox-art-director?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$45–60/hr",
+   "level": 4,
+   "skills": {
+    "narrative": 0.75,
+    "art3d": 0.88,
+    "production": 0.5
+   },
+   "engines": [
+    "Roblox"
+   ],
+   "traits": {
+    "collab": 0.67,
+    "curiosity": 0.5,
+    "ownership": 1
    },
    "postedAt": "2026-11-28T00:36:44.000Z",
    "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
@@ -6281,65 +6506,6 @@
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/epoch-games/jobs/unreal-engine-c-programmer",
-   "title": "Unreal Engine C++ Programmer",
-   "company": "Epoch Games",
-   "logo": "https://cdn-images.himalayas.app/3oj9sy0mvyhlfo3ldtqbhrf2sddx",
-   "url": "https://himalayas.app/companies/epoch-games/jobs/unreal-engine-c-programmer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Volunteer",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "unreal": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1
-   },
-   "postedAt": "2026-11-19T18:06:33.000Z",
-   "snippet": "In this volunteer position you will be working closely with other members of the Coding department to develop C++ code for the Lays of Althas: Sundered Order (LoA:SO). We are using Epic Game’s Unreal Engine 4 (UE4) to develop the game, and knowledge of how C++ code interacts with UE4 is required. Knowledge of…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/sigma-software-e561c036-16e4-4b2c-aa28-a33af9f3750b/jobs/sound-producer",
-   "title": "Sound Producer",
-   "company": "Sigma Software",
-   "logo": "https://cdn-images.himalayas.app/bout2w5eymjakxbr75hta6udpnnx",
-   "url": "https://himalayas.app/companies/sigma-software-e561c036-16e4-4b2c-aa28-a33af9f3750b/jobs/sound-producer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "regions": [],
-   "locationText": "Ukraine",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "audio": 1,
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 1,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-19T18:05:35.000Z",
-   "snippet": "Sound and Music Creation: Craft captivating sounds and music that enhance the player experience in our slot games, crush games, and more Audio Content Integration: Seamlessly integrate audio content into our projects to ensure a seamless and immersive gaming experience Sound Issue Support: Be the go-to expert for…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/squanch-games/jobs/senior-designer",
    "title": "Senior Designer",
    "company": "Squanch Games",
@@ -7272,37 +7438,6 @@
    },
    "postedAt": "2026-11-19T17:01:51.000Z",
    "snippet": "About the role We’re VOID Interactive , the kick-ass team behind the best-selling FPS game Ready or Not, which has sold over 15 million copies across all platforms. We’re a fully remote, 90+ person studio made up of seriously talented individuals from all over the world who love games and creating exceptional…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gameloft/jobs/lead-ui-artist-freelance",
-   "title": "Lead UI Artist [Freelance]",
-   "company": "Gameloft",
-   "logo": "https://cdn-images.himalayas.app/bh4ea8gouw9tho5ul4ydvofthfbx",
-   "url": "https://himalayas.app/companies/gameloft/jobs/lead-ui-artist-freelance?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Spain"
-   ],
-   "regions": [],
-   "locationText": "Spain",
-   "type": "Contractor",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "uiux": 1,
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-19T17:01:51.000Z",
-   "snippet": "Are you interested by video games and have a passion for this industry? Join our award winning creation team and take part in creating user-interface assets and menu designs for our multiplatform games. Your work will leverage the art direction, dress up the user-experience flow and enhance the visual narrative of the…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-creative-technologist-games-genai",
