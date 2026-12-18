@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T11:19:47.345Z",
+ "generatedAt": "2026-12-18T21:09:39.533Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 225
+   "jobs": 227
   },
   {
    "name": "Remotive",
@@ -18,6 +18,619 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/riseup-labs/jobs/sr-ui-ux-designer",
+   "title": "Sr. UI/UX Designer",
+   "company": "Riseup Labs",
+   "logo": "https://cdn-images.himalayas.app/sgsv83so1qttvaiaonsrfxjd03ak",
+   "url": "https://himalayas.app/companies/riseup-labs/jobs/sr-ui-ux-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Bangladesh"
+   ],
+   "regions": [],
+   "locationText": "Bangladesh",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "design": 1,
+    "uiux": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.67
+   },
+   "postedAt": "2026-12-18T19:31:13.000Z",
+   "snippet": "Job Context: Riseup Labs is looking for a UI/UX Designer to turn our software into easy-to-use products for our clients. Job Responsibilities: Collaborate with designers, artists, content producers, product and project managers, engineers, and business stakeholders to design best-in-class gaming experiences. Design…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/justplay/jobs/senior-unity-developer-all-genders",
+   "title": "(Senior) Unity Developer (all genders)",
+   "company": "JustPlay",
+   "logo": "https://cdn-images.himalayas.app/sc0nl70apu8oilvabr6bpy2xiuzq",
+   "url": "https://himalayas.app/companies/justplay/jobs/senior-unity-developer-all-genders?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Germany"
+   ],
+   "regions": [],
+   "locationText": "Germany",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.67,
+    "composure": 0.67
+   },
+   "postedAt": "2026-12-18T17:33:10.000Z",
+   "snippet": "Your mission We are a casual and hypercasual mobile game publisher (Gimica) and leading loyalty platform operator ( JustPlay ). Join one of the largest casual games publishers in the market, where our games are enjoyed by millions of players (our solitaire game is one of the top most downloaded card games in the US).…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/goairship/jobs/senior-narrative-engineer",
+   "title": "Senior Narrative Engineer",
+   "company": "Airship",
+   "logo": "https://cdn-images.himalayas.app/votks84l5lui1l0s6b64p41hbsds",
+   "url": "https://himalayas.app/companies/goairship/jobs/senior-narrative-engineer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.75,
+    "networking": 0.5,
+    "narrative": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.5,
+    "curiosity": 1,
+    "ownership": 1,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-18T17:06:11.000Z",
+   "snippet": "Airship is the leading end-to-end external art and co-development studio for the global gaming industry. We've partnered with some of the biggest names in gaming— EA, 2K, Guerrilla, Sony, 343 Industries, Ubisoft, and Microsoft —to bring their flagship titles to life with stunning visuals and seamless development…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/youtooz/jobs/character-modeler-1-year-contract",
+   "title": "Character Modeler (1-year contract)",
+   "company": "Youtooz",
+   "logo": "",
+   "url": "https://himalayas.app/companies/youtooz/jobs/character-modeler-1-year-contract?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Brazil"
+   ],
+   "regions": [],
+   "locationText": "Brazil",
+   "type": "Temporary",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 1,
+    "curiosity": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-12-18T15:34:37.000Z",
+   "snippet": "Youtooz creates designer toys for the heroes and role models of the internet — Youtubers, Instagram influencers, celebrities, athletes, rappers, and more. Our mission is to bring the people you already love to watch and keep up with on the internet in real life, on your desk at work, your shelf in your bedroom or even…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/xsolla/jobs/developer-evangelist-community",
+   "title": "Developer Evangelist - Community",
+   "company": "Xsolla",
+   "logo": "https://cdn-images.himalayas.app/7vgihn46xneh0fp0rtrhg9hq8m63",
+   "url": "https://himalayas.app/companies/xsolla/jobs/developer-evangelist-community?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "$150k–175k/yr",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.4,
+    "curiosity": 0.2,
+    "composure": 0.2
+   },
+   "postedAt": "2026-12-18T14:57:45.000Z",
+   "snippet": "ABOUT YOU We are looking for a Developer Evangelist – Community to be the public face of Xsolla in the game developer ecosystem, building trust, engagement, and advocacy across online and offline communities. This role focuses on technical content creation including coding, SDKs, and APIs, community presence, and…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/principal-senior-environment-artist-unannounced-aaa-title-remote-europe",
+   "title": "Principal / Senior Environment Artist (Unannounced AAA Title | Remote) Europe",
+   "company": "Beffio",
+   "logo": "",
+   "url": "https://himalayas.app/companies/beffio/jobs/principal-senior-environment-artist-unannounced-aaa-title-remote-europe?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Contractor",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "level": 0.5,
+    "narrative": 0.75,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "structure": 0.5,
+    "curiosity": 0.5,
+    "ownership": 0.5
+   },
+   "postedAt": "2026-12-18T13:44:18.000Z",
+   "snippet": "Principal / Senior Environment Artist (Unannounced AAA Title) Location: Remote | International Team Employment: Project-Based / Contract Open Positions: 1 We are looking for a Senior or Principal Environment Artist to help shape the narrative art direction of an unannounced AAA game with one of our partners. You will…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/finitude-gmbh/jobs/narrative-designer",
+   "title": "Narrative Designer",
+   "company": "Finitude GmbH",
+   "logo": "https://cdn-images.himalayas.app/9rosy9n09iqphq6colq4a0dg76go",
+   "url": "https://himalayas.app/companies/finitude-gmbh/jobs/narrative-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Germany"
+   ],
+   "regions": [],
+   "locationText": "Germany",
+   "type": "Full Time",
+   "salary": "EUR 4k–5k/mo",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.75,
+    "design": 0.75,
+    "level": 0.5,
+    "narrative": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.25,
+    "autonomy": 0.25,
+    "structure": 0.25,
+    "curiosity": 1,
+    "ownership": 0.5,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-18T13:43:23.000Z",
+   "snippet": "Full-time | Remote (Germany-based) Salary: €3600 – €4500 per month (some flexibility with seniority level) Be sure to check out the overview for more information about working with us! What We’re Looking For Join us as a Narrative Designer to build a 13th-century world that players want to lose themselves in. We…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/virtuos/jobs/game-ui-ux-designer",
+   "title": "Game UI/UX Designer",
+   "company": "Virtuos",
+   "logo": "https://cdn-images.himalayas.app/1j848hbq2y9gw3rs1vzie6vuo0mm",
+   "url": "https://himalayas.app/companies/virtuos/jobs/game-ui-ux-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "regions": [],
+   "locationText": "Ukraine",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "unreal": 0.5,
+    "design": 0.75,
+    "uiux": 1,
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.5
+   },
+   "postedAt": "2026-12-18T13:16:14.000Z",
+   "snippet": "Design UI for PC or console games. Import and organise UI textures using agreed naming conventions. Implement UI assets in Unreal Engine and apply them to existing UI widgets and screens. Refine layouts, panel sizing, spacing, anchoring, and overall presentation to align with approved UI designs. Design and implement…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-artist-fully-remote-upto-40-hr-5187093162",
+   "title": "3D Artist - Fully Remote | Upto $40/hr",
+   "company": "Mercor",
+   "logo": "https://cdn-images.himalayas.app/6jo5q9nua35jgtdfm41nq6b7ocqf",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-artist-fully-remote-upto-40-hr-5187093162?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Algeria",
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bahrain",
+    "Bangladesh",
+    "Belgium",
+    "Bolivia",
+    "Bosnia and Herzegovina",
+    "Botswana",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Ivory Coast",
+    "Denmark",
+    "Dominican Republic",
+    "Ecuador",
+    "Egypt",
+    "El Salvador",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Guatemala",
+    "Guyana",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Jamaica",
+    "Japan",
+    "Jordan",
+    "Kuwait",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malaysia",
+    "Malta",
+    "Mauritius",
+    "Mexico",
+    "Mongolia",
+    "Morocco",
+    "Namibia",
+    "Nepal",
+    "Netherlands",
+    "New Zealand",
+    "Nigeria",
+    "North Macedonia",
+    "Norway",
+    "Oman",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Qatar",
+    "Romania",
+    "Rwanda",
+    "Saudi Arabia",
+    "Senegal",
+    "Serbia",
+    "Singapore",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "Sri Lanka",
+    "Sweden",
+    "Switzerland",
+    "Taiwan",
+    "Tanzania",
+    "Thailand",
+    "Trinidad and Tobago",
+    "Tunisia",
+    "Turkey",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Uruguay",
+    "Uzbekistan",
+    "Vietnam"
+   ],
+   "regions": [],
+   "locationText": "Europe (95 countries)",
+   "type": "Contractor",
+   "salary": "$30–40/hr",
+   "level": 3,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 1,
+    "curiosity": 0.5
+   },
+   "postedAt": "2026-12-18T12:54:11.000Z",
+   "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Application Users - Blender on Windows - Generalist Type:…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-application-expert-fully-remote-upto-40-hr",
+   "title": "3D Application Expert - Fully Remote | Upto $40/hr",
+   "company": "Mercor",
+   "logo": "https://cdn-images.himalayas.app/6jo5q9nua35jgtdfm41nq6b7ocqf",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-application-expert-fully-remote-upto-40-hr?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Algeria",
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bahrain",
+    "Bangladesh",
+    "Belgium",
+    "Bolivia",
+    "Bosnia and Herzegovina",
+    "Botswana",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Ivory Coast",
+    "Denmark",
+    "Dominican Republic",
+    "Ecuador",
+    "Egypt",
+    "El Salvador",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Guatemala",
+    "Guyana",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Jamaica",
+    "Japan",
+    "Jordan",
+    "Kuwait",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malaysia",
+    "Malta",
+    "Mauritius",
+    "Mexico",
+    "Mongolia",
+    "Morocco",
+    "Namibia",
+    "Nepal",
+    "Netherlands",
+    "New Zealand",
+    "Nigeria",
+    "North Macedonia",
+    "Norway",
+    "Oman",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Qatar",
+    "Romania",
+    "Rwanda",
+    "Saudi Arabia",
+    "Senegal",
+    "Serbia",
+    "Singapore",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "Sri Lanka",
+    "Sweden",
+    "Switzerland",
+    "Taiwan",
+    "Tanzania",
+    "Thailand",
+    "Trinidad and Tobago",
+    "Tunisia",
+    "Turkey",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Uruguay",
+    "Uzbekistan",
+    "Vietnam"
+   ],
+   "regions": [],
+   "locationText": "Europe (95 countries)",
+   "type": "Contractor",
+   "salary": "$30–40/hr",
+   "level": 4,
+   "skills": {
+    "unreal": 0.75,
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "autonomy": 0.5,
+    "curiosity": 0.5,
+    "composure": 1
+   },
+   "postedAt": "2026-12-18T12:52:26.000Z",
+   "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Application Users - Unreal Engine on Windows - Generalist Type:…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/finitude-gmbh/jobs/junior-unity-developer-tools-workflows",
+   "title": "(Junior) Unity Developer (Tools & Workflows)",
+   "company": "Finitude GmbH",
+   "logo": "https://cdn-images.himalayas.app/9rosy9n09iqphq6colq4a0dg76go",
+   "url": "https://himalayas.app/companies/finitude-gmbh/jobs/junior-unity-developer-tools-workflows?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Germany"
+   ],
+   "regions": [],
+   "locationText": "Germany",
+   "type": "Full Time",
+   "salary": "EUR 4k–4k/mo",
+   "level": 2,
+   "skills": {
+    "gameplay": 0.75,
+    "unity": 1,
+    "narrative": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 1,
+    "curiosity": 1,
+    "ownership": 1
+   },
+   "postedAt": "2026-12-18T12:24:46.000Z",
+   "snippet": "Full-time | Remote (Germany-based) Salary: €3600 – €4350 per month (depending on experience & fit) Be sure to check out the overview for more information about working with us! What We’re Looking For Join us as a Unity Developer and create powerful tools with your teammates building Kinstrife’s world, stories and…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/electronic-arts/jobs/technical-artist-rh",
+   "title": "Technical Artist [RH]",
+   "company": "Electronic Arts",
+   "logo": "https://cdn-images.himalayas.app/0xlnrbcb4zsyfe6xvcwvq8avt32a",
+   "url": "https://himalayas.app/companies/electronic-arts/jobs/technical-artist-rh?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "graphics": 1,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.17,
+    "curiosity": 0.83,
+    "ownership": 0.17,
+    "composure": 0.33
+   },
+   "postedAt": "2026-12-18T10:15:32.000Z",
+   "snippet": "Locations : Austin, Texas, United States of America Electronic Arts creates next-level entertainment experiences that inspire players and fans around the world. Here, everyone is part of the story. Part of a community that connects across the globe. A place where creativity thrives, new perspectives are invited, and…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/lockwood-publishing/jobs/senior-cinematic-artist",
    "title": "Senior Cinematic Artist",
@@ -960,38 +1573,6 @@
    },
    "postedAt": "2026-12-15T18:27:15.000Z",
    "snippet": "As a leading game localization company, we offer integrated text, audio localization and localization QA for all regions, languages and platforms, ensuring a fully authentic offering for players worldwide. Our global footprint across Asia, Oceania, Europe, and the Americas enables us to run 24-hour follow-the-sun…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/kwanii/jobs/frontend-game-developer-wfh-full-time",
-   "title": "Frontend Game Developer (WFH, Full Time)",
-   "company": "Kwanii",
-   "logo": "https://cdn-images.himalayas.app/iazbjmdu9rptelllujr9pz99uzih",
-   "url": "https://himalayas.app/companies/kwanii/jobs/frontend-game-developer-wfh-full-time?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Australia",
-    "Philippines"
-   ],
-   "regions": [],
-   "locationText": "Australia, Philippines",
-   "type": "Full Time",
-   "salary": "PHP 18k/mo",
-   "level": 2,
-   "skills": {
-    "gameplay": 1,
-    "uiux": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.75,
-    "structure": 1,
-    "composure": 0.25
-   },
-   "postedAt": "2026-12-15T16:46:52.000Z",
-   "snippet": "As a Junior Frontend Game Developer , you excel in creating engaging and responsive user interfaces for web-based games and gaming platforms. You demonstrate proficiency in modern frontend technologies including React.js, TypeScript, and state management solutions, contributing to seamless player experiences. Your…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/gardens-interactive/jobs/character-art-lead",
@@ -2497,38 +3078,6 @@
    "snippet": "Mexico or remote, fulltime Your responsibilities: Develop and maintain advanced character animation systems in UE4/UE5; Prototype, research into and develop new animation techniques, such as: procedural or physics-based animation, motion matching, etc.; Work closely with riggers, animators, designers, and other teams…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/technical-artist-malta-remote",
-   "title": "Technical Artist (Malta/Remote)",
-   "company": "Play Magic",
-   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
-   "url": "https://himalayas.app/companies/play-magic/jobs/technical-artist-malta-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Malta"
-   ],
-   "regions": [],
-   "locationText": "Malta",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "unreal": 0.75,
-    "graphics": 1,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.33,
-    "ownership": 0.33
-   },
-   "postedAt": "2026-12-08T17:05:17.000Z",
-   "snippet": "Malta or remote, fulltime YOURRESPONSIBILITIES: Work closely with Tech and Art departments and act as alink to ensure that there is proper communication and understanding betweenthem. Lead the RnD together with the otherTechnical Artists for all tech art subjects of the given projects, looking waysto improve Art…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/experienced-ue4-ue5-programmer-mexico-remote",
    "title": "Experienced UE4/UE5 Programmer (Mexico/Remote)",
    "company": "Play Magic",
@@ -2687,37 +3236,6 @@
    },
    "postedAt": "2026-12-07T16:52:55.000Z",
    "snippet": "Who We Are At YallaPlay , We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/nachhilfeunterricht/jobs/game-developer-to-teach-m-f-d",
-   "title": "Game Developer to Teach (m/f/d)",
-   "company": "Nachhilfeunterricht",
-   "logo": "https://cdn-images.himalayas.app/g1wy7h080iqtys2ys68wiu75cgbb",
-   "url": "https://himalayas.app/companies/nachhilfeunterricht/jobs/game-developer-to-teach-m-f-d?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Germany"
-   ],
-   "regions": [],
-   "locationText": "Germany",
-   "type": "Full Time",
-   "salary": "EUR 20–40/hr",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "unity": 0.5,
-    "design": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "composure": 1
-   },
-   "postedAt": "2026-12-07T16:48:06.000Z",
-   "snippet": "Do you enjoy game development and like sharing what you know? At Nachhilfeunterricht , we’re looking for people with knowledge of game development who want to help students learn programming, game design and digital skills. You don’t need previous teaching experience. Whether you’re a game developer, university…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/ai-programmer-malta-remote",
@@ -4027,42 +4545,6 @@
    "snippet": "This is a remote position. MLC Studio is on the lookout for a Producer who thrives in interpersonal skills, independent problem solving and quick execution. This role is a 7-month contract position starting as early as April. This role is only available to applicants residing in the UK. Webelieve in strong ownership…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/netease-games/jobs/senior-lead-gameplay-animator-3c-fps",
-   "title": "Senior/Lead Gameplay Animator - 3C & FPS",
-   "company": "NetEase Games",
-   "logo": "https://cdn-images.himalayas.app/7cp4a2fzrdt6jbk711zbkf2cp78s",
-   "url": "https://himalayas.app/companies/netease-games/jobs/senior-lead-gameplay-animator-3c-fps?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada",
-    "China",
-    "France",
-    "Spain",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (5 countries)",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.2,
-    "curiosity": 1,
-    "ownership": 0.6
-   },
-   "postedAt": "2026-12-01T16:57:41.000Z",
-   "snippet": "About the Role We are looking for a Senior or Lead Gameplay Animator with strong AAA FPS experience to help shape responsive, compelling character movement and moment-to-moment gameplay. With a focus on Character, Controls, and Camera (3C) , you will combine animation craft with practical implementation skills to…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/playstation-global/jobs/staff-gameplay-engineer-systems-and-performance",
    "title": "Staff Gameplay Engineer - Systems and Performance",
    "company": "PlayStation Global",
@@ -4664,40 +5146,6 @@
    "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/sawhorse-productions/jobs/roblox-art-director",
-   "title": "Roblox Art Director",
-   "company": "Sawhorse Productions",
-   "logo": "https://cdn-images.himalayas.app/x7x4vu0tehqxmeg5pub4jrp7mp49",
-   "url": "https://himalayas.app/companies/sawhorse-productions/jobs/roblox-art-director?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$45–60/hr",
-   "level": 4,
-   "skills": {
-    "narrative": 0.75,
-    "art3d": 0.88,
-    "production": 0.5
-   },
-   "engines": [
-    "Roblox"
-   ],
-   "traits": {
-    "collab": 0.67,
-    "curiosity": 0.5,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-28T00:36:44.000Z",
-   "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/playstation-global/jobs/senior-materials-level-artist",
    "title": "Senior Materials Level Artist",
    "company": "PlayStation Global",
@@ -5260,42 +5708,6 @@
    "snippet": "Vira Games — незалежна ігрова компанія, що спеціалізується на розробці та видавництві мобільних ігор. Наша команда — це творчий альянс, що об’єднує досвід, креативність, драйвовість і професіоналізм. Ми в пошуках AI Game Architect із сильною експертизою в Game Design на рівні Senior, який самостійно перетворюватиме…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/casual-ui-ux-artist",
-   "title": "Casual UI/UX Artist",
-   "company": "iLogos Game Studios",
-   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
-   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/casual-ui-ux-artist?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Estonia"
-   ],
-   "regions": [],
-   "locationText": "Estonia",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.5,
-    "unity": 0.75,
-    "uiux": 1,
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "structure": 1,
-    "curiosity": 0.5,
-    "ownership": 0.5,
-    "composure": 1
-   },
-   "postedAt": "2026-11-26T13:46:54.000Z",
-   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We're…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/cinnamon/jobs/lead-roblox-developer-pod-e",
    "title": "Lead Roblox Developer | Pod E",
    "company": "Cinnamon",
@@ -5388,40 +5800,6 @@
    },
    "postedAt": "2026-11-26T05:45:05.000Z",
    "snippet": "Blackbird Interactive is a creative-fueled, future-driven, independent game studio where the best talent in the industry can find long-term careers to help grow their abilities while working on a wide range of projects, which encompass world-class IPs as well as our own creations across multiple genres. Our studio…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/3d-environment-artist-stylized-mobile-games",
-   "title": "3D Environment Artist (Stylized / Mobile Games)",
-   "company": "iLogos Game Studios",
-   "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
-   "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/3d-environment-artist-stylized-mobile-games?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Estonia"
-   ],
-   "regions": [],
-   "locationText": "Estonia",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.75,
-    "unity": 0.75,
-    "networking": 0.75,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "structure": 1,
-    "composure": 0.5
-   },
-   "postedAt": "2026-11-26T04:29:38.000Z",
-   "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/hypemasters/jobs/qa-manual-tester-gaming",
@@ -6504,40 +6882,6 @@
    },
    "postedAt": "2026-11-19T18:07:03.000Z",
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/squanch-games/jobs/senior-designer",
-   "title": "Senior Designer",
-   "company": "Squanch Games",
-   "logo": "https://cdn-images.himalayas.app/b0atzbvyaupn81suhwnfl0fj0pjj",
-   "url": "https://himalayas.app/companies/squanch-games/jobs/senior-designer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full Time",
-   "salary": "$108k–130k/yr",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "unreal": 1,
-    "design": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.2,
-    "curiosity": 0.6,
-    "ownership": 0.6,
-    "composure": 0.2
-   },
-   "postedAt": "2026-11-19T17:24:30.000Z",
-   "snippet": "We’re Squanch Games ! Squanch Games was birthed into our mortal world in 2016. Since then we’ve released several laugh-out-loud interactive experiences that have captured the hearts and minds of debaucherous gamers the world over. If you’ve ended up here, then perhaps you consider yourself a little “Squanchy.” One who…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/animateur-trice-de-jouabilite-senior-e-senior-gameplay-animator-remote",
@@ -7912,75 +8256,6 @@
    "snippet": "Senior VFX Artist (Stylized Games | Unity3D) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior VFX Artist with exceptional artistic taste and a passion for creating expressive, impactful, and visually memorable real-time effects for game…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mythwright/jobs/senior-3d-generalist-artist",
-   "title": "Senior 3D Generalist Artist",
-   "company": "Mythwright",
-   "logo": "",
-   "url": "https://himalayas.app/companies/mythwright/jobs/senior-3d-generalist-artist?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (40 countries)",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "networking": 0.5,
-    "art3d": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.33
-   },
-   "postedAt": "2026-11-19T16:59:50.000Z",
-   "snippet": "Role Overview We’re looking for a Senior 3D Generalist Artist to work on a Simulation Game. You’ll work closely with a small, multidisciplinary team to build imaginative and replayable simulation games that serve a distinct genre audience and connect with players. Key Responsibilities 1 - Create Game-Ready Art You’ll…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/motion-capture-mocap-animator",
    "title": "Motion Capture (Mocap) Animator",
    "company": "Pole To Win International",
@@ -8731,38 +9006,6 @@
    },
    "postedAt": "2026-11-07T23:51:16.000Z",
    "snippet": "At Gardens Interactive , we're building games centered on connection, collective adventure, and emergent stories. We believe the spirit with which we build games is reflected in the experiences our players have. The way we collaborate, solve problems, navigate uncertainty, and care for one another ultimately shapes…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/executive-producer-glory-franchise",
-   "title": "Executive Producer; Glory Franchise",
-   "company": "Reach Game Studios Pty. Ltd.",
-   "logo": "",
-   "url": "https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/executive-producer-glory-franchise?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Australia"
-   ],
-   "regions": [],
-   "locationText": "Australia",
-   "type": "Contractor",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.2,
-    "curiosity": 0.2,
-    "ownership": 0.6,
-    "composure": 0.2
-   },
-   "postedAt": "2026-11-03T20:50:41.000Z",
-   "snippet": "Executive Producer; Glory Franchise Reach Game Studios is looking for a lead/executive producer to work on the studio's upcoming FPS RPG, GLORY and shape the franchise going forward. Responsibilities: As executive producer you will be responsible for: Along with the guidance of senior leadership and the Board,…"
   }
  ]
 }
