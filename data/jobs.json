@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T10:47:17.941Z",
+ "generatedAt": "2026-12-19T20:16:56.320Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 224
+   "jobs": 228
   },
   {
    "name": "Remotive",
@@ -18,6 +18,242 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/astrid-entertainment/jobs/development-qa-tester",
+   "title": "Development QA Tester",
+   "company": "Astrid Entertainment",
+   "logo": "",
+   "url": "https://himalayas.app/companies/astrid-entertainment/jobs/development-qa-tester?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "networking": 0.5,
+    "qa": 1,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.4,
+    "autonomy": 0.2,
+    "structure": 0.4,
+    "curiosity": 1,
+    "ownership": 0.2,
+    "composure": 0.2
+   },
+   "postedAt": "2026-12-19T19:45:52.000Z",
+   "snippet": "We're a small, thoughtful team pushing boundaries in gaming and IP. We're looking for a Development QA Tester to join our cross-discipline team while our project is in pre-production. You'll love co-op games that give players creative tools, and you'll enjoy finding the edges of open-ended, systemic gameplay. You'll…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/character-artist",
+   "title": "Character Artist",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/character-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Brazil"
+   ],
+   "regions": [],
+   "locationText": "Brazil",
+   "type": "Contractor",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5,
+    "art3d": 1,
+    "qa": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.2,
+    "structure": 0.2,
+    "curiosity": 0.2,
+    "composure": 0.2
+   },
+   "postedAt": "2026-12-19T19:43:19.000Z",
+   "snippet": "At Side, we partner with some of the world's leading developers and publishers to solve complex production challenges and help bring exceptional games to life. From concept through live operations, our co-development teams work as trusted extensions of our clients' studios, contributing expertise across design,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/talent-spot-group/jobs/creative-director",
+   "title": "Creative Director",
+   "company": "Talent Spot Group",
+   "logo": "https://cdn-images.himalayas.app/55dm5wozh68f43ownzx3rzg9hvhm",
+   "url": "https://himalayas.app/companies/talent-spot-group/jobs/creative-director?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Singapore"
+   ],
+   "regions": [],
+   "locationText": "Singapore",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 0.5,
+    "uiux": 0.75,
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.67,
+    "structure": 0.33,
+    "curiosity": 0.67,
+    "ownership": 1,
+    "composure": 0.67
+   },
+   "postedAt": "2026-12-19T19:32:35.000Z",
+   "snippet": "We are seeking a Creative Director to build, develop and lead a team of creative individuals located both domestically and at overseas development centres. As the Creative Director, you will have the opportunity to work on our yet-to-be announced series of NFTs, play-to-earn games, game interfaces and game backoffice…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/goairship/jobs/concept-artist",
+   "title": "Concept Artist",
+   "company": "Airship",
+   "logo": "https://cdn-images.himalayas.app/votks84l5lui1l0s6b64p41hbsds",
+   "url": "https://himalayas.app/companies/goairship/jobs/concept-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1,
+    "ownership": 0.5,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-19T19:31:30.000Z",
+   "snippet": "Airship is the leading end-to-end external art and co-development studio for the global gaming industry. We've partnered with some of the biggest names in gaming— EA, 2K, Guerrilla, Sony, 343 Industries, Ubisoft, and Microsoft —to bring their flagship titles to life with stunning visuals and seamless development…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/senior-gameplay-designer-enemies",
+   "title": "Senior Gameplay Designer (Enemies)",
+   "company": "CD PROJEKT RED",
+   "logo": "https://cdn-images.himalayas.app/5ye6wsvhqi8ik2s2aavcitzvkj1p",
+   "url": "https://himalayas.app/companies/cd-projekt-red/jobs/senior-gameplay-designer-enemies?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Poland"
+   ],
+   "regions": [],
+   "locationText": "Poland",
+   "type": "Full Time",
+   "salary": "PLN 20k–35k/mo",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 0.5,
+    "design": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.6,
+    "structure": 0.2,
+    "curiosity": 1,
+    "ownership": 0.6
+   },
+   "postedAt": "2026-12-19T15:40:38.000Z",
+   "snippet": "CD PROJEKT RED is looking for a talented and passionate Senior Gameplay Designer (Enemies/NPC) to join our team and help us develop a new game in the Witcher Saga! You will play a crucial role in developing behaviors for our unique NPCs and enemies in order to provide our players with engaging, fun and challenging…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/senior-engineer-npc-life",
+   "title": "Senior Engineer, NPC Life",
+   "company": "CD PROJEKT RED",
+   "logo": "https://cdn-images.himalayas.app/5ye6wsvhqi8ik2s2aavcitzvkj1p",
+   "url": "https://himalayas.app/companies/cd-projekt-red/jobs/senior-engineer-npc-life?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Full Time",
+   "salary": "PLN 27k–37k/mo",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.63
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "autonomy": 0.25,
+    "curiosity": 0.25,
+    "ownership": 1
+   },
+   "postedAt": "2026-12-19T12:49:07.000Z",
+   "snippet": "As a Senior Engineer in CD PROJEKT RED you will be responsible for the design, implementation, optimization and maintenance of our technology for Smart Objects related systems used in our games. In this position you will cooperate with designers, programmers and other specialists to build the tech that will drive our…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/cinnamon/jobs/roblox-games-playtester",
    "title": "Roblox Games Playtester",
@@ -4385,46 +4621,6 @@
    "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: 3D Artists & Video Editors (Must own MacBook) Type: Contract…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/transperfect-exciting-remote-game-linguist-opportunity-zhcn-en-game",
-   "title": "TransPerfect | Exciting Remote Game Linguist Opportunity | ZHCN>EN Game",
-   "company": "TransPerfect",
-   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
-   "url": "https://himalayas.app/companies/transperfect/jobs/transperfect-exciting-remote-game-linguist-opportunity-zhcn-en-game?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada",
-    "China",
-    "Denmark",
-    "France",
-    "Germany",
-    "Hong Kong",
-    "Hungary",
-    "Italy",
-    "Mexico",
-    "Netherlands",
-    "Norway",
-    "United Kingdom",
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "Europe (13 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "narrative": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "curiosity": 1
-   },
-   "postedAt": "2026-12-01T19:31:08.000Z",
-   "snippet": "🎮 Join TransPerfect Games! We are reaching out with an exciting opportunity matching your ZHCN>EN game localization expertise for our flagship mobile gaming account. Wondering if you are interested in this? Project Scope: Service: Game Localization/Translation Full-cycle game localization covering in-game UI,…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert-ai-trainer",
    "title": "3D Artist - MacBook Expert - AI Trainer",
    "company": "Mercor",
@@ -4796,40 +4992,6 @@
    },
    "postedAt": "2026-11-30T01:07:55.000Z",
    "snippet": "L'opportunité Parsec crée une technologie d’accès à distance aux postes de travail à très faible latence et à haut rendement. Elle permet aux professionnel(le)s de la création de travailler de n’importe où, aux entreprises d’adopter des milieux de travail flexibles et aux gens de jouer ensemble, où qu’ils se trouvent.…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/unity/jobs/senior-product-marketing-manager-contract-gestionnaire-principal-e-du-marketi",
-   "title": "Senior Product Marketing Manager (Contract)/Gestionnaire principal(e) du marketi",
-   "company": "Unity",
-   "logo": "https://cdn-images.himalayas.app/qkmcbfqwf70xrujgz8utr0br038w",
-   "url": "https://himalayas.app/companies/unity/jobs/senior-product-marketing-manager-contract-gestionnaire-principal-e-du-marketi?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada",
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "Canada, United States",
-   "type": "Contractor",
-   "salary": "$59.28–101.44/hr",
-   "level": 4,
-   "skills": {
-    "unity": 1,
-    "narrative": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.14,
-    "curiosity": 0.29,
-    "ownership": 0.14,
-    "composure": 0.14
-   },
-   "postedAt": "2026-11-29T13:34:53.000Z",
-   "snippet": "L’occasion Unity propulse la majorité des jeux mobiles les plus populaires et soutient des expériences 3D en temps réel dans presque tous les pays du monde. Lorsque les studios et les développeur(euse)s choisissent les outils qui leur permettront de créer, de lancer et de monétiser leurs produits, leur choix se porte…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/terac/jobs/game-developers-paid-interview-on-cross-platform-porting-workflows",
@@ -8334,6 +8496,37 @@
    "snippet": "Establish and maintain the production and software pipeline and meet deadlines in collaboration with the Lead. Creating high quality characters, creatures and props rigging and skinning suitable technically to project the desired universe. Autonomously Implementing rigging for characters in Maya including cloth,…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/expert-gameplay-programmer-ai",
+   "title": "Expert Gameplay Programmer - AI",
+   "company": "CD PROJEKT RED",
+   "logo": "https://cdn-images.himalayas.app/5ye6wsvhqi8ik2s2aavcitzvkj1p",
+   "url": "https://himalayas.app/companies/cd-projekt-red/jobs/expert-gameplay-programmer-ai?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "CAD 180k–248k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.17,
+    "ownership": 0.5,
+    "composure": 0.17
+   },
+   "postedAt": "2026-11-19T16:54:01.000Z",
+   "snippet": "CD PROJEKT RED is looking for an Expert Gameplay Programmer - AI to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role, you will help the team develop believable worlds by architecting systems and features to help our designers create and populate the open world. The main task in this…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/senior-gameplay-programmer",
    "title": "Senior Gameplay Programmer",
    "company": "CD PROJEKT RED",
@@ -8364,37 +8557,6 @@
    },
    "postedAt": "2026-11-19T16:54:01.000Z",
    "snippet": "CD PROJEKT RED is looking for a Senior Gameplay Programmer , with a focus on Camera features, to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role you will collaborate with our team working in Unreal Engine 5 to build new camera mechanics and features to generate compelling gameplay…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/expert-gameplay-programmer-ai",
-   "title": "Expert Gameplay Programmer - AI",
-   "company": "CD PROJEKT RED",
-   "logo": "https://cdn-images.himalayas.app/5ye6wsvhqi8ik2s2aavcitzvkj1p",
-   "url": "https://himalayas.app/companies/cd-projekt-red/jobs/expert-gameplay-programmer-ai?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "CAD 180k–248k/yr",
-   "level": 4,
-   "skills": {
-    "gameplay": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.17,
-    "ownership": 0.5,
-    "composure": 0.17
-   },
-   "postedAt": "2026-11-19T16:54:01.000Z",
-   "snippet": "CD PROJEKT RED is looking for an Expert Gameplay Programmer - AI to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role, you will help the team develop believable worlds by architecting systems and features to help our designers create and populate the open world. The main task in this…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-technical-artist",
