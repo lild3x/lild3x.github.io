@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T20:16:56.320Z",
+ "generatedAt": "2026-12-20T10:51:00.675Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 228
+   "jobs": 231
   },
   {
    "name": "Remotive",
@@ -18,6 +18,263 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/hatsu-labs/jobs/technical-artist-shaders-performance",
+   "title": "Technical Artist (Shaders & Performance)",
+   "company": "Hatsu Labs",
+   "logo": "https://cdn-images.himalayas.app/cwba4pbezpwpkm1p15uc96vl8qtm",
+   "url": "https://himalayas.app/companies/hatsu-labs/jobs/technical-artist-shaders-performance?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 1,
+    "graphics": 1,
+    "art3d": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-12-20T07:20:46.000Z",
+   "snippet": "Position Summary: We are seeking a highly skilled and experienced Technical Artist with a specialization in character shader development for Unity and/or mobile platforms. In this role, you will be the bridge between art and engineering, responsible for creating, optimizing, and implementing high-quality shaders and…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mixmob/jobs/game-producer",
+   "title": "Game Producer",
+   "company": "MixMob",
+   "logo": "",
+   "url": "https://himalayas.app/companies/mixmob/jobs/game-producer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "curiosity": 1,
+    "ownership": 1,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-20T06:37:53.000Z",
+   "snippet": "Our core mission is to empower a truly player-owned gaming platform that rewards creativity and style as much as skill and reflex. We believe that merging play-to-earn with user-generated content is the future of gaming and culture. We are growing like mad and are looking to hire a talented Game Producer. We believe…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/netflix/jobs/principal-game-engineer-isx",
+   "title": "Principal Game Engineer - ISX",
+   "company": "Netflix",
+   "logo": "https://cdn-images.himalayas.app/6gtq4bkamlky0cuwvxi3m3t60689",
+   "url": "https://himalayas.app/companies/netflix/jobs/principal-game-engineer-isx?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "$285k–415k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "unity": 0.5,
+    "networking": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.43,
+    "autonomy": 0.14,
+    "structure": 0.43,
+    "curiosity": 1,
+    "ownership": 0.43,
+    "composure": 0.29
+   },
+   "postedAt": "2026-12-20T05:54:17.000Z",
+   "snippet": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time. ABOUT THE STUDIO We are an…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/netflix/jobs/lead-game-designer-isx",
+   "title": "Lead Game Designer - ISX",
+   "company": "Netflix",
+   "logo": "https://cdn-images.himalayas.app/6gtq4bkamlky0cuwvxi3m3t60689",
+   "url": "https://himalayas.app/companies/netflix/jobs/lead-game-designer-isx?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "$210k–300k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.63,
+    "design": 1,
+    "qa": 0.88
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.43,
+    "autonomy": 0.14,
+    "structure": 0.43,
+    "curiosity": 1,
+    "ownership": 0.29,
+    "composure": 0.14
+   },
+   "postedAt": "2026-12-20T05:52:46.000Z",
+   "snippet": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time. ABOUT THE STUDIO We are an…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/ideaware-co/jobs/latam-ux-ui-designer",
+   "title": "LATAM UX/UI Designer",
+   "company": "Ideaware",
+   "logo": "",
+   "url": "https://himalayas.app/companies/ideaware-co/jobs/latam-ux-ui-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Argentina",
+    "Bahamas",
+    "Barbados",
+    "Belize",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Guyana",
+    "Haiti",
+    "Honduras",
+    "Jamaica",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Puerto Rico",
+    "Georgia",
+    "Suriname",
+    "Trinidad and Tobago",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "regions": [],
+   "locationText": "Latin America (29 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "design": 0.75,
+    "uiux": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.5,
+    "curiosity": 0.5,
+    "ownership": 1,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-20T02:12:29.000Z",
+   "snippet": "What we’re looking for We’re looking for a talented LATAM-based UX/UI Designer who can bring ideas to life through high-quality, production-ready design. You have a strong eye for visual detail and a solid foundation in UX, enabling you to translate wireframes, concepts, and product direction into polished,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/world-artist",
+   "title": "World Artist",
+   "company": "Reach Game Studios Pty. Ltd.",
+   "logo": "",
+   "url": "https://himalayas.app/companies/reach-game-studios-pty-ltd/jobs/world-artist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Australia"
+   ],
+   "regions": [],
+   "locationText": "Australia",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "unreal": 0.5,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 1,
+    "ownership": 1
+   },
+   "postedAt": "2026-12-19T21:41:48.000Z",
+   "snippet": "World Artist Reach Game Studios is looking for a 3D artist to work on the studio's upcoming FPS RPG, GLORY . Responsibilities: As a world artist you will be responsible for: Working with the Design Team to shape the artistic requirements for the various environments in GLORY . Working with concept artists to translate…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/senior-ui-artist-6-month-ftc-freelance-electric-square",
+   "title": "Senior UI Artist - 6 Month FTC/Freelance, Electric Square",
+   "company": "Keywords Studios Plc",
+   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
+   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/senior-ui-artist-6-month-ftc-freelance-electric-square?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Contractor",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "uiux": 1,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.33,
+    "curiosity": 0.67,
+    "ownership": 0.67
+   },
+   "postedAt": "2026-12-19T20:44:09.000Z",
+   "snippet": "At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis, Diablo 4, Lords of the Fallen, Battlefield 2042, and several other exciting AAA…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/astrid-entertainment/jobs/development-qa-tester",
    "title": "Development QA Tester",
@@ -5324,40 +5581,6 @@
    "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/sawhorse-productions/jobs/roblox-art-director",
-   "title": "Roblox Art Director",
-   "company": "Sawhorse Productions",
-   "logo": "https://cdn-images.himalayas.app/x7x4vu0tehqxmeg5pub4jrp7mp49",
-   "url": "https://himalayas.app/companies/sawhorse-productions/jobs/roblox-art-director?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$45–60/hr",
-   "level": 4,
-   "skills": {
-    "narrative": 0.75,
-    "art3d": 0.88,
-    "production": 0.5
-   },
-   "engines": [
-    "Roblox"
-   ],
-   "traits": {
-    "collab": 0.67,
-    "curiosity": 0.5,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-28T00:36:44.000Z",
-   "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/playstation-global/jobs/senior-materials-level-artist",
    "title": "Senior Materials Level Artist",
    "company": "PlayStation Global",
@@ -6498,47 +6721,6 @@
    "snippet": "Senior Visual Designer Location: Ireland/UK (Remote) About Entity Entity is building the destination for high calibre games on the web. A curated catalogue of bestselling full-scale game titles running natively in the browser: click a link and you’re playing in seconds on the device you already own. There are no…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/rustlabs/jobs/2d-3d-artist-stylized-assets-for-ai-training-usd-6-task",
-   "title": "2D/3D Artist, Stylized Assets for AI Training (USD 6/task)",
-   "company": "RustLabs",
-   "logo": "",
-   "url": "https://himalayas.app/companies/rustlabs/jobs/2d-3d-artist-stylized-assets-for-ai-training-usd-6-task?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Argentina",
-    "Bangladesh",
-    "Brazil",
-    "Colombia",
-    "Egypt",
-    "Ghana",
-    "India",
-    "Mexico",
-    "Nigeria",
-    "Philippines",
-    "Sri Lanka",
-    "Vietnam"
-   ],
-   "regions": [],
-   "locationText": "Asia-Pacific (12 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "autonomy": 1,
-    "curiosity": 1,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-21T04:31:26.000Z",
-   "snippet": "RustLabs is hiring creative 2D and 3D artists to make stylized, material-driven visual assets used to train AI image models. What you will do Create high-quality 2D and 3D assets from written concepts Combine digital precision with handcrafted-looking textures and finishes Pay close attention to form, lighting and…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/softgames/jobs/senior-game-designer-systems-economy-fully-remote",
    "title": "Senior Game Designer - Systems & Economy - Fully Remote",
    "company": "SOFTGAMES",
@@ -7092,38 +7274,6 @@
    },
    "postedAt": "2026-11-19T17:11:38.000Z",
    "snippet": "Suivre la vision établie de l’histoire et du jeu dans la création des animations. Créer du contenu de haute qualité en utilisant à la fois des animations Handkey et des données de capture de mouvement. Développer des animations qui soutiennent le déroulement du jeu et les éléments visuels. Mettre en œuvre et itérer…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mixmob/jobs/game-producer",
-   "title": "Game Producer",
-   "company": "MixMob",
-   "logo": "",
-   "url": "https://himalayas.app/companies/mixmob/jobs/game-producer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "curiosity": 1,
-    "ownership": 1,
-    "composure": 0.5
-   },
-   "postedAt": "2026-11-19T17:11:38.000Z",
-   "snippet": "Our core mission is to empower a truly player-owned gaming platform that rewards creativity and style as much as skill and reflex. We believe that merging play-to-earn with user-generated content is the future of gaming and culture. We are growing like mad and are looking to hire a talented Game Producer. We believe…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/frima-studio/jobs/lead-programmer",
@@ -8496,37 +8646,6 @@
    "snippet": "Establish and maintain the production and software pipeline and meet deadlines in collaboration with the Lead. Creating high quality characters, creatures and props rigging and skinning suitable technically to project the desired universe. Autonomously Implementing rigging for characters in Maya including cloth,…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/expert-gameplay-programmer-ai",
-   "title": "Expert Gameplay Programmer - AI",
-   "company": "CD PROJEKT RED",
-   "logo": "https://cdn-images.himalayas.app/5ye6wsvhqi8ik2s2aavcitzvkj1p",
-   "url": "https://himalayas.app/companies/cd-projekt-red/jobs/expert-gameplay-programmer-ai?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "CAD 180k–248k/yr",
-   "level": 4,
-   "skills": {
-    "gameplay": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.17,
-    "ownership": 0.5,
-    "composure": 0.17
-   },
-   "postedAt": "2026-11-19T16:54:01.000Z",
-   "snippet": "CD PROJEKT RED is looking for an Expert Gameplay Programmer - AI to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role, you will help the team develop believable worlds by architecting systems and features to help our designers create and populate the open world. The main task in this…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/senior-gameplay-programmer",
    "title": "Senior Gameplay Programmer",
    "company": "CD PROJEKT RED",
@@ -8557,6 +8676,37 @@
    },
    "postedAt": "2026-11-19T16:54:01.000Z",
    "snippet": "CD PROJEKT RED is looking for a Senior Gameplay Programmer , with a focus on Camera features, to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role you will collaborate with our team working in Unreal Engine 5 to build new camera mechanics and features to generate compelling gameplay…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/expert-gameplay-programmer-ai",
+   "title": "Expert Gameplay Programmer - AI",
+   "company": "CD PROJEKT RED",
+   "logo": "https://cdn-images.himalayas.app/5ye6wsvhqi8ik2s2aavcitzvkj1p",
+   "url": "https://himalayas.app/companies/cd-projekt-red/jobs/expert-gameplay-programmer-ai?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "CAD 180k–248k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.17,
+    "ownership": 0.5,
+    "composure": 0.17
+   },
+   "postedAt": "2026-11-19T16:54:01.000Z",
+   "snippet": "CD PROJEKT RED is looking for an Expert Gameplay Programmer - AI to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role, you will help the team develop believable worlds by architecting systems and features to help our designers create and populate the open world. The main task in this…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-technical-artist",
@@ -8590,41 +8740,6 @@
    },
    "postedAt": "2026-11-19T16:53:44.000Z",
    "snippet": "At Netflix , our mission is to entertain the world. Together, we are writing the next episode - pushing the boundaries of storytelling, global fandom and making the unimaginable a reality. We are a dream team obsessed with the uncomfortable excitement of discovering what happens when you merge creativity, intuition…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/xsolla/jobs/game-designer-mid-senior",
-   "title": "Game Designer (Mid/Senior)",
-   "company": "Xsolla",
-   "logo": "https://cdn-images.himalayas.app/7vgihn46xneh0fp0rtrhg9hq8m63",
-   "url": "https://himalayas.app/companies/xsolla/jobs/game-designer-mid-senior?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Serbia"
-   ],
-   "regions": [],
-   "locationText": "Serbia",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "design": 1,
-    "qa": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.17,
-    "structure": 0.17,
-    "curiosity": 0.17,
-    "ownership": 0.33,
-    "composure": 0.17
-   },
-   "postedAt": "2026-11-19T16:53:10.000Z",
-   "snippet": "ABOUT YOU We are working on a hardcore medieval sandbox MMORPG built around player-driven gameplay, crafting, resource management, territorial warfare, and complex economic and progression systems.The project features a mature and highly interconnected gameplay ecosystem and is currently undergoing an active…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/lead-lighting-artist",
