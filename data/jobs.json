@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T12:59:29.483Z",
+ "generatedAt": "2026-12-21T23:35:15.859Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 229
+   "jobs": 228
   },
   {
    "name": "Remotive",
@@ -14,10 +14,162 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 1
+   "jobs": 3
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/gaming-rl-game-build-review-global-freelance-opportunity",
+   "title": "Gaming RL – Game Build Review | Global Freelance Opportunity",
+   "company": "Deccan AI",
+   "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
+   "url": "https://himalayas.app/companies/deccan-ai/jobs/gaming-rl-game-build-review-global-freelance-opportunity?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": true,
+   "countries": [],
+   "regions": [],
+   "locationText": "Worldwide",
+   "type": "Part Time",
+   "salary": "$15/hr",
+   "level": 2,
+   "skills": {
+    "gameplay": 0.75,
+    "unity": 0.75,
+    "design": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "structure": 1
+   },
+   "postedAt": "2026-12-21T21:39:55.000Z",
+   "snippet": "We are looking for 25 freelancers globally (India & International) with experience in Game Development or Game Design for an exciting Gaming RL project! 🔹 What You'll Be Doing: Review small 3D games developed using Unity (C#) and Godot (GDScript). Watch gameplay videos and compare game builds against reference games.…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/animateur-trice-de-jouabilite-senior-e-senior-gameplay-animator-remote",
+   "title": "Animateur(-trice) de jouabilité sénior(e) / Senior Gameplay Animator - Remote",
+   "company": "People Can Fly",
+   "logo": "https://cdn-images.himalayas.app/5889pjnihoh7ijl60bq5k7iqd0hz",
+   "url": "https://himalayas.app/companies/people-can-fly/jobs/animateur-trice-de-jouabilite-senior-e-senior-gameplay-animator-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 0.5,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "curiosity": 0.75
+   },
+   "postedAt": "2026-12-21T19:30:35.000Z",
+   "snippet": "Suivre la vision établie de l’histoire et du jeu dans la création des animations. Créer du contenu de haute qualité en utilisant à la fois des animations Handkey et des données de capture de mouvement. Développer des animations qui soutiennent le déroulement du jeu et les éléments visuels. Mettre en œuvre et itérer…"
+  },
+  {
+   "id": "jobicy:170301",
+   "title": "Staff Software Engineer, Safety Foundations",
+   "company": "Discord",
+   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/02/WRILS-210216185819-522054.jpg",
+   "url": "https://jobicy.com/jobs/170301-staff-software-engineer-safety-foundations",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full-Time",
+   "salary": "$279k–341k/yr",
+   "level": 4,
+   "skills": {
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.75,
+    "structure": 0.25,
+    "ownership": 1,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-21T10:49:57.000Z",
+   "snippet": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to…"
+  },
+  {
+   "id": "jobicy:170297",
+   "title": "QA Automation Engineer, Oracle ERP",
+   "company": "Discord",
+   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/02/WRILS-210216185819-522054.jpg",
+   "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full-Time",
+   "salary": "$156k–176k/yr",
+   "level": 4,
+   "skills": {
+    "qa": 1,
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "structure": 1
+   },
+   "postedAt": "2026-12-21T10:49:47.000Z",
+   "snippet": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to…"
+  },
+  {
+   "id": "jobicy:170257",
+   "title": "Senior Weapon Concept Artist",
+   "company": "HyperHug",
+   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/04d564d3c979-221.webp",
+   "url": "https://jobicy.com/jobs/170257-senior-weapon-concept-artist",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Cyprus"
+   ],
+   "regions": [],
+   "locationText": "Cyprus",
+   "type": "Full-Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.67,
+    "curiosity": 1,
+    "ownership": 0.67,
+    "composure": 0.67
+   },
+   "postedAt": "2026-12-21T10:41:32.000Z",
+   "snippet": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-game-designer-internal-development",
    "title": "Senior Game Designer, Internal Development",
@@ -51,40 +203,6 @@
    },
    "postedAt": "2026-12-21T05:17:59.000Z",
    "snippet": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time. As the world’s foremost…"
-  },
-  {
-   "id": "jobicy:163545",
-   "title": "Senior QA Engineer",
-   "company": "HyperHug",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/04d564d3c979-221.webp",
-   "url": "https://jobicy.com/jobs/163545-senior-qa-engineer-6",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Cyprus"
-   ],
-   "regions": [],
-   "locationText": "Cyprus",
-   "type": "Full-Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "unity": 0.75,
-    "networking": 0.5,
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 1,
-    "curiosity": 0.33,
-    "ownership": 0.67
-   },
-   "postedAt": "2026-12-21T01:10:40.000Z",
-   "snippet": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/principal-creative-technologist-art-direction-games-genai",
@@ -186,6 +304,41 @@
    },
    "postedAt": "2026-12-20T21:38:24.000Z",
    "snippet": "At Homa , we're building games for billions of people to play, love, and come back to for years. We want to create games that become part of people's lives, and we're building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/atari-inc/jobs/director-qa",
+   "title": "Director, QA",
+   "company": "Atari, Inc.",
+   "logo": "https://cdn-images.himalayas.app/cbth8y3iuhd7thoj7nqqnd44apay",
+   "url": "https://himalayas.app/companies/atari-inc/jobs/director-qa?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United States",
+   "type": "Full Time",
+   "salary": "$120k–155k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "uiux": 0.75,
+    "qa": 1,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.4,
+    "structure": 0.4,
+    "ownership": 0.6
+   },
+   "postedAt": "2026-12-20T21:33:22.000Z",
+   "snippet": "Director of Quality Assurance Location: Remote, US or Canada About Us Atari is an interactive entertainment company and an iconic gaming industry brand recognized worldwide for its multi-platform games and licensed products. Atari owns and/or manages a portfolio of more than 400 games and franchises. The Atari group…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/frima-studio/jobs/lead-programmer",
@@ -512,38 +665,6 @@
    "snippet": "World Artist Reach Game Studios is looking for a 3D artist to work on the studio's upcoming FPS RPG, GLORY . Responsibilities: As a world artist you will be responsible for: Working with the Design Team to shape the artistic requirements for the various environments in GLORY . Working with concept artists to translate…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/senior-ui-artist-6-month-ftc-freelance-electric-square",
-   "title": "Senior UI Artist - 6 Month FTC/Freelance, Electric Square",
-   "company": "Keywords Studios Plc",
-   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
-   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/senior-ui-artist-6-month-ftc-freelance-electric-square?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "United Kingdom",
-   "type": "Contractor",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "uiux": 1,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.33,
-    "curiosity": 0.67,
-    "ownership": 0.67
-   },
-   "postedAt": "2026-12-19T20:44:09.000Z",
-   "snippet": "At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis, Diablo 4, Lords of the Fallen, Battlefield 2042, and several other exciting AAA…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/astrid-entertainment/jobs/development-qa-tester",
    "title": "Development QA Tester",
    "company": "Astrid Entertainment",
@@ -844,39 +965,6 @@
    },
    "postedAt": "2026-12-19T02:27:00.000Z",
    "snippet": "Airship is the leading end-to-end external art and co-development studio for the global gaming industry. We've partnered with some of the biggest names in gaming— EA, 2K, Guerrilla, Sony, 343 Industries, Ubisoft, and Microsoft —to bring their flagship titles to life with stunning visuals and seamless development…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/character-artist-freelance",
-   "title": "Character Artist (Freelance)",
-   "company": "Keywords Studios Plc",
-   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
-   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/character-artist-freelance?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Indonesia",
-    "Malaysia",
-    "Singapore",
-    "Vietnam"
-   ],
-   "regions": [],
-   "locationText": "Asia-Pacific (4 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.33,
-    "curiosity": 0.67
-   },
-   "postedAt": "2026-12-18T22:59:03.000Z",
-   "snippet": "Keywords Studios Asia is currently looking to expand its team. We're seeking Character Artists with AAA game development experience. Keywords Studios is a global leader providing art services to AAA Publishers. Our work can be seen across many of the top-selling titles on console and PC. We've secured an exciting AAA…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/vira-games/jobs/ai-gamedev-agents-engineer",
@@ -1797,112 +1885,6 @@
    },
    "postedAt": "2026-12-17T00:44:44.000Z",
    "snippet": "Mythwright is a games publisher and developer founded by industry veterans with a proven track record of delivering successful titles. Our focus is primarily on Steam, building a portfolio of Simulation, Management, Strategy, and adjacent niche games for passionate, highly engaged communities. We believe in…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-turkish-freelance-remote",
-   "title": "LQA Game Tester (Turkish) - Freelance Remote",
-   "company": "Pole To Win International",
-   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
-   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-turkish-freelance-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Algeria",
-    "Armenia",
-    "Austria",
-    "Azerbaijan",
-    "Bahrain",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Botswana",
-    "Bulgaria",
-    "Cameroon",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Ivory Coast",
-    "Denmark",
-    "Egypt",
-    "Estonia",
-    "Ethiopia",
-    "Finland",
-    "France",
-    "Georgia",
-    "Germany",
-    "Ghana",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Iraq",
-    "Ireland",
-    "Israel",
-    "Italy",
-    "Jordan",
-    "Kazakhstan",
-    "Kenya",
-    "Kosovo",
-    "Kuwait",
-    "Latvia",
-    "Lebanon",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Mauritius",
-    "Moldova",
-    "Montenegro",
-    "Morocco",
-    "Namibia",
-    "Netherlands",
-    "Nigeria",
-    "North Macedonia",
-    "Norway",
-    "Oman",
-    "Poland",
-    "Portugal",
-    "Qatar",
-    "Romania",
-    "Rwanda",
-    "Saudi Arabia",
-    "Senegal",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "South Africa",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Tanzania",
-    "Tunisia",
-    "Turkey",
-    "Uganda",
-    "Ukraine",
-    "United Arab Emirates",
-    "United Kingdom",
-    "Uzbekistan",
-    "Zambia",
-    "Zimbabwe"
-   ],
-   "regions": [],
-   "locationText": "Europe (76 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 2,
-   "skills": {
-    "gameplay": 0.5,
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.25,
-    "curiosity": 0.25
-   },
-   "postedAt": "2026-12-16T21:37:52.000Z",
-   "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/lead-game-producer-party-puzzle-games",
@@ -4988,6 +4970,132 @@
    "snippet": "Senior Game Designer SYBO is part of the Miniclip family and known for the widely popular game, Subway Surfers - the most downloaded mobile game in the world, with over four and a half billion downloads. Located in the heart of Copenhagen , we aim to create playful moments that inspire our fans to care. We're looking…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert",
+   "title": "3D Artist - MacBook Expert",
+   "company": "Mercor",
+   "logo": "https://cdn-images.himalayas.app/6jo5q9nua35jgtdfm41nq6b7ocqf",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Algeria",
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bahrain",
+    "Bangladesh",
+    "Belgium",
+    "Bolivia",
+    "Bosnia and Herzegovina",
+    "Botswana",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Ivory Coast",
+    "Denmark",
+    "Dominican Republic",
+    "Ecuador",
+    "Egypt",
+    "El Salvador",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Guatemala",
+    "Guyana",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Jamaica",
+    "Japan",
+    "Jordan",
+    "Kuwait",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malaysia",
+    "Malta",
+    "Mauritius",
+    "Mexico",
+    "Mongolia",
+    "Morocco",
+    "Namibia",
+    "Nepal",
+    "Netherlands",
+    "New Zealand",
+    "Nigeria",
+    "North Macedonia",
+    "Norway",
+    "Oman",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Qatar",
+    "Romania",
+    "Rwanda",
+    "Saudi Arabia",
+    "Senegal",
+    "Serbia",
+    "Singapore",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "Sri Lanka",
+    "Sweden",
+    "Switzerland",
+    "Taiwan",
+    "Tanzania",
+    "Thailand",
+    "Trinidad and Tobago",
+    "Tunisia",
+    "Turkey",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Uruguay",
+    "Uzbekistan",
+    "Vietnam"
+   ],
+   "regions": [],
+   "locationText": "Europe (95 countries)",
+   "type": "Contractor",
+   "salary": "$50–60/hr",
+   "level": 4,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "structure": 0.5,
+    "curiosity": 0.5,
+    "composure": 1
+   },
+   "postedAt": "2026-12-02T03:18:07.000Z",
+   "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: 3D Artists & Video Editors (Must own MacBook) Type: Contract…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/mlc-studio/jobs/producer-mlc-studio",
    "title": "Producer - MLC Studio",
    "company": "MLC Studio",
@@ -5556,36 +5664,6 @@
    },
    "postedAt": "2026-11-28T00:40:34.000Z",
    "snippet": "Job Location: remote from Romania Budget: 30-40 euro/h Recruitment process: HR discussion Technical interview Role description: Our client is a new company building technology that syncs real-world live sporting event data (motion and positional data) with gaming environments in real time, so players can experience…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/playstation-global/jobs/senior-materials-level-artist",
-   "title": "Senior Materials Level Artist",
-   "company": "PlayStation Global",
-   "logo": "https://cdn-images.himalayas.app/ahlecwvd9pr3s51xuceo8bmm821q",
-   "url": "https://himalayas.app/companies/playstation-global/jobs/senior-materials-level-artist?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Contractor",
-   "salary": "CAD 46.77–70.14/hr",
-   "level": 4,
-   "skills": {
-    "level": 0.75,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.4,
-    "curiosity": 1
-   },
-   "postedAt": "2026-11-28T00:26:46.000Z",
-   "snippet": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we’re part of a proud legacy of innovation and…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer",
@@ -6178,38 +6256,6 @@
    },
    "postedAt": "2026-11-26T05:45:05.000Z",
    "snippet": "Blackbird Interactive is a creative-fueled, future-driven, independent game studio where the best talent in the industry can find long-term careers to help grow their abilities while working on a wide range of projects, which encompass world-class IPs as well as our own creations across multiple genres. Our studio…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/hypemasters/jobs/qa-manual-tester-gaming",
-   "title": "QA Manual Tester (Gaming)",
-   "company": "Hypemasters",
-   "logo": "https://cdn-images.himalayas.app/osvrwdqdm1u1sox5lmk7isnbml8v",
-   "url": "https://himalayas.app/companies/hypemasters/jobs/qa-manual-tester-gaming?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Serbia"
-   ],
-   "regions": [],
-   "locationText": "Serbia",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.5,
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 1,
-    "curiosity": 0.33,
-    "ownership": 0.33
-   },
-   "postedAt": "2026-11-26T02:47:18.000Z",
-   "snippet": "This is a remote role, and we're looking for someone based within the CET time zone (or close enough to work effectively with the team). Hypemasters is a fast-growing game development company behind World War Armies and other upcoming titles. We're building strategy games that combine depth, innovation, and…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/game-ui-ux-artist-stylized-mobile-f2p",
