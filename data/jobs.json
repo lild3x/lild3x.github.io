@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20T20:35:08.520Z",
+ "generatedAt": "2026-12-21T12:59:29.483Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 230
+   "jobs": 229
   },
   {
    "name": "Remotive",
@@ -14,10 +14,211 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 0
+   "jobs": 1
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-game-designer-internal-development",
+   "title": "Senior Game Designer, Internal Development",
+   "company": "Netflix",
+   "logo": "https://cdn-images.himalayas.app/6gtq4bkamlky0cuwvxi3m3t60689",
+   "url": "https://himalayas.app/companies/netflix/jobs/senior-game-designer-internal-development?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "$210k–300k/yr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5,
+    "design": 1,
+    "qa": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.63,
+    "autonomy": 0.13,
+    "structure": 0.25,
+    "curiosity": 1,
+    "composure": 0.38
+   },
+   "postedAt": "2026-12-21T05:17:59.000Z",
+   "snippet": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time. As the world’s foremost…"
+  },
+  {
+   "id": "jobicy:163545",
+   "title": "Senior QA Engineer",
+   "company": "HyperHug",
+   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/04d564d3c979-221.webp",
+   "url": "https://jobicy.com/jobs/163545-senior-qa-engineer-6",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Cyprus"
+   ],
+   "regions": [],
+   "locationText": "Cyprus",
+   "type": "Full-Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "unity": 0.75,
+    "networking": 0.5,
+    "qa": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 1,
+    "curiosity": 0.33,
+    "ownership": 0.67
+   },
+   "postedAt": "2026-12-21T01:10:40.000Z",
+   "snippet": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/netflix/jobs/principal-creative-technologist-art-direction-games-genai",
+   "title": "Principal Creative Technologist, Art Direction - Games GenAI",
+   "company": "Netflix",
+   "logo": "https://cdn-images.himalayas.app/6gtq4bkamlky0cuwvxi3m3t60689",
+   "url": "https://himalayas.app/companies/netflix/jobs/principal-creative-technologist-art-direction-games-genai?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "$250k–390k/yr",
+   "level": 4,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "curiosity": 1,
+    "ownership": 0.33,
+    "composure": 0.17
+   },
+   "postedAt": "2026-12-20T22:04:08.000Z",
+   "snippet": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time. About the Role We are seeking a…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/homa-games/jobs/lead-creative-producer-puzzle",
+   "title": "Lead Creative Producer - Puzzle",
+   "company": "Homa Games",
+   "logo": "https://cdn-images.himalayas.app/we3259lqsgt4gnze7qnowcbnh9x0",
+   "url": "https://himalayas.app/companies/homa-games/jobs/lead-creative-producer-puzzle?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.25,
+    "curiosity": 1,
+    "ownership": 1
+   },
+   "postedAt": "2026-12-20T21:38:24.000Z",
+   "snippet": "At Homa , we're building games for billions of people to play, love, and come back to for years. We want to create games that become part of people's lives, and we're building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/frima-studio/jobs/lead-programmer",
+   "title": "Lead Programmer",
+   "company": "Frima Studio",
+   "logo": "https://cdn-images.himalayas.app/91q4ouvwpl31u9ou87o3f9nt1goj",
+   "url": "https://himalayas.app/companies/frima-studio/jobs/lead-programmer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.75,
+    "curiosity": 0.5,
+    "ownership": 0.5,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-20T21:27:44.000Z",
+   "snippet": "What your weeks are going to look like Determine the most appropriate technical means to achieve the project’s objectives, taking into account constraints (technical, budgetary, and time-related); Ensure smooth communication with other departments (design, art, production) to ensure optimal integration of the…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/halon/jobs/lead-animator",
    "title": "Lead Animator",
@@ -5034,6 +5235,37 @@
    "snippet": "L'opportunité Parsec crée une technologie d’accès à distance aux postes de travail à très faible latence et à haut rendement. Elle permet aux professionnel(le)s de la création de travailler de n’importe où, aux entreprises d’adopter des milieux de travail flexibles et aux gens de jouer ensemble, où qu’ils se trouvent.…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer",
+   "title": "Senior Game AI Programmer",
+   "company": "META4",
+   "logo": "",
+   "url": "https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "curiosity": 1,
+    "ownership": 0.33,
+    "composure": 0.33
+   },
+   "postedAt": "2026-11-29T17:06:34.000Z",
+   "snippet": "You are a Games AI Programmer driven to provide innovative and flawless game experiences. You love working in a team of multi-faceted people. You will be working on one of the world's most renowned AAA games. Passion for games in all its forms A deep knowledge of modern game engines and Unreal Engine in particular…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/terac/jobs/game-developers-paid-interview-on-cross-platform-porting-workflows",
    "title": "Game Developers: Paid Interview on Cross-Platform Porting Workflows",
    "company": "Terac",
@@ -5324,44 +5556,6 @@
    },
    "postedAt": "2026-11-28T00:40:34.000Z",
    "snippet": "Job Location: remote from Romania Budget: 30-40 euro/h Recruitment process: HR discussion Technical interview Role description: Our client is a new company building technology that syncs real-world live sporting event data (motion and positional data) with gaming environments in real time, so players can experience…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/sawhorse-productions/jobs/roblox-developer",
-   "title": "Roblox Developer",
-   "company": "Sawhorse Productions",
-   "logo": "https://cdn-images.himalayas.app/x7x4vu0tehqxmeg5pub4jrp7mp49",
-   "url": "https://himalayas.app/companies/sawhorse-productions/jobs/roblox-developer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$30–45/hr",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "uiux": 0.63,
-    "qa": 0.5,
-    "production": 0.75
-   },
-   "engines": [
-    "Roblox"
-   ],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.33,
-    "structure": 0.17,
-    "curiosity": 0.67,
-    "ownership": 0.33,
-    "composure": 0.17
-   },
-   "postedAt": "2026-11-28T00:36:44.000Z",
-   "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/playstation-global/jobs/senior-materials-level-artist",
@@ -6504,38 +6698,6 @@
    "snippet": "Senior Visual Designer Location: Ireland/UK (Remote) About Entity Entity is building the destination for high calibre games on the web. A curated catalogue of bestselling full-scale game titles running natively in the browser: click a link and you’re playing in seconds on the device you already own. There are no…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/softgames/jobs/senior-game-designer-systems-economy-fully-remote",
-   "title": "Senior Game Designer - Systems & Economy - Fully Remote",
-   "company": "SOFTGAMES",
-   "logo": "https://cdn-images.himalayas.app/vjvuefqw3o3s5uoar17mzlnnvz3q",
-   "url": "https://himalayas.app/companies/softgames/jobs/senior-game-designer-systems-economy-fully-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Germany"
-   ],
-   "regions": [],
-   "locationText": "Germany",
-   "type": "Contractor",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "design": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.75,
-    "autonomy": 0.25,
-    "curiosity": 0.5,
-    "ownership": 1,
-    "composure": 0.25
-   },
-   "postedAt": "2026-11-20T16:41:16.000Z",
-   "snippet": "At SOFTGAMES , we build games played by millions of players worldwide. We are looking for a Senior Game Designer (Systems & Economy) to help evolve our leading games. You will own the long-term evolution of one or two existing games with a loyal player base, balancing player satisfaction, engagement, and commercial…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/vira-games/jobs/3d-artist",
    "title": "3D Artist",
    "company": "Vira Games",
@@ -7025,70 +7187,6 @@
    },
    "postedAt": "2026-11-19T18:07:03.000Z",
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/animateur-trice-de-jouabilite-senior-e-senior-gameplay-animator-remote",
-   "title": "Animateur(-trice) de jouabilité sénior(e) / Senior Gameplay Animator - Remote",
-   "company": "People Can Fly",
-   "logo": "https://cdn-images.himalayas.app/5889pjnihoh7ijl60bq5k7iqd0hz",
-   "url": "https://himalayas.app/companies/people-can-fly/jobs/animateur-trice-de-jouabilite-senior-e-senior-gameplay-animator-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "unreal": 0.5,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "curiosity": 0.75
-   },
-   "postedAt": "2026-11-19T17:11:38.000Z",
-   "snippet": "Suivre la vision établie de l’histoire et du jeu dans la création des animations. Créer du contenu de haute qualité en utilisant à la fois des animations Handkey et des données de capture de mouvement. Développer des animations qui soutiennent le déroulement du jeu et les éléments visuels. Mettre en œuvre et itérer…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/frima-studio/jobs/lead-programmer",
-   "title": "Lead Programmer",
-   "company": "Frima Studio",
-   "logo": "https://cdn-images.himalayas.app/91q4ouvwpl31u9ou87o3f9nt1goj",
-   "url": "https://himalayas.app/companies/frima-studio/jobs/lead-programmer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.75,
-    "curiosity": 0.5,
-    "ownership": 0.5,
-    "composure": 0.5
-   },
-   "postedAt": "2026-11-19T17:11:04.000Z",
-   "snippet": "What your weeks are going to look like Determine the most appropriate technical means to achieve the project’s objectives, taking into account constraints (technical, budgetary, and time-related); Ensure smooth communication with other departments (design, art, production) to ensure optimal integration of the…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/rev-star/jobs/game-design-sme-5569334381",
@@ -8879,76 +8977,6 @@
    },
    "postedAt": "2026-11-18T17:22:42.000Z",
    "snippet": "Programmer - Gameplay Reach Game Studios is looking for a talented gameplay programmer (Unreal Engine) to join and lead the gameplay team for the studio's upcoming online FPS RPG, GLORY . Responsibilities: As a Gameplay Programmer you will be responsible for: Working with the Design Director to shape key gameplay…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gardens-interactive/jobs/gameplay-engineer",
-   "title": "Gameplay Engineer",
-   "company": "Gardens Interactive",
-   "logo": "https://cdn-images.himalayas.app/88p5jnb4gy0vgxv6m35lca4i0cyt",
-   "url": "https://himalayas.app/companies/gardens-interactive/jobs/gameplay-engineer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full Time",
-   "salary": "$155k–171k/yr",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "unreal": 0.88,
-    "networking": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.14,
-    "curiosity": 0.86,
-    "ownership": 0.14,
-    "composure": 0.43
-   },
-   "postedAt": "2026-11-08T00:38:37.000Z",
-   "snippet": "At Gardens Interactive , we're building games centered on connection, collective adventure, and emergent stories. We believe the spirit with which we build games is reflected in the experiences our players have. The way we collaborate, solve problems, navigate uncertainty, and care for one another ultimately shapes…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gardens-interactive/jobs/gameplay-tools-engineer",
-   "title": "Gameplay Tools Engineer",
-   "company": "Gardens Interactive",
-   "logo": "https://cdn-images.himalayas.app/88p5jnb4gy0vgxv6m35lca4i0cyt",
-   "url": "https://himalayas.app/companies/gardens-interactive/jobs/gameplay-tools-engineer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full Time",
-   "salary": "$138k–155k/yr",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "unreal": 0.88,
-    "graphics": 0.5,
-    "audio": 0.75,
-    "production": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.13,
-    "curiosity": 0.5,
-    "ownership": 0.13,
-    "composure": 0.25
-   },
-   "postedAt": "2026-11-07T23:51:16.000Z",
-   "snippet": "At Gardens Interactive , we're building games centered on connection, collective adventure, and emergent stories. We believe the spirit with which we build games is reflected in the experiences our players have. The way we collaborate, solve problems, navigate uncertainty, and care for one another ultimately shapes…"
   }
  ]
 }
