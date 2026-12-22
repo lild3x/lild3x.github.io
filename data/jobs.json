@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T23:35:15.859Z",
+ "generatedAt": "2026-12-22T12:42:49.037Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 228
+   "jobs": 230
   },
   {
    "name": "Remotive",
@@ -14,10 +14,41 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 3
+   "jobs": 0
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/koin-games/jobs/card-designer",
+   "title": "Card Designer",
+   "company": "Koin Games",
+   "logo": "",
+   "url": "https://himalayas.app/companies/koin-games/jobs/card-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$69k–82k/yr",
+   "level": 3,
+   "skills": {
+    "unity": 0.5,
+    "design": 1,
+    "qa": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "structure": 1,
+    "composure": 1
+   },
+   "postedAt": "2026-12-22T08:37:12.000Z",
+   "snippet": "Origins TCG, Koin Games Design, build, and balance cards for Origins TCG, with guidance from the Lead Card Designer. You'll take cards from the first concept through in-engine implementation, playtesting, and tuning. What the job is Design: create cards and mechanics that are fun, clear, and tied to theme and…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/gaming-rl-game-build-review-global-freelance-opportunity",
    "title": "Gaming RL – Game Build Review | Global Freelance Opportunity",
@@ -77,98 +108,6 @@
    },
    "postedAt": "2026-12-21T19:30:35.000Z",
    "snippet": "Suivre la vision établie de l’histoire et du jeu dans la création des animations. Créer du contenu de haute qualité en utilisant à la fois des animations Handkey et des données de capture de mouvement. Développer des animations qui soutiennent le déroulement du jeu et les éléments visuels. Mettre en œuvre et itérer…"
-  },
-  {
-   "id": "jobicy:170301",
-   "title": "Staff Software Engineer, Safety Foundations",
-   "company": "Discord",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/02/WRILS-210216185819-522054.jpg",
-   "url": "https://jobicy.com/jobs/170301-staff-software-engineer-safety-foundations",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full-Time",
-   "salary": "$279k–341k/yr",
-   "level": 4,
-   "skills": {
-    "production": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.75,
-    "structure": 0.25,
-    "ownership": 1,
-    "composure": 0.25
-   },
-   "postedAt": "2026-12-21T10:49:57.000Z",
-   "snippet": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to…"
-  },
-  {
-   "id": "jobicy:170297",
-   "title": "QA Automation Engineer, Oracle ERP",
-   "company": "Discord",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/02/WRILS-210216185819-522054.jpg",
-   "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Full-Time",
-   "salary": "$156k–176k/yr",
-   "level": 4,
-   "skills": {
-    "qa": 1,
-    "production": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "structure": 1
-   },
-   "postedAt": "2026-12-21T10:49:47.000Z",
-   "snippet": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to…"
-  },
-  {
-   "id": "jobicy:170257",
-   "title": "Senior Weapon Concept Artist",
-   "company": "HyperHug",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/04d564d3c979-221.webp",
-   "url": "https://jobicy.com/jobs/170257-senior-weapon-concept-artist",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Cyprus"
-   ],
-   "regions": [],
-   "locationText": "Cyprus",
-   "type": "Full-Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.67,
-    "curiosity": 1,
-    "ownership": 0.67,
-    "composure": 0.67
-   },
-   "postedAt": "2026-12-21T10:41:32.000Z",
-   "snippet": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island , an immersive multiplayer survival shooter for mobile platforms, and we’re always looking for…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-game-designer-internal-development",
@@ -2390,6 +2329,38 @@
    },
    "postedAt": "2026-12-15T18:27:15.000Z",
    "snippet": "As a leading game localization company, we offer integrated text, audio localization and localization QA for all regions, languages and platforms, ensuring a fully authentic offering for players worldwide. Our global footprint across Asia, Oceania, Europe, and the Americas enables us to run 24-hour follow-the-sun…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/kwanii/jobs/frontend-game-developer-wfh-full-time",
+   "title": "Frontend Game Developer (WFH, Full Time)",
+   "company": "Kwanii",
+   "logo": "https://cdn-images.himalayas.app/iazbjmdu9rptelllujr9pz99uzih",
+   "url": "https://himalayas.app/companies/kwanii/jobs/frontend-game-developer-wfh-full-time?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Australia",
+    "Philippines"
+   ],
+   "regions": [],
+   "locationText": "Australia, Philippines",
+   "type": "Full Time",
+   "salary": "PHP 18k/mo",
+   "level": 2,
+   "skills": {
+    "gameplay": 1,
+    "uiux": 0.88
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.75,
+    "structure": 1,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-15T16:46:52.000Z",
+   "snippet": "As a Junior Frontend Game Developer , you excel in creating engaging and responsive user interfaces for web-based games and gaming platforms. You demonstrate proficiency in modern frontend technologies including React.js, TypeScript, and state management solutions, contributing to seamless player experiences. Your…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/gardens-interactive/jobs/character-art-lead",
@@ -5096,6 +5067,132 @@
    "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: 3D Artists & Video Editors (Must own MacBook) Type: Contract…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert-ai-trainer",
+   "title": "3D Artist - MacBook Expert - AI Trainer",
+   "company": "Mercor",
+   "logo": "https://cdn-images.himalayas.app/6jo5q9nua35jgtdfm41nq6b7ocqf",
+   "url": "https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert-ai-trainer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Algeria",
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bahrain",
+    "Bangladesh",
+    "Belgium",
+    "Bolivia",
+    "Bosnia and Herzegovina",
+    "Botswana",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Ivory Coast",
+    "Denmark",
+    "Dominican Republic",
+    "Ecuador",
+    "Egypt",
+    "El Salvador",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Guatemala",
+    "Guyana",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Jamaica",
+    "Japan",
+    "Jordan",
+    "Kuwait",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malaysia",
+    "Malta",
+    "Mauritius",
+    "Mexico",
+    "Mongolia",
+    "Morocco",
+    "Namibia",
+    "Nepal",
+    "Netherlands",
+    "New Zealand",
+    "Nigeria",
+    "North Macedonia",
+    "Norway",
+    "Oman",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Qatar",
+    "Romania",
+    "Rwanda",
+    "Saudi Arabia",
+    "Senegal",
+    "Serbia",
+    "Singapore",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "Sri Lanka",
+    "Sweden",
+    "Switzerland",
+    "Taiwan",
+    "Tanzania",
+    "Thailand",
+    "Trinidad and Tobago",
+    "Tunisia",
+    "Turkey",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Uruguay",
+    "Uzbekistan",
+    "Vietnam"
+   ],
+   "regions": [],
+   "locationText": "Europe (95 countries)",
+   "type": "Contractor",
+   "salary": "$50–60/hr",
+   "level": 4,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "structure": 0.5,
+    "curiosity": 0.5,
+    "composure": 1
+   },
+   "postedAt": "2026-12-01T17:18:57.000Z",
+   "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: 3D Artists & Video Editors (Must own MacBook) Type: Contract…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/mlc-studio/jobs/producer-mlc-studio",
    "title": "Producer - MLC Studio",
    "company": "MLC Studio",
@@ -5664,6 +5761,44 @@
    },
    "postedAt": "2026-11-28T00:40:34.000Z",
    "snippet": "Job Location: remote from Romania Budget: 30-40 euro/h Recruitment process: HR discussion Technical interview Role description: Our client is a new company building technology that syncs real-world live sporting event data (motion and positional data) with gaming environments in real time, so players can experience…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/sawhorse-productions/jobs/roblox-developer",
+   "title": "Roblox Developer",
+   "company": "Sawhorse Productions",
+   "logo": "https://cdn-images.himalayas.app/x7x4vu0tehqxmeg5pub4jrp7mp49",
+   "url": "https://himalayas.app/companies/sawhorse-productions/jobs/roblox-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$30–45/hr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "uiux": 0.63,
+    "qa": 0.5,
+    "production": 0.75
+   },
+   "engines": [
+    "Roblox"
+   ],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.33,
+    "structure": 0.17,
+    "curiosity": 0.67,
+    "ownership": 0.33,
+    "composure": 0.17
+   },
+   "postedAt": "2026-11-28T00:36:44.000Z",
+   "snippet": "Sawhorse Productions is a Los Angeles based, Award winning full-service creative studio turning ideas into unforgettable experiences through captivating branded content, viral social moments, and groundbreaking interactive experiences. We partner with industry-leading brands, artists, and studios such as Walmart,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer",
@@ -7235,41 +7370,6 @@
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/rev-star/jobs/game-design-sme-5569334381",
-   "title": "Game Design SME",
-   "company": "Rev Star",
-   "logo": "https://cdn-images.himalayas.app/mdcc1n06xi252li5xki0jb9eyhm6",
-   "url": "https://himalayas.app/companies/rev-star/jobs/game-design-sme-5569334381?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Brazil"
-   ],
-   "regions": [],
-   "locationText": "Brazil",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.5,
-    "design": 1,
-    "uiux": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.75,
-    "structure": 0.25,
-    "curiosity": 0.75,
-    "ownership": 0.5,
-    "composure": 0.25
-   },
-   "postedAt": "2026-11-19T17:09:03.000Z",
-   "snippet": "Build What Matters at RevStar Position: Game Design Subject Matter Expert Reports To: Product Manager/Engineering Lead Location : Remote Employment Type: Contract Job Summary We are seeking an experienced Game Design Subject Matter Expert (Visual & Systems) to serve as an independent contractor. In this capacity, the…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/atari-inc/jobs/asset-designer-platform-games",
    "title": "Asset Designer: Platform Games",
    "company": "Atari, Inc.",
@@ -8536,41 +8636,6 @@
    },
    "postedAt": "2026-11-19T16:58:18.000Z",
    "snippet": "We are seeking a highly skilled 3D Animator to join our client's group and create visually stunning animations for a variety of projects. The ideal candidate will have a keen eye for detail and a passion for creating captivating animations that bring ideas to life. The company's head-office is based in UAE and the…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/animateur-technique-senior-senior-technical-animator",
-   "title": "Animateur technique senior / Senior Technical Animator",
-   "company": "People Can Fly",
-   "logo": "https://cdn-images.himalayas.app/5889pjnihoh7ijl60bq5k7iqd0hz",
-   "url": "https://himalayas.app/companies/people-can-fly/jobs/animateur-technique-senior-senior-technical-animator?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.5,
-    "unreal": 0.5,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.67,
-    "structure": 0.33,
-    "curiosity": 0.67,
-    "ownership": 0.33,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-19T16:55:29.000Z",
-   "snippet": "Establish and maintain the production and software pipeline and meet deadlines in collaboration with the Lead. Creating high quality characters, creatures and props rigging and skinning suitable technically to project the desired universe. Autonomously Implementing rigging for characters in Maya including cloth,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/cd-projekt-red/jobs/senior-gameplay-programmer",
