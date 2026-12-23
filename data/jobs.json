@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-23T12:19:51.999Z",
+ "generatedAt": "2026-12-23T21:56:46.019Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 229
+   "jobs": 230
   },
   {
    "name": "Remotive",
@@ -18,6 +18,169 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/exient/jobs/fractional-game-producer-2470140132",
+   "title": "Fractional Game Producer",
+   "company": "Exient",
+   "logo": "https://cdn-images.himalayas.app/r8qd7rv8nu43kuhchm790eakn3bl",
+   "url": "https://himalayas.app/companies/exient/jobs/fractional-game-producer-2470140132?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.75,
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.43,
+    "structure": 0.29,
+    "curiosity": 0.14,
+    "ownership": 0.57,
+    "composure": 0.57
+   },
+   "postedAt": "2026-12-23T21:27:41.000Z",
+   "snippet": "Job Summary Exient is seeking an experienced and highly organised Fractional Game Producer to support our team on a remote, contract basis. We're ideally looking for someone based in the UK. In this role, you will manage game development projects across their lifecycle, from planning and production through to release…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/unreal-engine-9125546439",
+   "title": "Unreal Engine デベロッパー",
+   "company": "Keywords Studios Plc",
+   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
+   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/unreal-engine-9125546439?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Japan"
+   ],
+   "regions": [],
+   "locationText": "Japan",
+   "type": "Full Time",
+   "salary": "JPY 4200k–11300k/yr",
+   "level": 4,
+   "skills": {
+    "unity": 0.5,
+    "unreal": 1
+   },
+   "engines": [],
+   "traits": {},
+   "postedAt": "2026-12-23T20:44:21.000Z",
+   "snippet": "本ポジションはWizcorpでの雇用期間中、日本国内に在住していただく必要があります。 Wizcorpでは、次世代コンソール向けのエキサイティングなプロジェクトに携わる Unreal Engine デベロッパーを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。 このポジションに向いている方 👨‍🦰👩‍🦳🧑‍🦲 Unreal Engineでの実務経験が数年あり、コンソール向けゲームのリリース経験をお持ちの方。C++が共通言語であり、エンジン自体に深く踏み込んで改善を行うことに抵抗がない方。 当てはまる方、ぜひご応募ください! 業務内容…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/betterme/jobs/ai-sound-designer-freelance",
+   "title": "AI Sound Designer (Freelance)",
+   "company": "BetterMe",
+   "logo": "https://cdn-images.himalayas.app/g9fzd0vhwqsnw61sviaicspr82kv",
+   "url": "https://himalayas.app/companies/betterme/jobs/ai-sound-designer-freelance?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "regions": [],
+   "locationText": "Ukraine",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "design": 0.75,
+    "audio": 1
+   },
+   "engines": [],
+   "traits": {},
+   "postedAt": "2026-12-23T20:29:40.000Z",
+   "snippet": "About us: BetterMe — an all-in-one well-being ecosystem empowering millions to become better — physically, mentally, and emotionally. We build what makes people better and keep challenging ourselves to inspire others. We are looking for an AI Sound Designer to create the sound of our video and audio content, from…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806",
+   "title": "Lead UX/UI Designer",
+   "company": "Prism Studio",
+   "logo": "",
+   "url": "https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.5,
+    "design": 1,
+    "uiux": 1,
+    "qa": 0.75,
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.75,
+    "curiosity": 1,
+    "ownership": 1,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-23T19:30:44.000Z",
+   "snippet": "Lead UX/UI Designer Heptic Arena — Full-Time — Remote (Europe) About Prism Studio Prism Studio is a Malta-based game development studio making bold, player-first games. We're a small, cross-disciplinary team working remotely across Europe, with a culture built on ownership, trust and self-management. Our first title,…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/southern-new-hampshire-university/jobs/online-adjunct-faculty-intro-to-game-development",
    "title": "Online Adjunct Faculty - Intro to Game Development",
@@ -568,34 +731,6 @@
    },
    "postedAt": "2026-12-22T08:37:12.000Z",
    "snippet": "Origins TCG, Koin Games Design, build, and balance cards for Origins TCG, with guidance from the Lead Card Designer. You'll take cards from the first concept through in-engine implementation, playtesting, and tuning. What the job is Design: create cards and mechanics that are fun, clear, and tied to theme and…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/gaming-rl-game-build-review-global-freelance-opportunity",
-   "title": "Gaming RL – Game Build Review | Global Freelance Opportunity",
-   "company": "Deccan AI",
-   "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
-   "url": "https://himalayas.app/companies/deccan-ai/jobs/gaming-rl-game-build-review-global-freelance-opportunity?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": true,
-   "countries": [],
-   "regions": [],
-   "locationText": "Worldwide",
-   "type": "Part Time",
-   "salary": "$15/hr",
-   "level": 2,
-   "skills": {
-    "gameplay": 0.75,
-    "unity": 0.75,
-    "design": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "structure": 1
-   },
-   "postedAt": "2026-12-21T21:39:55.000Z",
-   "snippet": "We are looking for 25 freelancers globally (India & International) with experience in Game Development or Game Design for an exciting Gaming RL project! 🔹 What You'll Be Doing: Review small 3D games developed using Unity (C#) and Godot (GDScript). Watch gameplay videos and compare game builds against reference games.…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-game-designer-internal-development",
@@ -5170,6 +5305,58 @@
    "snippet": "About the role Tobspr is the studio behind shapez and shapez 2, specializing in factory and automation games. We’re now developing our next factory game in Unreal Engine 5. We’re looking for an experienced Lead Game Designer with a strong background in open-world exploration to shape how players discover, interact…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/freelance-game-lqa-tester-chinese-to-english",
+   "title": "Freelance Game LQA Tester Chinese to English",
+   "company": "TransPerfect",
+   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
+   "url": "https://himalayas.app/companies/transperfect/jobs/freelance-game-lqa-tester-chinese-to-english?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Australia",
+    "Bangladesh",
+    "Cambodia",
+    "China",
+    "Hong Kong",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Malaysia",
+    "Mongolia",
+    "Nepal",
+    "New Zealand",
+    "Pakistan",
+    "Philippines",
+    "Singapore",
+    "South Korea",
+    "Sri Lanka",
+    "Taiwan",
+    "Thailand",
+    "United States",
+    "Vietnam"
+   ],
+   "regions": [],
+   "locationText": "Asia-Pacific (21 countries)",
+   "type": "Contractor",
+   "salary": "$10–15/hr",
+   "level": 3,
+   "skills": {
+    "qa": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "autonomy": 0.5,
+    "structure": 0.5,
+    "ownership": 0.5,
+    "composure": 1
+   },
+   "postedAt": "2026-12-02T16:52:07.000Z",
+   "snippet": "TransPerfect Games is a leading provider of bespoke and flexible video-game services, offering a wide range of solutions including translation, functional and localization game testing, certification testing, focus group and play-testing, player support and community management, cybersecurity and penetration testing,…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/tobspr-games-gmbh/jobs/senior-unreal-engine-c-generalist",
    "title": "Senior Unreal Engine C++ Generalist",
    "company": "tobspr Games GmbH",
@@ -5772,37 +5959,6 @@
    },
    "postedAt": "2026-11-30T01:07:55.000Z",
    "snippet": "L'opportunité Parsec crée une technologie d’accès à distance aux postes de travail à très faible latence et à haut rendement. Elle permet aux professionnel(le)s de la création de travailler de n’importe où, aux entreprises d’adopter des milieux de travail flexibles et aux gens de jouer ensemble, où qu’ils se trouvent.…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer",
-   "title": "Senior Game AI Programmer",
-   "company": "META4",
-   "logo": "",
-   "url": "https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unreal": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.33,
-    "curiosity": 1,
-    "ownership": 0.33,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-29T17:06:34.000Z",
-   "snippet": "You are a Games AI Programmer driven to provide innovative and flawless game experiences. You love working in a team of multi-faceted people. You will be working on one of the world's most renowned AAA games. Passion for games in all its forms A deep knowledge of modern game engines and Unreal Engine in particular…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/terac/jobs/game-developers-paid-interview-on-cross-platform-porting-workflows",
@@ -7664,71 +7820,6 @@
    },
    "postedAt": "2026-11-19T18:07:03.000Z",
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/streamline-studios/jobs/software-engineer-4640322213",
-   "title": "Software Engineer",
-   "company": "Streamline Studios",
-   "logo": "https://cdn-images.himalayas.app/i7tbiyncvfhjithkx5n7tdzekj3x",
-   "url": "https://himalayas.app/companies/streamline-studios/jobs/software-engineer-4640322213?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Malaysia"
-   ],
-   "regions": [],
-   "locationText": "Malaysia",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.5,
-    "ownership": 0.5,
-    "composure": 0.5
-   },
-   "postedAt": "2026-11-19T17:04:40.000Z",
-   "snippet": "About Us Streamline Media Group is a 25-year creative development studio specializing in full video game development, co-development, publishing, and interactive digital asset production. We have shipped titles across every major platform for clients, including Sony, Microsoft, and global AAA publishers. Description…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/exient/jobs/fractional-game-producer-2470140132",
-   "title": "Fractional Game Producer",
-   "company": "Exient",
-   "logo": "https://cdn-images.himalayas.app/r8qd7rv8nu43kuhchm790eakn3bl",
-   "url": "https://himalayas.app/companies/exient/jobs/fractional-game-producer-2470140132?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "United Kingdom",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.75,
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.43,
-    "structure": 0.29,
-    "curiosity": 0.14,
-    "ownership": 0.57,
-    "composure": 0.57
-   },
-   "postedAt": "2026-11-19T17:04:40.000Z",
-   "snippet": "Job Summary Exient is seeking an experienced and highly organised Fractional Game Producer to support our team on a remote, contract basis. We're ideally looking for someone based in the UK. In this role, you will manage game development projects across their lifecycle, from planning and production through to release…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/exient/jobs/fractional-senior-game-designer-7037022846",
