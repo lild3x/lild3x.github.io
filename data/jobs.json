@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T21:58:48.825Z",
+ "generatedAt": "2026-12-23T12:19:51.999Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 231
+   "jobs": 229
   },
   {
    "name": "Remotive",
@@ -18,6 +18,39 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/southern-new-hampshire-university/jobs/online-adjunct-faculty-intro-to-game-development",
+   "title": "Online Adjunct Faculty - Intro to Game Development",
+   "company": "Southern New Hampshire University",
+   "logo": "https://cdn-images.himalayas.app/8yup4eyycvbwgglevnsawbn9we2g",
+   "url": "https://himalayas.app/companies/southern-new-hampshire-university/jobs/online-adjunct-faculty-intro-to-game-development?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Part Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.63,
+    "networking": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "autonomy": 0.33,
+    "curiosity": 1,
+    "ownership": 0.33,
+    "composure": 0.33
+   },
+   "postedAt": "2026-12-23T11:18:38.000Z",
+   "snippet": "Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us — and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made possible by talented…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/nex/jobs/game-translator-korean-consultant-japan-based",
    "title": "Game Translator — Korean, Consultant, Japan-based",
@@ -127,6 +160,40 @@
    },
    "postedAt": "2026-12-22T21:27:27.000Z",
    "snippet": "About the Role Atari publishes and markets classic and modern titles across premier web and streaming platforms. We are seeking an experienced Platform Games Asset Designer to lead the adaptation, optimization, and production of key art, UI, marketing visuals, and game-ready assets across our global platform catalog.…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/southern-new-hampshire-university/jobs/online-adjunct-faculty-game-studio-ii",
+   "title": "Online Adjunct Faculty - Game Studio II",
+   "company": "Southern New Hampshire University",
+   "logo": "https://cdn-images.himalayas.app/8yup4eyycvbwgglevnsawbn9we2g",
+   "url": "https://himalayas.app/companies/southern-new-hampshire-university/jobs/online-adjunct-faculty-game-studio-ii?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Part Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.5,
+    "networking": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.5,
+    "structure": 0.5,
+    "curiosity": 1,
+    "ownership": 1,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-22T19:41:16.000Z",
+   "snippet": "Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us — and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made possible by talented…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/atari-inc/jobs/game-producer-platform-games",
@@ -529,38 +596,6 @@
    },
    "postedAt": "2026-12-21T21:39:55.000Z",
    "snippet": "We are looking for 25 freelancers globally (India & International) with experience in Game Development or Game Design for an exciting Gaming RL project! 🔹 What You'll Be Doing: Review small 3D games developed using Unity (C#) and Godot (GDScript). Watch gameplay videos and compare game builds against reference games.…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/animateur-trice-de-jouabilite-senior-e-senior-gameplay-animator-remote",
-   "title": "Animateur(-trice) de jouabilité sénior(e) / Senior Gameplay Animator - Remote",
-   "company": "People Can Fly",
-   "logo": "https://cdn-images.himalayas.app/5889pjnihoh7ijl60bq5k7iqd0hz",
-   "url": "https://himalayas.app/companies/people-can-fly/jobs/animateur-trice-de-jouabilite-senior-e-senior-gameplay-animator-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "unreal": 0.5,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.5,
-    "curiosity": 0.75
-   },
-   "postedAt": "2026-12-21T19:30:35.000Z",
-   "snippet": "Suivre la vision établie de l’histoire et du jeu dans la création des animations. Créer du contenu de haute qualité en utilisant à la fois des animations Handkey et des données de capture de mouvement. Développer des animations qui soutiennent le déroulement du jeu et les éléments visuels. Mettre en œuvre et itérer…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-game-designer-internal-development",
@@ -2377,76 +2412,6 @@
    },
    "postedAt": "2026-12-16T19:32:39.000Z",
    "snippet": "Seeking an experienced Games focused UX / UI Designer for a cutting-edge, AAA-rated Metaverse project. Join an award-winning team to help drive best in class User Experience and User Interface design. Fully Remote role Canada, USA, UK (Excellent English skills essential) The Role You will ensure that all elements of…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/pazu/jobs/concept-artist-remote-brazil-europe",
-   "title": "Concept Artist- Remote- Brazil / Europe",
-   "company": "Pazu",
-   "logo": "https://cdn-images.himalayas.app/lrte1iy9e4mqceuzspc0yd05mau2",
-   "url": "https://himalayas.app/companies/pazu/jobs/concept-artist-remote-brazil-europe?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Brazil",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (41 countries)",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "graphics": 0.75,
-    "art3d": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.5
-   },
-   "postedAt": "2026-12-16T19:32:27.000Z",
-   "snippet": "Description We are looking for an experienced and talented concept artist to join our amazing team! We are seeking for experienced concept artists, with a strong lean towards environment design. Responsibilities Working in Pazu ’s art department as a concept artist you will: Engage in end-to-end concept art creation,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/playtech/jobs/composer-sound-designer-9727996722",
@@ -5205,58 +5170,6 @@
    "snippet": "About the role Tobspr is the studio behind shapez and shapez 2, specializing in factory and automation games. We’re now developing our next factory game in Unreal Engine 5. We’re looking for an experienced Lead Game Designer with a strong background in open-world exploration to shape how players discover, interact…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/freelance-game-lqa-tester-chinese-to-english",
-   "title": "Freelance Game LQA Tester Chinese to English",
-   "company": "TransPerfect",
-   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
-   "url": "https://himalayas.app/companies/transperfect/jobs/freelance-game-lqa-tester-chinese-to-english?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Australia",
-    "Bangladesh",
-    "Cambodia",
-    "China",
-    "Hong Kong",
-    "India",
-    "Indonesia",
-    "Japan",
-    "Malaysia",
-    "Mongolia",
-    "Nepal",
-    "New Zealand",
-    "Pakistan",
-    "Philippines",
-    "Singapore",
-    "South Korea",
-    "Sri Lanka",
-    "Taiwan",
-    "Thailand",
-    "United States",
-    "Vietnam"
-   ],
-   "regions": [],
-   "locationText": "Asia-Pacific (21 countries)",
-   "type": "Contractor",
-   "salary": "$10–15/hr",
-   "level": 3,
-   "skills": {
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "autonomy": 0.5,
-    "structure": 0.5,
-    "ownership": 0.5,
-    "composure": 1
-   },
-   "postedAt": "2026-12-02T16:52:07.000Z",
-   "snippet": "TransPerfect Games is a leading provider of bespoke and flexible video-game services, offering a wide range of solutions including translation, functional and localization game testing, certification testing, focus group and play-testing, player support and community management, cybersecurity and penetration testing,…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/tobspr-games-gmbh/jobs/senior-unreal-engine-c-generalist",
    "title": "Senior Unreal Engine C++ Generalist",
    "company": "tobspr Games GmbH",
@@ -7751,38 +7664,6 @@
    },
    "postedAt": "2026-11-19T18:07:03.000Z",
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/fabstation/jobs/intermediate-xr-3d-engineer",
-   "title": "Intermediate XR 3D Engineer",
-   "company": "FabStation",
-   "logo": "",
-   "url": "https://himalayas.app/companies/fabstation/jobs/intermediate-xr-3d-engineer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "CAD 75k–85k/yr",
-   "level": 3,
-   "skills": {
-    "unity": 1,
-    "art3d": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "structure": 1,
-    "curiosity": 0.5,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-19T17:06:54.000Z",
-   "snippet": "ABOUT US Eterio Realities Inc. is a software company in Victoria, British Columbia, building augmented reality tools for industrial manufacturing. Our story began in 2010, out of challenges encountered during the construction of the Sparkling Hill Resort in Vernon, B.C. Today we’re a team of 30+ across Canada and…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/streamline-studios/jobs/software-engineer-4640322213",
