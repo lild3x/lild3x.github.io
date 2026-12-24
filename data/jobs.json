@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T12:28:35.184Z",
+ "generatedAt": "2026-12-24T22:00:01.650Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 233
+   "jobs": 232
   },
   {
    "name": "Remotive",
@@ -18,6 +18,110 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/firesprite/jobs/cinematic-producer-production",
+   "title": "Cinematic Producer - Production",
+   "company": "Firesprite",
+   "logo": "",
+   "url": "https://himalayas.app/companies/firesprite/jobs/cinematic-producer-production?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "narrative": 0.75,
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.33,
+    "curiosity": 0.67,
+    "ownership": 1,
+    "composure": 0.67
+   },
+   "postedAt": "2026-12-24T19:34:33.000Z",
+   "snippet": "Firesprite is a visionary game development studio where immersive experiences meet unforgettable storytelling. We build showcase titles for PlayStation platforms as part of the PlayStation Studios family. Our innovative games take players on thrilling journeys, with memorable characters and captivating narratives. Our…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/exient/jobs/fractional-senior-game-designer-7037022846",
+   "title": "Fractional Senior Game Designer",
+   "company": "Exient",
+   "logo": "https://cdn-images.himalayas.app/r8qd7rv8nu43kuhchm790eakn3bl",
+   "url": "https://himalayas.app/companies/exient/jobs/fractional-senior-game-designer-7037022846?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Contractor",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "design": 1,
+    "qa": 0.75,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.8,
+    "autonomy": 1,
+    "structure": 0.6,
+    "curiosity": 0.8,
+    "ownership": 0.6,
+    "composure": 0.6
+   },
+   "postedAt": "2026-12-24T19:32:03.000Z",
+   "snippet": "About Exient Exient is an independent games studio with a long track record of building and operating high-quality titles for mobile and beyond. Our portfolio spans original IP and world-renowned franchises, and our teams work across the full lifecycle, from concept and prototyping through live operations and ongoing…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer",
+   "title": "Senior Video Editor & AI Motion Designer",
+   "company": "Wolf Games",
+   "logo": "",
+   "url": "https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Contractor",
+   "salary": "$40–55/hr",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5,
+    "design": 0.75,
+    "narrative": 1,
+    "audio": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.6,
+    "autonomy": 0.2,
+    "curiosity": 1,
+    "ownership": 0.6,
+    "composure": 0.4
+   },
+   "postedAt": "2026-12-24T19:31:43.000Z",
+   "snippet": "About the Role We're looking for a senior editor with extensive knowledge of AI video production and motion design to own our video production pipeline, from early creative concepting and storyboarding through editing, motion graphics, sound design, AI-generated sequences, and final delivery. You'll create cut scenes…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/nelson-education-ltd/jobs/freelancer-content-producer-health-and-physical-education-9-12",
    "title": "Freelancer, Content Producer - Health and Physical Education (9-12)",
@@ -115,33 +219,6 @@
    },
    "postedAt": "2026-12-23T21:27:41.000Z",
    "snippet": "Job Summary Exient is seeking an experienced and highly organised Fractional Game Producer to support our team on a remote, contract basis. We're ideally looking for someone based in the UK. In this role, you will manage game development projects across their lifecycle, from planning and production through to release…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/unreal-engine-9125546439",
-   "title": "Unreal Engine デベロッパー",
-   "company": "Keywords Studios Plc",
-   "logo": "https://cdn-images.himalayas.app/l0mvkebddwgsd42q9g0cdg3j7bzw",
-   "url": "https://himalayas.app/companies/keywords-studios-plc/jobs/unreal-engine-9125546439?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Japan"
-   ],
-   "regions": [],
-   "locationText": "Japan",
-   "type": "Full Time",
-   "salary": "JPY 4200k–11300k/yr",
-   "level": 4,
-   "skills": {
-    "unity": 0.5,
-    "unreal": 1
-   },
-   "engines": [],
-   "traits": {},
-   "postedAt": "2026-12-23T20:44:21.000Z",
-   "snippet": "本ポジションはWizcorpでの雇用期間中、日本国内に在住していただく必要があります。 Wizcorpでは、次世代コンソール向けのエキサイティングなプロジェクトに携わる Unreal Engine デベロッパーを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。 このポジションに向いている方 👨‍🦰👩‍🦳🧑‍🦲 Unreal Engineでの実務経験が数年あり、コンソール向けゲームのリリース経験をお持ちの方。C++が共通言語であり、エンジン自体に深く踏み込んで改善を行うことに抵抗がない方。 当てはまる方、ぜひご応募ください! 業務内容…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/betterme/jobs/ai-sound-designer-freelance",
@@ -4059,53 +4136,6 @@
    "snippet": "Hiring Senior Graphic Designer & 2d Animator About Client: Our Client is a full-service strategy and marketing agency that drives brand growth through creativity, data, and technology across industries like Real Estate, Banking, F&B, Retail, and Technology. Key Responsibilities: Design and animate creative content for…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/xsolla/jobs/game-tech-lead-ue5-multiplayer-systems",
-   "title": "Game Tech Lead (UE5 / Multiplayer Systems)",
-   "company": "Xsolla",
-   "logo": "https://cdn-images.himalayas.app/7vgihn46xneh0fp0rtrhg9hq8m63",
-   "url": "https://himalayas.app/companies/xsolla/jobs/game-tech-lead-ue5-multiplayer-systems?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Armenia",
-    "Azerbaijan",
-    "Brazil",
-    "Canada",
-    "Cyprus",
-    "Georgia",
-    "Germany",
-    "Kazakhstan",
-    "Malaysia",
-    "Montenegro",
-    "Serbia",
-    "Spain",
-    "Turkey",
-    "United Arab Emirates",
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "Europe (15 countries)",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "unreal": 1,
-    "networking": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.5,
-    "ownership": 0.5,
-    "composure": 0.17
-   },
-   "postedAt": "2026-12-10T16:41:34.000Z",
-   "snippet": "ABOUT YOU We are looking for an experienced Game Tech Lead to drive the engineering direction of a next-generation immersive multiplayer platform built with Unreal Engine 5. This is a senior leadership role focused on gameplay systems, multiplayer architecture, scalability, and technical performance. You will work…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/gigxr/jobs/unity-engineer",
    "title": "Unity Engineer",
    "company": "GigXR",
@@ -5965,6 +5995,37 @@
    "snippet": "L'opportunité Parsec crée une technologie d’accès à distance aux postes de travail à très faible latence et à haut rendement. Elle permet aux professionnel(le)s de la création de travailler de n’importe où, aux entreprises d’adopter des milieux de travail flexibles et aux gens de jouer ensemble, où qu’ils se trouvent.…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer",
+   "title": "Senior Game AI Programmer",
+   "company": "META4",
+   "logo": "",
+   "url": "https://himalayas.app/companies/meta4/jobs/senior-game-ai-programmer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada"
+   ],
+   "regions": [],
+   "locationText": "Canada",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "curiosity": 1,
+    "ownership": 0.33,
+    "composure": 0.33
+   },
+   "postedAt": "2026-11-29T17:06:34.000Z",
+   "snippet": "You are a Games AI Programmer driven to provide innovative and flawless game experiences. You love working in a team of multi-faceted people. You will be working on one of the world's most renowned AAA games. Passion for games in all its forms A deep knowledge of modern game engines and Unreal Engine in particular…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/terac/jobs/game-developers-30-minute-interview-on-platform-selection",
    "title": "Game Developers: 30-Minute Interview on Platform Selection",
    "company": "Terac",
@@ -6967,37 +7028,6 @@
    "snippet": "We're looking for independent Kaigai Idols to license original music from for our upcoming Magical Girl RPG. Any style is welcome. You must own or have express permission to use all aspects of the track commercially in order to license it out, including lyrics, samples etc. We are looking to purchase a non-exclusive…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/indigo-vc/jobs/roblox-thumbnail-designer",
-   "title": "Roblox Thumbnail Designer",
-   "company": "Indigo VC",
-   "logo": "https://cdn-images.himalayas.app/2ef25nv9vifzjqf2oy8u85f5r8de",
-   "url": "https://himalayas.app/companies/indigo-vc/jobs/roblox-thumbnail-designer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": true,
-   "countries": [],
-   "regions": [],
-   "locationText": "Worldwide",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "design": 0.75
-   },
-   "engines": [
-    "Roblox"
-   ],
-   "traits": {
-    "autonomy": 0.5,
-    "structure": 0.5,
-    "curiosity": 1,
-    "ownership": 0.5
-   },
-   "postedAt": "2026-11-25T09:20:15.000Z",
-   "snippet": "Remote · Full-time Indigo VC invests in Roblox games. We’re looking for a 2D concept creator to develop ideas and make game icons and thumbnails for players browsing Roblox. Composition has a major effect on how well a thumbnail performs. You’ll take an idea from the first concept through to a finished visual quickly.…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/indigo-vc/jobs/3d-artist-roblox",
    "title": "3D Artist, Roblox",
    "company": "Indigo VC",
@@ -7857,71 +7887,6 @@
    },
    "postedAt": "2026-11-19T17:03:34.000Z",
    "snippet": "Creating, pitching, and prototyping gameplay ideas for core combat and moment-to-moment mechanics and systems, combat characters, their feel, behavior, abilities, and encounters in various settings Implementing combatant character with animations and behavior using state machines, behavior trees, visual effects, sound…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/last-level-studios/jobs/roblox-gameplay-engineer",
-   "title": "Roblox Gameplay Engineer",
-   "company": "Last Level Studios",
-   "logo": "https://cdn-images.himalayas.app/2u5n2x6djb2j40893ck4x3w9p5x5",
-   "url": "https://himalayas.app/companies/last-level-studios/jobs/roblox-gameplay-engineer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "United Kingdom",
-   "type": "Full Time",
-   "salary": "GBP 27k–36k/yr",
-   "level": 3,
-   "skills": {
-    "gameplay": 1
-   },
-   "engines": [
-    "Roblox"
-   ],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.67
-   },
-   "postedAt": "2026-11-19T17:03:23.000Z",
-   "snippet": "Last Level Studios is a start-up Roblox development studio creating 3D interactive social experiences on the platform. We're looking for a full-time gameplay engineer to join us. You may work on both internal projects and client projects, developing gameplay systems, mechanics, and features that bring social…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/firesprite/jobs/cinematic-producer-production",
-   "title": "Cinematic Producer - Production",
-   "company": "Firesprite",
-   "logo": "",
-   "url": "https://himalayas.app/companies/firesprite/jobs/cinematic-producer-production?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "United Kingdom",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "narrative": 0.75,
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.33,
-    "curiosity": 0.67,
-    "ownership": 1,
-    "composure": 0.67
-   },
-   "postedAt": "2026-11-19T17:03:23.000Z",
-   "snippet": "Firesprite is a visionary game development studio where immersive experiences meet unforgettable storytelling. We build showcase titles for PlayStation platforms as part of the PlayStation Studios family. Our innovative games take players on thrilling journeys, with memorable characters and captivating narratives. Our…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi",
