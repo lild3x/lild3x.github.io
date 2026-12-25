@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T12:14:32.455Z",
+ "generatedAt": "2026-12-25T21:57:37.946Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 230
+   "jobs": 231
   },
   {
    "name": "Remotive",
@@ -18,6 +18,143 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/senior-ai-designer",
+   "title": "Senior AI Designer",
+   "company": "People Can Fly",
+   "logo": "https://cdn-images.himalayas.app/5889pjnihoh7ijl60bq5k7iqd0hz",
+   "url": "https://himalayas.app/companies/people-can-fly/jobs/senior-ai-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 0.75,
+    "design": 1,
+    "audio": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.4,
+    "structure": 0.2,
+    "curiosity": 1,
+    "ownership": 0.4,
+    "composure": 0.2
+   },
+   "postedAt": "2026-12-25T19:30:46.000Z",
+   "snippet": "Creating, pitching, and prototyping gameplay ideas for core combat and moment-to-moment mechanics and systems, combat characters, their feel, behavior, abilities, and encounters in various settings Implementing combatant character with animations and behavior using state machines, behavior trees, visual effects, sound…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/remote-chinese-to-english-game-localization-specialist",
+   "title": "Remote Chinese to English Game Localization Specialist",
+   "company": "TransPerfect",
+   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
+   "url": "https://himalayas.app/companies/transperfect/jobs/remote-chinese-to-english-game-localization-specialist?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "China"
+   ],
+   "regions": [],
+   "locationText": "China",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "narrative": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 1
+   },
+   "postedAt": "2026-12-25T15:36:14.000Z",
+   "snippet": "We are currently looking for freelance linguists for remote gaming localization , LQA testing and game narrative design for the language pair Chinese to English . Requirements Scope (localization, LQA testing and game narrative desgin): ✨ Translate in-game text, user interfaces, and marketing materials from Chinese to…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pocketwatch-inc/jobs/digital-animator-gen-ai-and-compositing-temporary",
+   "title": "Digital Animator - Gen AI and Compositing (Temporary)",
+   "company": "PocketWatch, Inc.",
+   "logo": "https://cdn-images.himalayas.app/k89zhu9cbwlqok3ui1j50uou2dg5",
+   "url": "https://himalayas.app/companies/pocketwatch-inc/jobs/digital-animator-gen-ai-and-compositing-temporary?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Temporary",
+   "salary": "$40–50/hr",
+   "level": 3,
+   "skills": {
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.67,
+    "structure": 0.33,
+    "curiosity": 0.67,
+    "ownership": 0.33,
+    "composure": 0.67
+   },
+   "postedAt": "2026-12-25T11:11:14.000Z",
+   "snippet": "Digital Animator - GenAI and Compositing (Temporary) Location: Remote Reporting to: Sr. Director of Animation $40-$50 per hour, depending on experience We invite YOU to be YOU! Pocket.watch is dedicated to surprising and delighting Generation Alpha, the most diverse generation yet, through digital-first content. We…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/clariyu-inc/jobs/narrative-designer-writer",
    "title": "Narrative Designer / Writer",
@@ -7060,65 +7197,6 @@
    "snippet": "We're looking for independent Kaigai Idols to license original music from for our upcoming Magical Girl RPG. Any style is welcome. You must own or have express permission to use all aspects of the track commercially in order to license it out, including lyrics, samples etc. We are looking to purchase a non-exclusive…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/indigo-vc/jobs/game-producer-roblox-liveops",
-   "title": "Game Producer, Roblox LiveOps",
-   "company": "Indigo VC",
-   "logo": "https://cdn-images.himalayas.app/2ef25nv9vifzjqf2oy8u85f5r8de",
-   "url": "https://himalayas.app/companies/indigo-vc/jobs/game-producer-roblox-liveops?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": true,
-   "countries": [],
-   "regions": [],
-   "locationText": "Worldwide",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "production": 1
-   },
-   "engines": [
-    "Roblox"
-   ],
-   "traits": {
-    "collab": 0.5,
-    "curiosity": 0.5,
-    "ownership": 1
-   },
-   "postedAt": "2026-11-25T09:20:14.000Z",
-   "snippet": "Remote · Full-time Indigo VC invests in and grows Roblox games. We’re looking for a producer who can lead a small cross-functional team and take game updates from an idea to a release, then measure what changed. What you’ll do • Lead a team of 5–10 developers, 2D and 3D artists, QA specialists and game designers.…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator",
-   "title": "Smart Nonsense Video Editor/Animator",
-   "company": "Clipt",
-   "logo": "https://cdn-images.himalayas.app/4w0rs9f9rn5nxn351tqf3ug2df9x",
-   "url": "https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Philippines"
-   ],
-   "regions": [],
-   "locationText": "Philippines",
-   "type": "Full Time",
-   "salary": "PHP 90k/mo",
-   "level": 3,
-   "skills": {
-    "art3d": 1,
-    "audio": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "curiosity": 1
-   },
-   "postedAt": "2026-11-22T16:58:40.000Z",
-   "snippet": "Can you animate funny videos like this? 👇 Why CAPTCHAs are getting so hard.. The Smartest Woman of all time I'm building the next Duolingo What if you don't turn on airplane mode?? If so, welcome to Smart Nonsense — your creative playground 🌈 We turn ideas into binge-worthy stories that make learning fun — and…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/softgames/jobs/ui-designer-casual-games-freelance-remote",
    "title": "UI Designer - Casual Games (Freelance Remote)",
    "company": "SOFTGAMES",
@@ -8345,6 +8423,40 @@
    "snippet": "Senior VFX Artist (Stylized Games | Unity3D) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior VFX Artist with exceptional artistic taste and a passion for creating expressive, impactful, and visually memorable real-time effects for game…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/motion-capture-mocap-animator",
+   "title": "Motion Capture (Mocap) Animator",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/motion-capture-mocap-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Poland"
+   ],
+   "regions": [],
+   "locationText": "Poland",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.75,
+    "art3d": 1,
+    "audio": 0.5,
+    "qa": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "structure": 1,
+    "curiosity": 0.33,
+    "composure": 0.33
+   },
+   "postedAt": "2026-11-19T16:59:50.000Z",
+   "snippet": "Position: Motion Capture Animator Work structure: Remote, within 6 hours time zone difference to Poland Contract duration: 9-12 months Start date: As soon as possible At Side, we partner with some of the world's leading developers and publishers to solve complex production challenges and help bring exceptional games…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/beamdog/jobs/senior-writer",
    "title": "Senior Writer",
    "company": "Beamdog",
@@ -8629,36 +8741,6 @@
    },
    "postedAt": "2026-11-19T16:46:25.000Z",
    "snippet": "About the company The company is a games publisher that licenses free-to-play mobile and browser games from international studios and brings them to players in Russia and the CIS. It already has a live portfolio, partnerships with major regional platforms, a release and operations team, and a steady flow of new titles…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/commit/jobs/qa-engineer-mobile-games",
-   "title": "QA Engineer (Mobile Games)",
-   "company": "CommIT",
-   "logo": "",
-   "url": "https://himalayas.app/companies/commit/jobs/qa-engineer-mobile-games?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Armenia"
-   ],
-   "regions": [],
-   "locationText": "Armenia",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.67,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-19T16:41:45.000Z",
-   "snippet": "Description We're looking for an experienced QA Engineer in Armenia to join the team and help make sure every release reaches players polished and stable. Responsibilities: Execute manual test plans, cases and procedures, and analyze the results. Report and document bugs, errors and technical issues for the…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-czech-freelance-remote",
