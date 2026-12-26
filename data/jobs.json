@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T21:57:37.946Z",
+ "generatedAt": "2026-12-26T11:41:35.579Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 231
+   "jobs": 227
   },
   {
    "name": "Remotive",
@@ -586,6 +586,81 @@
    },
    "postedAt": "2026-12-23T19:34:05.000Z",
    "snippet": "About Us Streamline Media Group is a 25-year creative development studio specializing in full video game development, co-development, publishing, and interactive digital asset production. We have shipped titles across every major platform for clients, including Sony, Microsoft, and global AAA publishers. Description…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806",
+   "title": "Lead UX/UI Designer",
+   "company": "Prism Studio",
+   "logo": "",
+   "url": "https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unreal": 0.5,
+    "design": 1,
+    "uiux": 1,
+    "qa": 0.75,
+    "production": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.75,
+    "curiosity": 1,
+    "ownership": 1,
+    "composure": 0.25
+   },
+   "postedAt": "2026-12-23T19:30:44.000Z",
+   "snippet": "Lead UX/UI Designer Heptic Arena — Full-Time — Remote (Europe) About Prism Studio Prism Studio is a Malta-based game development studio making bold, player-first games. We're a small, cross-disciplinary team working remotely across Europe, with a culture built on ownership, trust and self-management. Our first title,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/southern-new-hampshire-university/jobs/online-adjunct-faculty-intro-to-game-development",
@@ -1194,38 +1269,6 @@
    },
    "postedAt": "2026-12-20T21:33:22.000Z",
    "snippet": "Director of Quality Assurance Location: Remote, US or Canada About Us Atari is an interactive entertainment company and an iconic gaming industry brand recognized worldwide for its multi-platform games and licensed products. Atari owns and/or manages a portfolio of more than 400 games and franchises. The Atari group…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/frima-studio/jobs/lead-programmer",
-   "title": "Lead Programmer",
-   "company": "Frima Studio",
-   "logo": "https://cdn-images.himalayas.app/91q4ouvwpl31u9ou87o3f9nt1goj",
-   "url": "https://himalayas.app/companies/frima-studio/jobs/lead-programmer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.75,
-    "curiosity": 0.5,
-    "ownership": 0.5,
-    "composure": 0.5
-   },
-   "postedAt": "2026-12-20T21:27:44.000Z",
-   "snippet": "What your weeks are going to look like Determine the most appropriate technical means to achieve the project’s objectives, taking into account constraints (technical, budgetary, and time-related); Ensure smooth communication with other departments (design, art, production) to ensure optimal integration of the…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/halon/jobs/lead-animator",
@@ -4413,6 +4456,38 @@
    "snippet": "About Side Side is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become a global force with…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/hr-ways/jobs/senior-graphic-designer-2d-animator-remote-karachi-pkr-salary-7522981404",
+   "title": "Senior Graphic Designer & 2d Animator | Remote | Karachi | PKR Salary",
+   "company": "HR Ways",
+   "logo": "https://cdn-images.himalayas.app/drn7qy43llym182q3mpyxztb2gvc",
+   "url": "https://himalayas.app/companies/hr-ways/jobs/senior-graphic-designer-2d-animator-remote-karachi-pkr-salary-7522981404?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "regions": [],
+   "locationText": "Pakistan",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "design": 0.75,
+    "narrative": 0.5,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "curiosity": 1,
+    "composure": 0.67
+   },
+   "postedAt": "2026-12-10T16:42:54.000Z",
+   "snippet": "Hiring Senior Graphic Designer & 2d Animator About Client: Our Client is a full-service strategy and marketing agency that drives brand growth through creativity, data, and technology across industries like Real Estate, Banking, F&B, Retail, and Technology. Key Responsibilities: Design and animate creative content for…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/gigxr/jobs/unity-engineer",
    "title": "Unity Engineer",
    "company": "GigXR",
@@ -4696,36 +4771,6 @@
    "snippet": "About The Role: Our client is a fast-growing and well-funded start-up company in the game industry, specializing in producing mini-games for the mobile platform. With a focus on the dynamic and fast-paced mobile game industry, our client offers an exciting opportunity for individuals looking to make a significant…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/senior-animation-programmer-mexico-remote",
-   "title": "Senior Animation Programmer (Mexico/Remote)",
-   "company": "Play Magic",
-   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
-   "url": "https://himalayas.app/companies/play-magic/jobs/senior-animation-programmer-mexico-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Mexico"
-   ],
-   "regions": [],
-   "locationText": "Mexico",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unreal": 0.5,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 1
-   },
-   "postedAt": "2026-12-08T17:05:18.000Z",
-   "snippet": "Mexico or remote, fulltime Your responsibilities: Develop and maintain advanced character animation systems in UE4/UE5; Prototype, research into and develop new animation techniques, such as: procedural or physics-based animation, motion matching, etc.; Work closely with riggers, animators, designers, and other teams…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/technical-artist-malta-remote",
    "title": "Technical Artist (Malta/Remote)",
    "company": "Play Magic",
@@ -4756,37 +4801,6 @@
    },
    "postedAt": "2026-12-08T17:05:17.000Z",
    "snippet": "Malta or remote, fulltime YOURRESPONSIBILITIES: Work closely with Tech and Art departments and act as alink to ensure that there is proper communication and understanding betweenthem. Lead the RnD together with the otherTechnical Artists for all tech art subjects of the given projects, looking waysto improve Art…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/experienced-ue4-ue5-programmer-mexico-remote",
-   "title": "Experienced UE4/UE5 Programmer (Mexico/Remote)",
-   "company": "Play Magic",
-   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
-   "url": "https://himalayas.app/companies/play-magic/jobs/experienced-ue4-ue5-programmer-mexico-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Mexico"
-   ],
-   "regions": [],
-   "locationText": "Mexico",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.88,
-    "unreal": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "curiosity": 1,
-    "ownership": 0.5
-   },
-   "postedAt": "2026-12-08T17:05:16.000Z",
-   "snippet": "Mexico or remote, fulltime YOUR RESPONSIBILITIES Integrating gameplay systems for various projects and games using provided engine and software available (Unreal 4/ Unreal 5) Iterative collaboration with Game Designers to achieve high-quality results and proactively address issues. Providing game designers with the…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/ui-programmer-malta-remote",
@@ -4948,35 +4962,6 @@
    "snippet": "Who We Are At YallaPlay , We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/ai-programmer-malta-remote",
-   "title": "AI Programmer (Malta/Remote)",
-   "company": "Play Magic",
-   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
-   "url": "https://himalayas.app/companies/play-magic/jobs/ai-programmer-malta-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Malta"
-   ],
-   "regions": [],
-   "locationText": "Malta",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unreal": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "ownership": 1
-   },
-   "postedAt": "2026-12-07T16:47:33.000Z",
-   "snippet": "- Malta or remote, fulltime RESPONSIBILITIES: Integrating AI behavior and systems for various projects and games using provided engine and software available (Unreal 4 or proprietary engines) Collaborating with Game Designers to achieve high-quality results and proactively address issues. Providing game designers with…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/iconic21/jobs/2d-animator",
    "title": "2D Animator",
    "company": "ICONIC21",
@@ -5107,37 +5092,6 @@
    },
    "postedAt": "2026-12-06T19:30:19.000Z",
    "snippet": "Job Title: AAA Gameplay Data Capture Specialist Job Type: Contract {Pay Per Task Model} Location: Remote Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/gameplay-programmer-malta-remote",
-   "title": "Gameplay Programmer (Malta/Remote)",
-   "company": "Play Magic",
-   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
-   "url": "https://himalayas.app/companies/play-magic/jobs/gameplay-programmer-malta-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Malta"
-   ],
-   "regions": [],
-   "locationText": "Malta",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "unreal": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "curiosity": 1,
-    "ownership": 0.5
-   },
-   "postedAt": "2026-12-06T17:06:09.000Z",
-   "snippet": "Malta or remote, fulltime RESPONSIBILITIES: Integrating gameplay systems for various projects and games using provided engine and software available (Unreal 4 or proprietary engines) Iterative collaboration with Game Designers to achieve high-quality results and proactively address issues. Providing game designers…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/longdue/jobs/narrative-designer",
@@ -6196,6 +6150,51 @@
    "snippet": "Who We Are At YallaPlay , We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/anyone-ai/jobs/animation-expert",
+   "title": "Animation Expert",
+   "company": "Anyone AI",
+   "logo": "https://cdn-images.himalayas.app/fl0ygu2g0zwwth6l6hugr7cf8z4l",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/animation-expert?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Argentina",
+    "Brazil",
+    "Colombia",
+    "Denmark",
+    "Ecuador",
+    "France",
+    "Germany",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "Poland",
+    "Spain",
+    "Sweden",
+    "United Kingdom",
+    "Uruguay"
+   ],
+   "regions": [],
+   "locationText": "Europe (15 countries)",
+   "type": "Contractor",
+   "salary": "$30–60/hr",
+   "level": 4,
+   "skills": {
+    "graphics": 1,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 1,
+    "curiosity": 0.5
+   },
+   "postedAt": "2026-11-30T17:19:40.000Z",
+   "snippet": "3D Design & Animation Expert Help shape the future of AI by designing realistic 3D design and animation tasks that challenge advanced AI agents. Location: Remote Type: Contract / Part-time Commitment: 20 hours/week Compensation: US$30–60/hour Project duration: 2 months, with potential extension Availability: Immediate…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/unity/jobs/developpeur-se-de-logiciels-software-developer",
    "title": "Développeur(se) de logiciels | Software Developer",
    "company": "Unity",
@@ -6578,35 +6577,6 @@
    "snippet": "Job Location: remote from Romania Budget: 30-40 euro/h Recruitment process: HR discussion Technical interview Role description: Our client is a new company building technology that syncs real-world live sporting event data (motion and positional data) with gaming environments in real time, so players can experience…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/solar2d-game-developer-remote-contract",
-   "title": "Solar2D Game Developer | Remote - Contract",
-   "company": "Xperteez Technology",
-   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/solar2d-game-developer-remote-contract?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$70–130/hr",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "design": 0.5
-   },
-   "engines": [
-    "Solar2D"
-   ],
-   "traits": {},
-   "postedAt": "2026-11-28T00:23:43.000Z",
-   "snippet": "Job Title: Solar2D Game Developer Job Type: Contractor Location: Remote We are looking for experienced Solar2D developers to support an AI training project. In this role, you will use Solar2D to complete real-world 2D game development tasks and explain your workflows step by step. Your expertise will help improve how…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/godot-game-engine-expert-remote-contract",
    "title": "🌎 Godot Game Engine Expert, Remote- Contract",
    "company": "Xperteez Technology",
@@ -6633,41 +6603,6 @@
    "traits": {},
    "postedAt": "2026-11-28T00:23:42.000Z",
    "snippet": "Job Title: Godot Game Engine Expert Job Type: Contract Location: Remote Required Skills: Godot Game Development In this role, you will use Godot to complete real-world 2D and 3D game development tasks and explain your workflows step by step. Your expertise will help improve how AI systems understand game development.…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/godot-game-developer-remote-contract",
-   "title": "🌍 Godot Game Developer, Remote- Contract",
-   "company": "Xperteez Technology",
-   "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
-   "url": "https://himalayas.app/companies/xperteez-technology/jobs/godot-game-developer-remote-contract?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "$20–60/hr",
-   "level": 3,
-   "skills": {
-    "gameplay": 1,
-    "unity": 0.5,
-    "qa": 0.5
-   },
-   "engines": [
-    "Godot"
-   ],
-   "traits": {
-    "collab": 1,
-    "structure": 1,
-    "curiosity": 0.5,
-    "ownership": 0.5
-   },
-   "postedAt": "2026-11-28T00:23:42.000Z",
-   "snippet": "Role Title: Godot Game Developer Role Type: Contract Location: Remote Required Skills: Godot engine Gdscript C# Gameplay systems design Scene management Asset integration Visual scripting Game debugging Code review Performance optimization Playtesting Documentation Written communication Problem-solving Mentorship In…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/game-developer-remote-contract",
@@ -7197,6 +7132,35 @@
    "snippet": "We're looking for independent Kaigai Idols to license original music from for our upcoming Magical Girl RPG. Any style is welcome. You must own or have express permission to use all aspects of the track commercially in order to license it out, including lyrics, samples etc. We are looking to purchase a non-exclusive…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator",
+   "title": "Smart Nonsense Video Editor/Animator",
+   "company": "Clipt",
+   "logo": "https://cdn-images.himalayas.app/4w0rs9f9rn5nxn351tqf3ug2df9x",
+   "url": "https://himalayas.app/companies/clipt/jobs/smart-nonsense-video-editor-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Philippines"
+   ],
+   "regions": [],
+   "locationText": "Philippines",
+   "type": "Full Time",
+   "salary": "PHP 90k/mo",
+   "level": 3,
+   "skills": {
+    "art3d": 1,
+    "audio": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1
+   },
+   "postedAt": "2026-11-22T16:58:40.000Z",
+   "snippet": "Can you animate funny videos like this? 👇 Why CAPTCHAs are getting so hard.. The Smartest Woman of all time I'm building the next Duolingo What if you don't turn on airplane mode?? If so, welcome to Smart Nonsense — your creative playground 🌈 We turn ideas into binge-worthy stories that make learning fun — and…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/softgames/jobs/ui-designer-casual-games-freelance-remote",
    "title": "UI Designer - Casual Games (Freelance Remote)",
    "company": "SOFTGAMES",
@@ -7367,39 +7331,6 @@
    },
    "postedAt": "2026-11-21T18:00:30.000Z",
    "snippet": "Astrid is a gaming studio that brings together accomplished worldbuilders and game developers to create multiplayer creative experiences. Our first project is a cooperative open-world sim, designed to foster connection, problem-solving, and shared discovery. Players embark on a profound social experience in a richly…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/entity-games/jobs/senior-visual-designer",
-   "title": "Senior Visual Designer",
-   "company": "Entity Games",
-   "logo": "",
-   "url": "https://himalayas.app/companies/entity-games/jobs/senior-visual-designer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Ireland",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Ireland, United Kingdom",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "design": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.67,
-    "autonomy": 0.33,
-    "curiosity": 0.67,
-    "ownership": 1,
-    "composure": 0.67
-   },
-   "postedAt": "2026-11-21T09:51:27.000Z",
-   "snippet": "Senior Visual Designer Location: Ireland/UK (Remote) About Entity Entity is building the destination for high calibre games on the web. A curated catalogue of bestselling full-scale game titles running natively in the browser: click a link and you’re playing in seconds on the device you already own. There are no…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/vira-games/jobs/3d-artist",
