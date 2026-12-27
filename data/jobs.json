@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-26T20:54:29.479Z",
+ "generatedAt": "2026-12-27T11:48:34.467Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 228
+   "jobs": 227
   },
   {
    "name": "Remotive",
@@ -14,73 +14,10 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 2
+   "jobs": 0
   }
  ],
  "jobs": [
-  {
-   "id": "jobicy:171826",
-   "title": "UI Artist for Games",
-   "company": "Playson",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/6f266d9c-221-1.png",
-   "url": "https://jobicy.com/jobs/171826-ui-artist-for-games-2",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [],
-   "regions": [
-    "EU"
-   ],
-   "locationText": "Europe",
-   "type": "Full-Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "uiux": 0.88,
-    "art3d": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "curiosity": 1,
-    "ownership": 0.5,
-    "composure": 1
-   },
-   "postedAt": "2026-12-26T12:35:27.000Z",
-   "snippet": "About the Role At Playson , we’re all about crafting innovative, eye-catching designs for the gaming world. We’re on the lookout for a creative and skilled Graphic Artist to join our team, specifically for slot games. If you love creating art that combines both creative flair and technical precision, this role is for…"
-  },
-  {
-   "id": "jobicy:171809",
-   "title": "Senior Product Analyst - Tiki Solitaire Tripeaks",
-   "company": "Scopely",
-   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/41af7f876b9d-221.webp",
-   "url": "https://jobicy.com/jobs/171809-senior-product-analyst-tiki-solitaire-tripeaks",
-   "source": "Jobicy",
-   "sourceUrl": "https://jobicy.com",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full-Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "production": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.17,
-    "curiosity": 1,
-    "ownership": 0.83
-   },
-   "postedAt": "2026-12-26T10:26:10.000Z",
-   "snippet": "Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPeaks team, working remotely from Canada . At Scopely, we care deeply about what we do and want to inspire play every day. We are a global team of game lovers developing, publishing, and innovating in mobile games, connecting millions of…"
-  },
   {
    "id": "himalayas:https://himalayas.app/companies/people-can-fly/jobs/senior-ai-designer",
    "title": "Senior AI Designer",
@@ -901,78 +838,6 @@
    },
    "postedAt": "2026-12-22T19:41:16.000Z",
    "snippet": "Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has defined us — and helped us grow a team that now serves over 180,000 learners worldwide. Our mission to transform lives is made possible by talented…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/atari-inc/jobs/game-producer-platform-games",
-   "title": "Game Producer: Platform Games",
-   "company": "Atari, Inc.",
-   "logo": "https://cdn-images.himalayas.app/cbth8y3iuhd7thoj7nqqnd44apay",
-   "url": "https://himalayas.app/companies/atari-inc/jobs/game-producer-platform-games?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "India",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom",
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "Europe (42 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.67,
-    "curiosity": 0.33,
-    "ownership": 1,
-    "composure": 0.33
-   },
-   "postedAt": "2026-12-22T19:31:49.000Z",
-   "snippet": "About Atari Founded in 1972, Atari is one of the world’s most iconic consumer brands and a pioneer in the video game industry, recognized worldwide for its multi-platform games and licensed products. Atari owns and/or manages a portfolio of more than 400 games and franchises, including globally recognized brands such…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/rev-star/jobs/game-design-sme-5569334381",
@@ -4814,38 +4679,6 @@
    "snippet": "We are searching for a candidate who is passionate about enhancing developer productivity through workflow focused solutions. As a member of the vehicle team, you will be responsible for working together with designers to architect gameplay systems, APIs, and features within Unreal Engine on schedule. Design,…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/yodo1/jobs/producer-indie-pc-console",
-   "title": "Producer – Indie PC & Console",
-   "company": "Yodo1",
-   "logo": "https://cdn-images.himalayas.app/migyy9kqecc0mjzmljkm35altxal",
-   "url": "https://himalayas.app/companies/yodo1/jobs/producer-indie-pc-console?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": true,
-   "countries": [],
-   "regions": [],
-   "locationText": "Worldwide",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "qa": 0.5,
-    "production": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.67,
-    "autonomy": 0.17,
-    "structure": 0.17,
-    "curiosity": 1,
-    "ownership": 0.5,
-    "composure": 0.33
-   },
-   "postedAt": "2026-12-09T13:05:30.000Z",
-   "snippet": "🌍 Work From Anywhere 🌍 You will: Help independent developers deliver outstanding PC and console games, from signing through development, launch and post-launch support. Must have: Hands-on production experience on multiple, shipped, commercially successful Indie PC and console games, with proven ownership of…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/principal-rendering-engineer-6-month-freelance-ftc-contract-electric-square",
    "title": "Principal Rendering Engineer - 6 Month Freelance/FTC Contract, Electric Square",
    "company": "Keywords Studios Plc",
@@ -7163,6 +6996,36 @@
    },
    "postedAt": "2026-11-26T12:56:00.000Z",
    "snippet": "Join Cinnamon to make the Roblox games you want to build. Once you’re on the team, you’ll pitch your own ideas through our greenlight process. If your game is approved, we’ll fund development, hire the team with you and back the launch. You’ll lead the creative direction. The Role We’re looking for a game maker to…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/lingaro/jobs/bi-full-stack-developer",
+   "title": "BI Full Stack Developer",
+   "company": "Lingaro",
+   "logo": "https://cdn-images.himalayas.app/2yduj9pybzkuo66cd07vdvrabxac",
+   "url": "https://himalayas.app/companies/lingaro/jobs/bi-full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "India"
+   ],
+   "regions": [],
+   "locationText": "India",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "autonomy": 0.5,
+    "ownership": 1,
+    "composure": 0.5
+   },
+   "postedAt": "2026-11-26T08:06:47.000Z",
+   "snippet": "BI Full Stack Developer Location: India, Remote Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/blackbird-interactive/jobs/studio-head-of-production",
