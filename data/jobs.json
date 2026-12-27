@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-27T11:48:34.467Z",
+ "generatedAt": "2026-12-27T21:27:27.060Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 227
+   "jobs": 226
   },
   {
    "name": "Remotive",
@@ -7853,37 +7853,6 @@
    },
    "postedAt": "2026-11-19T18:07:03.000Z",
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi",
-   "title": "Freelance Marketing Artists: Video Ad Producers, Motion Graphics Designers,,Vi",
-   "company": "Tamatem",
-   "logo": "https://cdn-images.himalayas.app/31dogscxe9d7v16mqnqvy9gadub0",
-   "url": "https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Jordan"
-   ],
-   "regions": [],
-   "locationText": "Jordan",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "graphics": 0.88,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 1,
-    "composure": 0.33
-   },
-   "postedAt": "2026-11-19T17:02:23.000Z",
-   "snippet": "Freelance Marketing Artist | Video Ad Producer, Motion Graphic Designer Job Description: The Marketing Artist is responsible for ideating and producing engaging video ads that effectively promote our games to our target audience across various ad networks. Your expertise in motion design, animation, graphic design,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/yaqeen-institute/jobs/animator-2d-3d",
