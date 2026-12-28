@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-27T21:27:27.060Z",
+ "generatedAt": "2026-12-28T14:18:08.260Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 226
+   "jobs": 223
   },
   {
    "name": "Remotive",
@@ -4832,38 +4832,6 @@
    "snippet": "Mexico or remote, fulltime Your responsibilities: Develop and maintain advanced character animation systems in UE4/UE5; Prototype, research into and develop new animation techniques, such as: procedural or physics-based animation, motion matching, etc.; Work closely with riggers, animators, designers, and other teams…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/technical-artist-malta-remote",
-   "title": "Technical Artist (Malta/Remote)",
-   "company": "Play Magic",
-   "logo": "https://cdn-images.himalayas.app/m9o7ams9433clq3aobok9gtlam5c",
-   "url": "https://himalayas.app/companies/play-magic/jobs/technical-artist-malta-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Malta"
-   ],
-   "regions": [],
-   "locationText": "Malta",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "unreal": 0.75,
-    "graphics": 1,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "curiosity": 0.33,
-    "ownership": 0.33
-   },
-   "postedAt": "2026-12-08T17:05:17.000Z",
-   "snippet": "Malta or remote, fulltime YOURRESPONSIBILITIES: Work closely with Tech and Art departments and act as alink to ensure that there is proper communication and understanding betweenthem. Lead the RnD together with the otherTechnical Artists for all tech art subjects of the given projects, looking waysto improve Art…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/play-magic/jobs/experienced-ue4-ue5-programmer-mexico-remote",
    "title": "Experienced UE4/UE5 Programmer (Mexico/Remote)",
    "company": "Play Magic",
@@ -7855,38 +7823,6 @@
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/yaqeen-institute/jobs/animator-2d-3d",
-   "title": "Animator (2D & 3D)",
-   "company": "Yaqeen Institute",
-   "logo": "",
-   "url": "https://himalayas.app/companies/yaqeen-institute/jobs/animator-2d-3d?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Turkey"
-   ],
-   "regions": [],
-   "locationText": "Turkey",
-   "type": "Full Time",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "graphics": 0.75,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.5,
-    "curiosity": 0.5,
-    "ownership": 0.5
-   },
-   "postedAt": "2026-11-19T17:02:14.000Z",
-   "snippet": "About Yaqeen Institute Yaqeen is a nonprofit on a mission to pioneer Islamic research in creative, cutting-edge formats tailored to meet people where they are. We work to dismantle doubts through well-researched truths, nurture conviction by strengthening belief with practical, spiritual guidance, and inspire…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/void-interactive/jobs/lead-engineer-unreal",
    "title": "Lead Engineer (Unreal)",
    "company": "VOID Interactive",
@@ -8321,75 +8257,6 @@
    },
    "postedAt": "2026-11-19T17:00:48.000Z",
    "snippet": "Senior VFX Artist (Stylized Games | Unity3D) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior VFX Artist with exceptional artistic taste and a passion for creating expressive, impactful, and visually memorable real-time effects for game…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mythwright/jobs/senior-3d-generalist-artist",
-   "title": "Senior 3D Generalist Artist",
-   "company": "Mythwright",
-   "logo": "",
-   "url": "https://himalayas.app/companies/mythwright/jobs/senior-3d-generalist-artist?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (40 countries)",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "networking": 0.5,
-    "art3d": 0.88
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.33
-   },
-   "postedAt": "2026-11-19T16:59:50.000Z",
-   "snippet": "Role Overview We’re looking for a Senior 3D Generalist Artist to work on a Simulation Game. You’ll work closely with a small, multidisciplinary team to build imaginative and replayable simulation games that serve a distinct genre audience and connect with players. Key Responsibilities 1 - Create Game-Ready Art You’ll…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/motion-capture-mocap-animator",
