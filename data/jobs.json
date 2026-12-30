@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T22:43:36.452Z",
+ "generatedAt": "2026-12-30T12:51:28.311Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 226
+   "jobs": 231
   },
   {
    "name": "Remotive",
@@ -14,10 +14,252 @@
   {
    "name": "Jobicy",
    "url": "https://jobicy.com",
-   "jobs": 0
+   "jobs": 1
   }
  ],
  "jobs": [
+  {
+   "id": "jobicy:173370",
+   "title": "Manager, Production_Monopoly GO!",
+   "company": "Scopely",
+   "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/11/41af7f876b9d-221.webp",
+   "url": "https://jobicy.com/jobs/173370-manager-production-monopoly-go",
+   "source": "Jobicy",
+   "sourceUrl": "https://jobicy.com",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Full-Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "qa": 0.75,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.33,
+    "curiosity": 0.44,
+    "ownership": 0.56,
+    "composure": 0.33
+   },
+   "postedAt": "2026-12-30T06:22:20.000Z",
+   "snippet": "Scopely is looking for a Senior Producer to join the Live Game organisation supporting the MONOPOLY GO! team. This role is remote within the UK and will support our Barcelona and Sevilla hubs. At Scopely, we care deeply about what we do and strive to inspire play every day—through our work alongside talented…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/enver-studio/jobs/senior-vr-unity-developer",
+   "title": "Senior VR Unity Developer",
+   "company": "Enver Studio",
+   "logo": "https://cdn-images.himalayas.app/r1xootshf98k6i93x7sk67rt9tun",
+   "url": "https://himalayas.app/companies/enver-studio/jobs/senior-vr-unity-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.75,
+    "unity": 1,
+    "networking": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "ownership": 0.5,
+    "composure": 1
+   },
+   "postedAt": "2026-12-30T03:11:01.000Z",
+   "snippet": "Enver Studio is a leading VR game development. We are passionate about pushing the boundaries of what’s possible in virtual reality and crafting unforgettable gaming adventures. We are seeking a Senior Unity Meta Quest Developer who is scrappy, quick to learn, and driven by a passion for developing cutting-edge games.…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/enver-studio/jobs/lead-network-engineer",
+   "title": "Lead Network Engineer",
+   "company": "Enver Studio",
+   "logo": "https://cdn-images.himalayas.app/r1xootshf98k6i93x7sk67rt9tun",
+   "url": "https://himalayas.app/companies/enver-studio/jobs/lead-network-engineer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 0.5,
+    "unity": 0.88,
+    "networking": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1
+   },
+   "postedAt": "2026-12-30T03:04:50.000Z",
+   "snippet": "Overview We’re looking for a talented Network Programmer to help build the online backbone of FIFA Heroes . You’ll design and implement scalable multiplayer systems that keep players connected, competitive, and engaged worldwide. From real-time matches to social features and live events, your code will make the game…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/enver-studio/jobs/gameplay-coder",
+   "title": "Gameplay Coder",
+   "company": "Enver Studio",
+   "logo": "https://cdn-images.himalayas.app/r1xootshf98k6i93x7sk67rt9tun",
+   "url": "https://himalayas.app/companies/enver-studio/jobs/gameplay-coder?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Bahamas",
+    "Barbados",
+    "Belarus",
+    "Belgium",
+    "Belize",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Canada",
+    "Costa Rica",
+    "Croatia",
+    "Cuba",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Dominican Republic",
+    "El Salvador",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Guatemala",
+    "Haiti",
+    "Honduras",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Jamaica",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Mexico",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "Nicaragua",
+    "North Macedonia",
+    "Norway",
+    "Panama",
+    "Poland",
+    "Portugal",
+    "Puerto Rico",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Trinidad and Tobago",
+    "Ukraine",
+    "United Kingdom",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Europe (58 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "unity": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 0.2,
+    "ownership": 0.2,
+    "composure": 0.4
+   },
+   "postedAt": "2026-12-30T03:01:21.000Z",
+   "snippet": "About the Role We’re looking for a skilled and adaptable Gameplay Coder to join the core team. Your work will directly shape how the game plays, feels, and responds - from moment-to-moment interactions to deeper systems that drive engagement, monetization, and retention. This role is ideal for someone who thrives on…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/video-game-linguist-translator-spanish-eu-freelance-remote",
+   "title": "Video Game Linguist/Translator (Spanish (EU)) - Freelance Remote",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/video-game-linguist-translator-spanish-eu-freelance-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Japan"
+   ],
+   "regions": [],
+   "locationText": "Japan",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "narrative": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 1
+   },
+   "postedAt": "2026-12-29T23:39:57.000Z",
+   "snippet": "Side is expanding its freelance linguist pool and is looking for experienced English to Spanish (EU) linguists with strong skills in translation, proofreading, and machine translation post-editing (MTPE). If you’re passionate about video games, experienced in localization, and interested in joining our network of…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/video-game-linguist-translator-italian-freelance-remote",
+   "title": "Video Game Linguist/Translator (Italian) - Freelance Remote",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/video-game-linguist-translator-italian-freelance-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Japan"
+   ],
+   "regions": [],
+   "locationText": "Japan",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "narrative": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 1
+   },
+   "postedAt": "2026-12-29T23:37:39.000Z",
+   "snippet": "Side is expanding its freelance linguist pool and is looking for experienced English to Italian linguists with strong skills in translation, proofreading, and machine translation post-editing (MTPE). If you’re passionate about video games, experienced in localization, and interested in joining our network of freelance…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/beffio/jobs/senior-vfx-artist-stylized-games-unity3d-europe",
    "title": "Senior VFX Artist (Stylized Games | Unity3D) Europe",
@@ -1501,6 +1743,37 @@
    },
    "postedAt": "2026-12-22T08:37:12.000Z",
    "snippet": "Origins TCG, Koin Games Design, build, and balance cards for Origins TCG, with guidance from the Lead Card Designer. You'll take cards from the first concept through in-engine implementation, playtesting, and tuning. What the job is Design: create cards and mechanics that are fun, clear, and tied to theme and…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/proxima/jobs/senior-technical-3d-artist-character-focus",
+   "title": "Senior Technical 3D Artist (Character Focus)",
+   "company": "Proxima",
+   "logo": "",
+   "url": "https://himalayas.app/companies/proxima/jobs/senior-technical-3d-artist-character-focus?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 0.75,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "curiosity": 1,
+    "ownership": 0.5,
+    "composure": 0.5
+   },
+   "postedAt": "2026-12-22T07:23:40.000Z",
+   "snippet": "Company: Proxima Studios (Creators of Suck Up!) Location: Remote / Flexible Role Type: Full-Time Contract or Permanent About Us We are the indie team behind Suck Up!, where we turned goofy social deduction and conversational AI into pure comedic chaos (with over 200m views on YouTube). Now, we are building our next…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/senior-game-designer-internal-development",
@@ -6504,46 +6777,6 @@
    "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Senior Game Designer (AI Prototyping) Type: Contract…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/transperfect-exciting-remote-game-linguist-opportunity-zhcn-en-game",
-   "title": "TransPerfect | Exciting Remote Game Linguist Opportunity | ZHCN>EN Game",
-   "company": "TransPerfect",
-   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
-   "url": "https://himalayas.app/companies/transperfect/jobs/transperfect-exciting-remote-game-linguist-opportunity-zhcn-en-game?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada",
-    "China",
-    "Denmark",
-    "France",
-    "Germany",
-    "Hong Kong",
-    "Hungary",
-    "Italy",
-    "Mexico",
-    "Netherlands",
-    "Norway",
-    "United Kingdom",
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "Europe (13 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "narrative": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "curiosity": 1
-   },
-   "postedAt": "2026-12-01T19:31:08.000Z",
-   "snippet": "🎮 Join TransPerfect Games! We are reaching out with an exciting opportunity matching your ZHCN>EN game localization expertise for our flagship mobile gaming account. Wondering if you are interested in this? Project Scope: Service: Game Localization/Translation Full-cycle game localization covering in-game UI,…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert-ai-trainer",
    "title": "3D Artist - MacBook Expert - AI Trainer",
    "company": "Mercor",
@@ -7579,6 +7812,42 @@
    "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/sourcing-unicorns/jobs/lead-unity-developer",
+   "title": "Lead Unity Developer",
+   "company": "Sourcing Unicorns",
+   "logo": "https://cdn-images.himalayas.app/lz62nl1us168paqgo4lagd75kde0",
+   "url": "https://himalayas.app/companies/sourcing-unicorns/jobs/lead-unity-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 1,
+    "graphics": 1,
+    "design": 0.5,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.2,
+    "structure": 0.6,
+    "curiosity": 0.2,
+    "ownership": 0.8
+   },
+   "postedAt": "2026-11-25T20:27:15.000Z",
+   "snippet": "About Us! At Sourcing Unicorns , we recruit globally across the creative and experiential industry, always on the lookout for exceptional talent to bring bold ideas to life. For this opportunity, we’re proud to collaborate with the team at Fivestone Studios to find the unicorn, the one who will truly make a…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/silent-games/jobs/kaigai-idol-music-license-application",
    "title": "Kaigai Idol Music License Application",
    "company": "Silent Games",
@@ -8243,83 +8512,11 @@
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/senior-technical-animator-unreal-engine-remote-europe",
-   "title": "Senior Technical Animator (Unreal Engine | Remote) Europe",
+   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/lead-technical-artist-real-time-games-art-engineering-europe",
+   "title": "Lead Technical Artist (Real-Time Games | Art & Engineering) Europe",
    "company": "Beffio",
    "logo": "",
-   "url": "https://himalayas.app/companies/beffio/jobs/senior-technical-animator-unreal-engine-remote-europe?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Austria",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "Europe (40 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.88,
-    "unreal": 1,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.2,
-    "structure": 0.6,
-    "ownership": 0.6
-   },
-   "postedAt": "2026-11-19T17:00:55.000Z",
-   "snippet": "Senior Technical Animator (Unreal Engine | Remote) Location: Remote | International Team Employment: Project-Based / Contract Open Positions: 2 Position Overview We are looking for experienced Senior Technical Animators with strong Unreal Engine expertise and a passion for solving complex animation challenges for an…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/beffio/jobs/senior-technical-artist-unity3d-shaders-tools-europe",
-   "title": "Senior Technical Artist (Unity3D | Shaders & Tools) Europe",
-   "company": "Beffio",
-   "logo": "",
-   "url": "https://himalayas.app/companies/beffio/jobs/senior-technical-artist-unity3d-shaders-tools-europe?utm_source=api",
+   "url": "https://himalayas.app/companies/beffio/jobs/lead-technical-artist-real-time-games-art-engineering-europe?utm_source=api",
    "source": "Himalayas",
    "sourceUrl": "https://himalayas.app",
    "remote": true,
@@ -8372,20 +8569,20 @@
    "salary": "",
    "level": 4,
    "skills": {
-    "unity": 0.88,
+    "unity": 0.63,
     "graphics": 1,
     "art3d": 0.88
    },
    "engines": [],
    "traits": {
-    "collab": 1,
-    "structure": 0.25,
-    "curiosity": 0.5,
+    "collab": 0.83,
+    "structure": 0.5,
+    "curiosity": 0.33,
     "ownership": 1,
-    "composure": 0.25
+    "composure": 0.33
    },
-   "postedAt": "2026-11-19T17:00:48.000Z",
-   "snippet": "Senior Technical Artist (Unity3D | Shaders & Tools) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Senior Technical Artist with a strong understanding of real-time rendering, shaders, technical workflows, and game art production. We believe…"
+   "postedAt": "2026-11-19T17:00:55.000Z",
+   "snippet": "Lead Technical Artist (Real-Time Games | Art & Engineering) Location: Remote | International Team Employment: Full-Time / Long-Term Position Overview We are looking for an experienced Lead Technical Artist with a deep understanding of real-time graphics, strong technical problem-solving skills, and a passion for…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/motion-capture-mocap-animator",
