@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T22:47:18.007Z",
+ "generatedAt": "2026-12-31T13:07:36.397Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 228
+   "jobs": 227
   },
   {
    "name": "Remotive",
@@ -1732,39 +1732,6 @@
    },
    "postedAt": "2026-12-22T19:30:45.000Z",
    "snippet": "Build What Matters at RevStar Position: Game Design Subject Matter Expert Reports To: Product Manager/Engineering Lead Location : Remote Employment Type: Contract Job Summary We are seeking an experienced Game Design Subject Matter Expert (Visual & Systems) to serve as an independent contractor. In this capacity, the…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/astrid-entertainment/jobs/senior-gameplay-engineer",
-   "title": "Senior Gameplay Engineer",
-   "company": "Astrid Entertainment",
-   "logo": "",
-   "url": "https://himalayas.app/companies/astrid-entertainment/jobs/senior-gameplay-engineer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [],
-   "locationText": "United Kingdom",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "gameplay": 1,
-    "unreal": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "collab": 0.5,
-    "structure": 0.33,
-    "curiosity": 1,
-    "ownership": 0.67,
-    "composure": 0.17
-   },
-   "postedAt": "2026-12-22T19:30:31.000Z",
-   "snippet": "Astrid is a gaming studio that brings together accomplished worldbuilders and game developers to create multiplayer creative experiences. Our first project is a cooperative open-world sim, designed to foster connection, problem-solving, and shared discovery. Players embark on a profound social experience in a richly…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-game",
@@ -6481,6 +6448,39 @@
    "snippet": "About the role Tobspr is the studio behind shapez and shapez 2, specializing in factory and automation games. We’re now developing our next factory game in Unreal Engine 5. We’re looking for an experienced Lead Game Designer with a strong background in open-world exploration to shape how players discover, interact…"
   },
   {
+   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay-6145305807",
+   "title": "Remote Freelance Game LQA Tester (English to Malay)",
+   "company": "TransPerfect",
+   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
+   "url": "https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay-6145305807?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Malaysia"
+   ],
+   "regions": [],
+   "locationText": "Malaysia",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "qa": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.25,
+    "structure": 1,
+    "curiosity": 0.75,
+    "ownership": 0.25,
+    "composure": 1
+   },
+   "postedAt": "2026-12-02T16:52:09.000Z",
+   "snippet": "TransPerfect Games is a leading provider of bespoke and flexible videogame services, offering a wide range of solutions including translation, functional and localization game testing, certification testing, focus group and playtesting, player support and community management, cybersecurity and penetration testing,…"
+  },
+  {
    "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/freelance-game-lqa-tester-chinese-to-english",
    "title": "Freelance Game LQA Tester Chinese to English",
    "company": "TransPerfect",
@@ -6794,46 +6794,6 @@
    },
    "postedAt": "2026-12-02T03:13:31.000Z",
    "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Senior Game Designer (AI Prototyping) Type: Contract…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/transperfect-exciting-remote-game-linguist-opportunity-zhcn-en-game",
-   "title": "TransPerfect | Exciting Remote Game Linguist Opportunity | ZHCN>EN Game",
-   "company": "TransPerfect",
-   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
-   "url": "https://himalayas.app/companies/transperfect/jobs/transperfect-exciting-remote-game-linguist-opportunity-zhcn-en-game?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada",
-    "China",
-    "Denmark",
-    "France",
-    "Germany",
-    "Hong Kong",
-    "Hungary",
-    "Italy",
-    "Mexico",
-    "Netherlands",
-    "Norway",
-    "United Kingdom",
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "Europe (13 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "narrative": 0.5
-   },
-   "engines": [],
-   "traits": {
-    "curiosity": 1
-   },
-   "postedAt": "2026-12-01T19:31:08.000Z",
-   "snippet": "🎮 Join TransPerfect Games! We are reaching out with an exciting opportunity matching your ZHCN>EN game localization expertise for our flagship mobile gaming account. Wondering if you are interested in this? Project Scope: Service: Game Localization/Translation Full-cycle game localization covering in-game UI,…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/mercor/jobs/3d-artist-macbook-expert-ai-trainer",
