@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-31T13:07:36.397Z",
+ "generatedAt": "2026-12-31T22:40:29.945Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 227
+   "jobs": 229
   },
   {
    "name": "Remotive",
@@ -18,6 +18,106 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/motion-capture-mocap-animator",
+   "title": "Motion Capture (Mocap) Animator",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/motion-capture-mocap-animator?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Poland"
+   ],
+   "regions": [],
+   "locationText": "Poland",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 0.75,
+    "art3d": 1,
+    "audio": 0.5,
+    "qa": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.33,
+    "structure": 1,
+    "curiosity": 0.33,
+    "composure": 0.33
+   },
+   "postedAt": "2026-12-31T19:35:12.000Z",
+   "snippet": "Position: Motion Capture Animator Work structure: Remote, within 6 hours time zone difference to Poland Contract duration: 9-12 months Start date: As soon as possible At Side, we partner with some of the world's leading developers and publishers to solve complex production challenges and help bring exceptional games…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/vira-games/jobs/3d-environment-artist-middle-middle",
+   "title": "3D Environment Artist (Middle/Middle+)",
+   "company": "Vira Games",
+   "logo": "https://cdn-images.himalayas.app/dbbej3zd2dg9t9b0bylnc92d7obn",
+   "url": "https://himalayas.app/companies/vira-games/jobs/3d-environment-artist-middle-middle?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Albania",
+    "Austria",
+    "Belarus",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Ukraine",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Europe (40 countries)",
+   "type": "Full Time",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "unity": 0.75,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {},
+   "postedAt": "2026-12-31T18:16:39.000Z",
+   "snippet": "Vira Games - незалежна ігрова компанія, що спеціалізується на розробці та виданні мобільних ігор. Наша команда - це творчий альянс, що об’єднує досвід, креативність, драйвовість та професіоналізм. Ми шукаємо 3D Environment Artist рівня Middle/Middle+ для роботи над мобільною гоночною грою з реалістичним візуальним…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/beffio/jobs/senior-technical-animator-unreal-engine-remote-europe",
    "title": "Senior Technical Animator (Unreal Engine | Remote) Europe",
