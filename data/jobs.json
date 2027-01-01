@@ -1,10 +1,10 @@
 {
- "generatedAt": "2027-01-01T13:40:35.896Z",
+ "generatedAt": "2027-01-01T22:45:45.365Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 234
+   "jobs": 232
   },
   {
    "name": "Remotive",
@@ -18,6 +18,37 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/micro1/jobs/godot-game-developer",
+   "title": "Godot Game Developer",
+   "company": "micro1",
+   "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
+   "url": "https://himalayas.app/companies/micro1/jobs/godot-game-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": true,
+   "countries": [],
+   "regions": [],
+   "locationText": "Worldwide",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "gameplay": 1
+   },
+   "engines": [
+    "Godot"
+   ],
+   "traits": {
+    "collab": 1,
+    "structure": 1,
+    "curiosity": 0.5,
+    "ownership": 0.5
+   },
+   "postedAt": "2027-01-01T14:20:22.000Z",
+   "snippet": "Role Title: Godot Game Developer Role Type: Contractor Location: Remote micro1 is engaging Godot Game Developers to participate in a dynamic project for a valued customer, focusing on crafting engaging interactive experiences using the Godot engine. In this role, you'll apply your expertise to help train…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/art-producer",
    "title": "Art Producer",
@@ -3833,112 +3864,6 @@
    },
    "postedAt": "2026-12-17T00:44:44.000Z",
    "snippet": "Mythwright is a games publisher and developer founded by industry veterans with a proven track record of delivering successful titles. Our focus is primarily on Steam, building a portfolio of Simulation, Management, Strategy, and adjacent niche games for passionate, highly engaged communities. We believe in…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-turkish-freelance-remote",
-   "title": "LQA Game Tester (Turkish) - Freelance Remote",
-   "company": "Pole To Win International",
-   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
-   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-turkish-freelance-remote?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Albania",
-    "Algeria",
-    "Armenia",
-    "Austria",
-    "Azerbaijan",
-    "Bahrain",
-    "Belarus",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Botswana",
-    "Bulgaria",
-    "Cameroon",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Ivory Coast",
-    "Denmark",
-    "Egypt",
-    "Estonia",
-    "Ethiopia",
-    "Finland",
-    "France",
-    "Georgia",
-    "Germany",
-    "Ghana",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Iraq",
-    "Ireland",
-    "Israel",
-    "Italy",
-    "Jordan",
-    "Kazakhstan",
-    "Kenya",
-    "Kosovo",
-    "Kuwait",
-    "Latvia",
-    "Lebanon",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Mauritius",
-    "Moldova",
-    "Montenegro",
-    "Morocco",
-    "Namibia",
-    "Netherlands",
-    "Nigeria",
-    "North Macedonia",
-    "Norway",
-    "Oman",
-    "Poland",
-    "Portugal",
-    "Qatar",
-    "Romania",
-    "Rwanda",
-    "Saudi Arabia",
-    "Senegal",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "South Africa",
-    "Spain",
-    "Sweden",
-    "Switzerland",
-    "Tanzania",
-    "Tunisia",
-    "Turkey",
-    "Uganda",
-    "Ukraine",
-    "United Arab Emirates",
-    "United Kingdom",
-    "Uzbekistan",
-    "Zambia",
-    "Zimbabwe"
-   ],
-   "regions": [],
-   "locationText": "Europe (76 countries)",
-   "type": "Contractor",
-   "salary": "",
-   "level": 2,
-   "skills": {
-    "gameplay": 0.5,
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 0.25,
-    "curiosity": 0.25
-   },
-   "postedAt": "2026-12-16T21:37:52.000Z",
-   "snippet": "About the company Side (formerly PTW) is a global video game development and services provider, offering technical and creative solutions to many of the largest developers and studios around the world. Founded in 2009 and drawing on 30+ years' experience from our parent company in Japan, Side has since grown to become…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/netflix/jobs/lead-game-producer-party-puzzle-games",
@@ -8053,42 +7978,6 @@
    "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/sourcing-unicorns/jobs/lead-unity-developer",
-   "title": "Lead Unity Developer",
-   "company": "Sourcing Unicorns",
-   "logo": "https://cdn-images.himalayas.app/lz62nl1us168paqgo4lagd75kde0",
-   "url": "https://himalayas.app/companies/sourcing-unicorns/jobs/lead-unity-developer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada",
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "Canada, United States",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "unity": 1,
-    "graphics": 1,
-    "design": 0.5,
-    "production": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.2,
-    "structure": 0.6,
-    "curiosity": 0.2,
-    "ownership": 0.8
-   },
-   "postedAt": "2026-11-25T20:27:15.000Z",
-   "snippet": "About Us! At Sourcing Unicorns , we recruit globally across the creative and experiential industry, always on the lookout for exceptional talent to bring bold ideas to life. For this opportunity, we’re proud to collaborate with the team at Fivestone Studios to find the unicorn, the one who will truly make a…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/silent-games/jobs/kaigai-idol-music-license-application",
    "title": "Kaigai Idol Music License Application",
    "company": "Silent Games",
@@ -8758,40 +8647,6 @@
    },
    "postedAt": "2026-11-19T18:07:03.000Z",
    "snippet": "Unreal Engine Game Developer is an associate at Creative Chaos who will be responsible for playing a key role in creating cutting-edge gaming experiences. You will work closely with our team to develop and implement gameplay mechanics, AI systems, user interfaces, and multiplayer functionalities. With your expertise…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/beamdog/jobs/senior-writer",
-   "title": "Senior Writer",
-   "company": "Beamdog",
-   "logo": "https://cdn-images.himalayas.app/8zj4ux6lflmcylotjzy8cyaei392",
-   "url": "https://himalayas.app/companies/beamdog/jobs/senior-writer?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Canada"
-   ],
-   "regions": [],
-   "locationText": "Canada",
-   "type": "Full Time",
-   "salary": "CAD 80k–100k/yr",
-   "level": 4,
-   "skills": {
-    "gameplay": 0.75,
-    "narrative": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.14,
-    "structure": 0.14,
-    "curiosity": 0.14,
-    "ownership": 0.43,
-    "composure": 0.14
-   },
-   "postedAt": "2026-11-19T16:59:17.000Z",
-   "snippet": "About Us: Beamdog , a leading video game studio based in Edmonton, Alberta, has been creating captivating gaming experiences since 2009. Led by industry veteran Trent Oster, the studio has become renowned for developing enhanced editions of classic games and original content across multiple platforms, including…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/top-notch-consultancy/jobs/3d-animator",
