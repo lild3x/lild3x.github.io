@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-31T22:40:29.945Z",
+ "generatedAt": "2027-01-01T13:40:35.896Z",
  "sources": [
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
-   "jobs": 229
+   "jobs": 234
   },
   {
    "name": "Remotive",
@@ -18,6 +18,235 @@
   }
  ],
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/art-producer",
+   "title": "Art Producer",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/art-producer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Portugal"
+   ],
+   "regions": [],
+   "locationText": "Portugal",
+   "type": "Contractor",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "qa": 0.5,
+    "production": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 0.67,
+    "curiosity": 0.17,
+    "ownership": 0.33,
+    "composure": 0.17
+   },
+   "postedAt": "2027-01-01T13:01:55.000Z",
+   "snippet": "At Side, we partner with some of the world's leading developers and publishers to solve complex production challenges and help bring exceptional games to life. From concept through live operations, our co-development teams work as trusted extensions of our clients' studios, contributing expertise across design,…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/anyone-ai/jobs/animation-expert",
+   "title": "Animation Expert",
+   "company": "Anyone AI",
+   "logo": "https://cdn-images.himalayas.app/fl0ygu2g0zwwth6l6hugr7cf8z4l",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/animation-expert?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Argentina",
+    "Brazil",
+    "Colombia",
+    "Denmark",
+    "Ecuador",
+    "France",
+    "Germany",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "Poland",
+    "Spain",
+    "Sweden",
+    "United Kingdom",
+    "Uruguay"
+   ],
+   "regions": [],
+   "locationText": "Europe (15 countries)",
+   "type": "Contractor",
+   "salary": "$30–60/hr",
+   "level": 4,
+   "skills": {
+    "graphics": 1,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 1,
+    "curiosity": 0.5
+   },
+   "postedAt": "2027-01-01T06:40:02.000Z",
+   "snippet": "3D Design & Animation Expert Help shape the future of AI by designing realistic 3D design and animation tasks that challenge advanced AI agents. Location: Remote Type: Contract / Part-time Commitment: 20 hours/week Compensation: US$30–60/hour Project duration: 2 months, with potential extension Availability: Immediate…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/superplay/jobs/middle-qa-manual-engineer-5568814506",
+   "title": "Middle QA Manual Engineer",
+   "company": "SuperPlay",
+   "logo": "https://cdn-images.himalayas.app/hl6vezbucbhbac5qkpy4npbf0kuw",
+   "url": "https://himalayas.app/companies/superplay/jobs/middle-qa-manual-engineer-5568814506?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Poland"
+   ],
+   "regions": [],
+   "locationText": "Poland",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "qa": 1
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "curiosity": 1
+   },
+   "postedAt": "2027-01-01T01:10:26.000Z",
+   "snippet": "Description Come and join a rapidly expanding mobile games company! Who are we? SuperPlay is a leading gaming company dedicated to creating unforgettable mobile gaming experiences. Founded in 2019 by industry experts from Playtika and Rovio, the company strives to develop innovative and exciting casual games that…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/3d-artist-and-cad-designer-mac",
+   "title": "3D Artist and CAD Designer, Mac",
+   "company": "G2i Inc.",
+   "logo": "https://cdn-images.himalayas.app/ckuqsrkaozq27a0j36ioy518vaug",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/3d-artist-and-cad-designer-mac?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United States",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "design": 0.75,
+    "art3d": 1
+   },
+   "engines": [],
+   "traits": {
+    "autonomy": 1,
+    "composure": 1
+   },
+   "postedAt": "2027-01-01T00:57:09.000Z",
+   "snippet": "Pay: Confirmed per project Assessment: When a project opens Hours: Flexible Location: Remote Tools: AutoCAD • Fusion 360 • Blender • Substance Painter About G2i We are an AI engineering company based in Miami. We started in 2016. We help top AI labs, big companies, and startups find great engineers and build AI.…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/astrid-entertainment/jobs/senior-gameplay-engineer",
+   "title": "Senior Gameplay Engineer",
+   "company": "Astrid Entertainment",
+   "logo": "",
+   "url": "https://himalayas.app/companies/astrid-entertainment/jobs/senior-gameplay-engineer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "United Kingdom",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "gameplay": 1,
+    "unreal": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.5,
+    "structure": 0.33,
+    "curiosity": 1,
+    "ownership": 0.67,
+    "composure": 0.17
+   },
+   "postedAt": "2026-12-31T22:44:27.000Z",
+   "snippet": "Astrid is a gaming studio that brings together accomplished worldbuilders and game developers to create multiplayer creative experiences. Our first project is a cooperative open-world sim, designed to foster connection, problem-solving, and shared discovery. Players embark on a profound social experience in a richly…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/video-game-linguist-translator-french-freelance-remote",
+   "title": "Video Game Linguist/Translator (French) - Freelance Remote",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/video-game-linguist-translator-french-freelance-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Japan"
+   ],
+   "regions": [],
+   "locationText": "Japan",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "narrative": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 1
+   },
+   "postedAt": "2026-12-31T22:37:19.000Z",
+   "snippet": "Side is expanding its freelance linguist pool and is looking for experienced English to French (EU) linguists with strong skills in translation, proofreading, and machine translation post-editing (MTPE). If you’re passionate about video games, experienced in localization, and interested in joining our network of…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/video-game-linguist-translator-german-freelance-remote",
+   "title": "Video Game Linguist/Translator (German) - Freelance Remote",
+   "company": "Pole To Win International",
+   "logo": "https://cdn-images.himalayas.app/bjv749hefvaj3nwcmavfy202pfg9",
+   "url": "https://himalayas.app/companies/pole-to-win-international/jobs/video-game-linguist-translator-german-freelance-remote?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Japan"
+   ],
+   "regions": [],
+   "locationText": "Japan",
+   "type": "Contractor",
+   "salary": "",
+   "level": 3,
+   "skills": {
+    "narrative": 0.5
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "structure": 1
+   },
+   "postedAt": "2026-12-31T22:36:12.000Z",
+   "snippet": "Side is expanding its freelance linguist pool and is looking for experienced English to German linguists with strong skills in translation, proofreading, and machine translation post-editing (MTPE). If you’re passionate about video games, experienced in localization, and interested in joining our network of freelance…"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/motion-capture-mocap-animator",
    "title": "Motion Capture (Mocap) Animator",
@@ -4846,35 +5075,6 @@
    "snippet": "About Us Pacific Defense is a fast-growing company that develops and provides advanced multi-function RF systems for the U.S. Department of Defense. As a member of the Pacific Defense group of companies, our growth is accelerating. Pacific Defense designs and builds advanced, military standards-based, modular open…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/virtuos/jobs/senior-pve-level-designer-aaa",
-   "title": "Senior PvE Level Designer (AAA)",
-   "company": "Virtuos",
-   "logo": "https://cdn-images.himalayas.app/1j848hbq2y9gw3rs1vzie6vuo0mm",
-   "url": "https://himalayas.app/companies/virtuos/jobs/senior-pve-level-designer-aaa?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "regions": [],
-   "locationText": "Ukraine",
-   "type": "Full Time",
-   "salary": "",
-   "level": 4,
-   "skills": {
-    "design": 0.75,
-    "level": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1
-   },
-   "postedAt": "2026-12-12T02:32:10.000Z",
-   "snippet": "We are looking for an experienced Senior PvE Level Designer to join our team and contribute to an ambitious project focused on player freedom, immersive exploration, and environmental storytelling. The ideal candidate brings strong expertise in level design, experience in AAA game production, and strong…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/prism-studio/jobs/senior-multiplayer-programmer",
    "title": "Senior Multiplayer Programmer",
    "company": "Prism Studio",
@@ -6548,39 +6748,6 @@
    "snippet": "About the role Tobspr is the studio behind shapez and shapez 2, specializing in factory and automation games. We’re now developing our next factory game in Unreal Engine 5. We’re looking for an experienced Lead Game Designer with a strong background in open-world exploration to shape how players discover, interact…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay-6145305807",
-   "title": "Remote Freelance Game LQA Tester (English to Malay)",
-   "company": "TransPerfect",
-   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
-   "url": "https://himalayas.app/companies/transperfect/jobs/remote-freelance-game-lqa-tester-english-to-malay-6145305807?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Malaysia"
-   ],
-   "regions": [],
-   "locationText": "Malaysia",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "qa": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "autonomy": 0.25,
-    "structure": 1,
-    "curiosity": 0.75,
-    "ownership": 0.25,
-    "composure": 1
-   },
-   "postedAt": "2026-12-02T16:52:09.000Z",
-   "snippet": "TransPerfect Games is a leading provider of bespoke and flexible videogame services, offering a wide range of solutions including translation, functional and localization game testing, certification testing, focus group and playtesting, player support and community management, cybersecurity and penetration testing,…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/transperfect/jobs/freelance-game-lqa-tester-chinese-to-english",
    "title": "Freelance Game LQA Tester Chinese to English",
    "company": "TransPerfect",
@@ -7155,51 +7322,6 @@
    },
    "postedAt": "2026-11-30T23:33:52.000Z",
    "snippet": "Who We Are At YallaPlay , We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented…"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/anyone-ai/jobs/animation-expert",
-   "title": "Animation Expert",
-   "company": "Anyone AI",
-   "logo": "https://cdn-images.himalayas.app/fl0ygu2g0zwwth6l6hugr7cf8z4l",
-   "url": "https://himalayas.app/companies/anyone-ai/jobs/animation-expert?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "Argentina",
-    "Brazil",
-    "Colombia",
-    "Denmark",
-    "Ecuador",
-    "France",
-    "Germany",
-    "Italy",
-    "Mexico",
-    "Netherlands",
-    "Poland",
-    "Spain",
-    "Sweden",
-    "United Kingdom",
-    "Uruguay"
-   ],
-   "regions": [],
-   "locationText": "Europe (15 countries)",
-   "type": "Contractor",
-   "salary": "$30–60/hr",
-   "level": 4,
-   "skills": {
-    "graphics": 1,
-    "art3d": 1
-   },
-   "engines": [],
-   "traits": {
-    "collab": 1,
-    "structure": 1,
-    "curiosity": 0.5
-   },
-   "postedAt": "2026-11-30T17:19:40.000Z",
-   "snippet": "3D Design & Animation Expert Help shape the future of AI by designing realistic 3D design and animation tasks that challenge advanced AI agents. Location: Remote Type: Contract / Part-time Commitment: 20 hours/week Compensation: US$30–60/hour Project duration: 2 months, with potential extension Availability: Immediate…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/unity/jobs/developpeur-se-de-logiciels-software-developer",
@@ -8197,6 +8319,39 @@
    },
    "postedAt": "2026-11-21T18:00:30.000Z",
    "snippet": "Astrid is a gaming studio that brings together accomplished worldbuilders and game developers to create multiplayer creative experiences. Our first project is a cooperative open-world sim, designed to foster connection, problem-solving, and shared discovery. Players embark on a profound social experience in a richly…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/entity-games/jobs/senior-visual-designer",
+   "title": "Senior Visual Designer",
+   "company": "Entity Games",
+   "logo": "",
+   "url": "https://himalayas.app/companies/entity-games/jobs/senior-visual-designer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Ireland",
+    "United Kingdom"
+   ],
+   "regions": [],
+   "locationText": "Ireland, United Kingdom",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "design": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 0.67,
+    "autonomy": 0.33,
+    "curiosity": 0.67,
+    "ownership": 1,
+    "composure": 0.67
+   },
+   "postedAt": "2026-11-21T09:51:27.000Z",
+   "snippet": "Senior Visual Designer Location: Ireland/UK (Remote) About Entity Entity is building the destination for high calibre games on the web. A curated catalogue of bestselling full-scale game titles running natively in the browser: click a link and you’re playing in seconds on the device you already own. There are no…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/vira-games/jobs/3d-artist",
