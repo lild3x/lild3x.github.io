@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:45:45.365Z",
+ "generatedAt": "2027-01-02T12:14:39.742Z",
  "sources": [
   {
    "name": "Himalayas",
@@ -7339,34 +7339,6 @@
    "snippet": "What We're Researching We're running a paid study on the technical and strategic decisions behind porting games to TV and streaming platforms. Understanding how development teams evaluate and select these target environments helps us identify common friction points in the expansion process. Your insights will directly…"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/terac/jobs/game-developers-paid-interview-on-cross-platform-porting-workflows",
-   "title": "Game Developers: Paid Interview on Cross-Platform Porting Workflows",
-   "company": "Terac",
-   "logo": "https://cdn-images.himalayas.app/y0q4p6irnizjhlrejw4lu9rdgeur",
-   "url": "https://himalayas.app/companies/terac/jobs/game-developers-paid-interview-on-cross-platform-porting-workflows?utm_source=api",
-   "source": "Himalayas",
-   "sourceUrl": "https://himalayas.app",
-   "remote": true,
-   "worldwide": false,
-   "countries": [
-    "United States"
-   ],
-   "regions": [],
-   "locationText": "United States",
-   "type": "Contractor",
-   "salary": "",
-   "level": 3,
-   "skills": {
-    "gameplay": 0.75
-   },
-   "engines": [],
-   "traits": {
-    "autonomy": 1
-   },
-   "postedAt": "2026-11-29T00:18:33.000Z",
-   "snippet": "What We're Researching We're running a paid study on modern game development and the technical challenges of cross-platform porting. Understanding how studios adapt their titles for different hardware constraints helps us identify bottlenecks in the development lifecycle. Your insights will shed light on the tools and…"
-  },
-  {
    "id": "himalayas:https://himalayas.app/companies/companion-group-ltd/jobs/senior-tools-engineer",
    "title": "Senior Tools Engineer",
    "company": "Companion Group Ltd",
@@ -7976,6 +7948,42 @@
    },
    "postedAt": "2026-11-26T00:34:12.000Z",
    "snippet": "iLogos Game Studios provides solutions for mobile game developers no matter how challenging the project or task is. We’ve been around since 2006 and in that time frame, we have successfully completed 400+ projects and have become a partner of choice for EA, Sony, Disney, Rovio, Ubisoft, and many other companies. We’re…"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/sourcing-unicorns/jobs/lead-unity-developer",
+   "title": "Lead Unity Developer",
+   "company": "Sourcing Unicorns",
+   "logo": "https://cdn-images.himalayas.app/lz62nl1us168paqgo4lagd75kde0",
+   "url": "https://himalayas.app/companies/sourcing-unicorns/jobs/lead-unity-developer?utm_source=api",
+   "source": "Himalayas",
+   "sourceUrl": "https://himalayas.app",
+   "remote": true,
+   "worldwide": false,
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "regions": [],
+   "locationText": "Canada, United States",
+   "type": "Full Time",
+   "salary": "",
+   "level": 4,
+   "skills": {
+    "unity": 1,
+    "graphics": 1,
+    "design": 0.5,
+    "production": 0.75
+   },
+   "engines": [],
+   "traits": {
+    "collab": 1,
+    "autonomy": 0.2,
+    "structure": 0.6,
+    "curiosity": 0.2,
+    "ownership": 0.8
+   },
+   "postedAt": "2026-11-25T20:27:15.000Z",
+   "snippet": "About Us! At Sourcing Unicorns , we recruit globally across the creative and experiential industry, always on the lookout for exceptional talent to bring bold ideas to life. For this opportunity, we’re proud to collaborate with the team at Fivestone Studios to find the unicorn, the one who will truly make a…"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/silent-games/jobs/kaigai-idol-music-license-application",
